@@ -1,0 +1,3978 @@
+[
+  {
+    "id": "finance-lesson-01",
+    "title": "资产负债表",
+    "termIds": [
+      "finance-term-balance-sheet",
+      "finance-term-asset",
+      "finance-term-liability",
+      "finance-term-shareholders-equity",
+      "finance-term-current-asset",
+      "finance-term-current-liability",
+      "finance-term-accounts-receivable-ar",
+      "finance-term-accounts-payable-ap",
+      "finance-term-inventory",
+      "finance-term-working-capital"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-balance-sheet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-liability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-shareholders-equity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-current-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-current-liability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-accounts-receivable-ar"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-accounts-payable-ap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-inventory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-working-capital"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-asset",
+          "finance-term-liability",
+          "finance-term-current-asset"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-accounts-receivable-ar",
+        "context": "公司已经发货并开票，客户还没付款。这笔款项在账上叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-02",
+    "title": "利润表与盈利能力",
+    "termIds": [
+      "finance-term-income-statement",
+      "finance-term-revenue",
+      "finance-term-cost-of-goods-sold-cogs",
+      "finance-term-gross-profit",
+      "finance-term-gross-margin",
+      "finance-term-operating-expense-opex",
+      "finance-term-operating-profit",
+      "finance-term-net-income",
+      "finance-term-earnings-per-share-eps",
+      "finance-term-depreciation"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-income-statement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-revenue"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cost-of-goods-sold-cogs"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gross-profit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gross-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-operating-expense-opex"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-operating-profit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-net-income"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-earnings-per-share-eps"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-depreciation"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-revenue",
+          "finance-term-cost-of-goods-sold-cogs",
+          "finance-term-balance-sheet"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-gross-margin",
+        "context": "会上有人说每卖出 100 元商品，扣除销货成本后留下 35 元。这 35% 叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-03",
+    "title": "现金流与资金周转",
+    "termIds": [
+      "finance-term-cash-flow-statement",
+      "finance-term-cash-equivalents",
+      "finance-term-operating-cash-flow",
+      "finance-term-investing-cash-flow",
+      "finance-term-financing-cash-flow",
+      "finance-term-capital-expenditure-capex",
+      "finance-term-free-cash-flow-fcf",
+      "finance-term-accrual-accounting",
+      "finance-term-deferred-revenue",
+      "finance-term-cash-conversion-cycle-ccc"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-flow-statement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-equivalents"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-operating-cash-flow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-investing-cash-flow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-financing-cash-flow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-expenditure-capex"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-free-cash-flow-fcf"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-accrual-accounting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deferred-revenue"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-conversion-cycle-ccc"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-cash-equivalents",
+          "finance-term-operating-cash-flow",
+          "finance-term-income-statement"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-deferred-revenue",
+        "context": "客户预付了一整年的订阅费，但服务还没按月交付。这笔尚未确认的收入叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-04",
+    "title": "股票与一级、二级市场",
+    "termIds": [
+      "finance-term-common-stock",
+      "finance-term-preferred-stock",
+      "finance-term-dividend",
+      "finance-term-market-capitalization",
+      "finance-term-initial-public-offering-ipo",
+      "finance-term-primary-market",
+      "finance-term-secondary-market",
+      "finance-term-share-buyback",
+      "finance-term-stock-split",
+      "finance-term-prospectus"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-common-stock"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-preferred-stock"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-dividend"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-market-capitalization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-initial-public-offering-ipo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-primary-market"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-secondary-market"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-share-buyback"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-stock-split"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-prospectus"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-preferred-stock",
+          "finance-term-dividend",
+          "finance-term-cash-flow-statement"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-secondary-market",
+        "context": "你在交易所买入一只已上市股票，卖家是另一位投资者。这个交易发生在哪个市场？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-05",
+    "title": "债券与利率风险",
+    "termIds": [
+      "finance-term-bond",
+      "finance-term-face-value",
+      "finance-term-coupon-rate",
+      "finance-term-maturity-date",
+      "finance-term-yield-to-maturity-ytm",
+      "finance-term-duration",
+      "finance-term-credit-rating",
+      "finance-term-default",
+      "finance-term-credit-spread",
+      "finance-term-zero-coupon-bond"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-face-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-coupon-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-maturity-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-yield-to-maturity-ytm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-duration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-rating"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-default"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-spread"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-zero-coupon-bond"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-face-value",
+          "finance-term-coupon-rate",
+          "finance-term-common-stock"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-duration",
+        "context": "债券经理想比较利率变化时两只债券价格的敏感程度，通常会比较哪个指标？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-06",
+    "title": "基金、指数和投资组合",
+    "termIds": [
+      "finance-term-mutual-fund",
+      "finance-term-exchange-traded-fund-etf",
+      "finance-term-index-fund",
+      "finance-term-benchmark",
+      "finance-term-net-asset-value-nav",
+      "finance-term-expense-ratio",
+      "finance-term-assets-under-management-aum",
+      "finance-term-asset-allocation",
+      "finance-term-diversification",
+      "finance-term-rebalancing"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-mutual-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-exchange-traded-fund-etf"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-index-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-benchmark"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-net-asset-value-nav"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-expense-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-assets-under-management-aum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-asset-allocation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-diversification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-rebalancing"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-exchange-traded-fund-etf",
+          "finance-term-index-fund",
+          "finance-term-bond"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-rebalancing",
+        "context": "股市上涨后，组合里股票的占比高于目标。经理把股票占比调回目标，这个动作叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-07",
+    "title": "交易指令与成交",
+    "termIds": [
+      "finance-term-market-order",
+      "finance-term-limit-order",
+      "finance-term-stop-order",
+      "finance-term-bid",
+      "finance-term-ask",
+      "finance-term-bid-ask-spread",
+      "finance-term-liquidity",
+      "finance-term-trading-volume",
+      "finance-term-slippage",
+      "finance-term-settlement"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-market-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-limit-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-stop-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bid"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-ask"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bid-ask-spread"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-trading-volume"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-slippage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-limit-order",
+          "finance-term-stop-order",
+          "finance-term-mutual-fund"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-limit-order",
+        "context": "你只愿意在 100 元或以下买入，超过这个价格就不成交。应该用哪一种订单？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-08",
+    "title": "风险管理与衍生品",
+    "termIds": [
+      "finance-term-volatility",
+      "finance-term-maximum-drawdown",
+      "finance-term-risk-premium",
+      "finance-term-hedging",
+      "finance-term-futures-contract",
+      "finance-term-call-option",
+      "finance-term-put-option",
+      "finance-term-strike-price",
+      "finance-term-margin",
+      "finance-term-counterparty-risk"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-volatility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-maximum-drawdown"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-risk-premium"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-hedging"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-futures-contract"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-call-option"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-put-option"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-strike-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-counterparty-risk"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-maximum-drawdown",
+          "finance-term-risk-premium",
+          "finance-term-market-order"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-hedging",
+        "context": "企业用衍生品来抵消原来就有的汇率风险，这种做法叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-09",
+    "title": "宏观数据与货币政策",
+    "termIds": [
+      "finance-term-gross-domestic-product-gdp",
+      "finance-term-consumer-price-index-cpi",
+      "finance-term-inflation",
+      "finance-term-deflation",
+      "finance-term-monetary-policy",
+      "finance-term-fiscal-policy",
+      "finance-term-policy-rate",
+      "finance-term-basis-point-bp",
+      "finance-term-yield-curve",
+      "finance-term-exchange-rate"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gross-domestic-product-gdp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-consumer-price-index-cpi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-inflation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deflation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-monetary-policy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fiscal-policy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-policy-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-basis-point-bp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-yield-curve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-exchange-rate"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-consumer-price-index-cpi",
+          "finance-term-inflation",
+          "finance-term-volatility"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-basis-point-bp",
+        "context": "政策利率从 4.00% 调到 4.25%，报道写的是上调 25 什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-10",
+    "title": "公司估值与项目评估",
+    "termIds": [
+      "finance-term-enterprise-value-ev",
+      "finance-term-equity-value",
+      "finance-term-ebitda",
+      "finance-term-price-to-earnings-ratio-p-e",
+      "finance-term-price-to-book-ratio-p-b",
+      "finance-term-discounted-cash-flow-dcf",
+      "finance-term-discount-rate",
+      "finance-term-net-present-value-npv",
+      "finance-term-internal-rate-of-return-irr",
+      "finance-term-weighted-average-cost-of-capital-wacc"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-enterprise-value-ev"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-equity-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-ebitda"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-price-to-earnings-ratio-p-e"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-price-to-book-ratio-p-b"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-discounted-cash-flow-dcf"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-discount-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-net-present-value-npv"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-internal-rate-of-return-irr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-weighted-average-cost-of-capital-wacc"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-equity-value",
+          "finance-term-ebitda",
+          "finance-term-gross-domestic-product-gdp"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-net-present-value-npv",
+        "context": "项目评估里，把各期净现金流折现后加总得到的数值叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-11",
+    "title": "银行借贷与企业资金",
+    "termIds": [
+      "finance-term-principal",
+      "finance-term-interest-rate",
+      "finance-term-compound-interest",
+      "finance-term-collateral",
+      "finance-term-credit-facility",
+      "finance-term-revolving-credit-facility",
+      "finance-term-covenant",
+      "finance-term-leverage",
+      "finance-term-debt-to-equity-ratio",
+      "finance-term-refinancing"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-principal"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-interest-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-compound-interest"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-collateral"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-facility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-revolving-credit-facility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-covenant"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-leverage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-debt-to-equity-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-refinancing"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-interest-rate",
+          "finance-term-compound-interest",
+          "finance-term-enterprise-value-ev"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-covenant",
+        "context": "贷款合同要求公司维持指定的财务比率。这类约束条款用英文怎么说？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-12",
+    "title": "融资交易与商业合同",
+    "termIds": [
+      "finance-term-due-diligence",
+      "finance-term-term-sheet",
+      "finance-term-capitalization-table-cap-table",
+      "finance-term-dilution",
+      "finance-term-pre-money-valuation",
+      "finance-term-post-money-valuation",
+      "finance-term-merger",
+      "finance-term-acquisition",
+      "finance-term-non-disclosure-agreement-nda",
+      "finance-term-letter-of-intent-loi"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-due-diligence"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-term-sheet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capitalization-table-cap-table"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-dilution"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-pre-money-valuation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-post-money-valuation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-merger"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-acquisition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-non-disclosure-agreement-nda"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-letter-of-intent-loi"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-term-sheet",
+          "finance-term-capitalization-table-cap-table",
+          "finance-term-principal"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-due-diligence",
+        "context": "投资方在签正式协议前核查财务、合同和法律风险，这个流程叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-13",
+    "title": "外汇报价与套保",
+    "termIds": [
+      "finance-term-foreign-exchange-fx",
+      "finance-term-currency-pair",
+      "finance-term-spot-exchange-rate",
+      "finance-term-forward-exchange-rate",
+      "finance-term-forward-points",
+      "finance-term-fx-swap",
+      "finance-term-cross-currency-swap",
+      "finance-term-non-deliverable-forward-ndf",
+      "finance-term-currency-peg",
+      "finance-term-devaluation"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-foreign-exchange-fx"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-currency-pair"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-spot-exchange-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-forward-exchange-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-forward-points"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fx-swap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cross-currency-swap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-non-deliverable-forward-ndf"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-currency-peg"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-devaluation"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-currency-pair",
+          "finance-term-spot-exchange-rate",
+          "finance-term-due-diligence"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-non-deliverable-forward-ndf",
+        "context": "合同到期只结算约定汇率与参考汇率的差额，不交割两种货币的本金。这是什么产品？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-14",
+    "title": "银行支付和交收",
+    "termIds": [
+      "finance-term-wire-transfer",
+      "finance-term-correspondent-bank",
+      "finance-term-intermediary-bank",
+      "finance-term-swift-message",
+      "finance-term-beneficiary",
+      "finance-term-value-date",
+      "finance-term-payment-versus-payment-pvp",
+      "finance-term-payment-clearing",
+      "finance-term-settlement-failure",
+      "finance-term-netting"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-wire-transfer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-correspondent-bank"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-intermediary-bank"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-swift-message"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-beneficiary"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-value-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-payment-versus-payment-pvp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-payment-clearing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement-failure"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-netting"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-correspondent-bank",
+          "finance-term-intermediary-bank",
+          "finance-term-foreign-exchange-fx"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-payment-versus-payment-pvp",
+        "context": "外汇结算时，一种货币只有在另一种货币也交付的条件下才会交付。这个机制叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-15",
+    "title": "基金业绩与风险调整",
+    "termIds": [
+      "finance-term-alpha",
+      "finance-term-beta",
+      "finance-term-sharpe-ratio",
+      "finance-term-tracking-error",
+      "finance-term-information-ratio",
+      "finance-term-active-return",
+      "finance-term-risk-free-rate",
+      "finance-term-time-weighted-return-twr",
+      "finance-term-money-weighted-return-mwr",
+      "finance-term-performance-attribution"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-alpha"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-beta"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-sharpe-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-tracking-error"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-information-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-active-return"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-risk-free-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-time-weighted-return-twr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-money-weighted-return-mwr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-performance-attribution"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-beta",
+          "finance-term-sharpe-ratio",
+          "finance-term-wire-transfer"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-tracking-error",
+        "context": "基金经理问：我们的组合收益相对基准偏离得稳不稳定？衡量相对收益波动的指标叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-16",
+    "title": "期权 Greeks 与波动率",
+    "termIds": [
+      "finance-term-underlying-asset",
+      "finance-term-option-premium",
+      "finance-term-intrinsic-value",
+      "finance-term-time-value",
+      "finance-term-implied-volatility-iv",
+      "finance-term-delta",
+      "finance-term-gamma",
+      "finance-term-theta",
+      "finance-term-vega",
+      "finance-term-at-the-money-atm"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-underlying-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-option-premium"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-intrinsic-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-time-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-implied-volatility-iv"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-delta"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gamma"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-theta"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-vega"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-at-the-money-atm"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-option-premium",
+          "finance-term-intrinsic-value",
+          "finance-term-alpha"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-vega",
+        "context": "其他条件不变，想估算隐含波动率变化对期权价格的影响，该看哪个希腊字母指标？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-17",
+    "title": "财报附注和价值计量",
+    "termIds": [
+      "finance-term-fair-value",
+      "finance-term-amortized-cost",
+      "finance-term-expected-credit-loss-ecl",
+      "finance-term-impairment-loss",
+      "finance-term-goodwill",
+      "finance-term-intangible-asset",
+      "finance-term-deferred-tax-asset",
+      "finance-term-right-of-use-asset",
+      "finance-term-lease-liability",
+      "finance-term-contingent-liability"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fair-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-amortized-cost"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-expected-credit-loss-ecl"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-impairment-loss"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-goodwill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-intangible-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deferred-tax-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-right-of-use-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-lease-liability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-contingent-liability"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-amortized-cost",
+          "finance-term-expected-credit-loss-ecl",
+          "finance-term-underlying-asset"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-right-of-use-asset",
+        "context": "公司长期租用办公室，按适用会计规则把使用办公室的权利确认成资产。这项资产叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-18",
+    "title": "审计意见与内部控制",
+    "termIds": [
+      "finance-term-audit-evidence",
+      "finance-term-materiality",
+      "finance-term-internal-control",
+      "finance-term-segregation-of-duties",
+      "finance-term-substantive-procedure",
+      "finance-term-going-concern",
+      "finance-term-unmodified-opinion",
+      "finance-term-qualified-opinion",
+      "finance-term-adverse-opinion",
+      "finance-term-disclaimer-of-opinion"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-audit-evidence"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-materiality"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-internal-control"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-segregation-of-duties"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-substantive-procedure"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-going-concern"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-unmodified-opinion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-qualified-opinion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-adverse-opinion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-disclaimer-of-opinion"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-materiality",
+          "finance-term-internal-control",
+          "finance-term-fair-value"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-segregation-of-duties",
+        "context": "同一人不能既发起付款又审批付款。把这两项工作交给不同人，体现了哪项内控原则？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-19",
+    "title": "预算和实际差多少",
+    "termIds": [
+      "finance-term-budget",
+      "finance-term-forecast",
+      "finance-term-actuals",
+      "finance-term-budget-variance",
+      "finance-term-rolling-forecast",
+      "finance-term-cost-center",
+      "finance-term-fixed-cost",
+      "finance-term-variable-cost",
+      "finance-term-break-even-point",
+      "finance-term-contribution-margin"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-budget"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-forecast"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-actuals"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-budget-variance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-rolling-forecast"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cost-center"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fixed-cost"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-variable-cost"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-break-even-point"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-contribution-margin"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-forecast",
+          "finance-term-actuals",
+          "finance-term-cash-flow-statement"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-budget-variance",
+        "context": "月度会上，财务同事把实际发生额和预算相比，算出的那一笔差额叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-20",
+    "title": "公司短期还得起吗",
+    "termIds": [
+      "finance-term-current-ratio",
+      "finance-term-quick-ratio",
+      "finance-term-cash-ratio",
+      "finance-term-days-sales-outstanding-dso",
+      "finance-term-days-payable-outstanding-dpo",
+      "finance-term-days-inventory-outstanding-dio",
+      "finance-term-aging-schedule",
+      "finance-term-bad-debt-expense",
+      "finance-term-debt-service",
+      "finance-term-interest-coverage-ratio"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-current-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-quick-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-days-sales-outstanding-dso"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-days-payable-outstanding-dpo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-days-inventory-outstanding-dio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-aging-schedule"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bad-debt-expense"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-debt-service"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-interest-coverage-ratio"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-quick-ratio",
+          "finance-term-cash-ratio",
+          "finance-term-budget"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-aging-schedule",
+        "context": "应收同事把未回款发票按逾期 30、60、90 天分组。用来做这个分组的报表叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-21",
+    "title": "银行收入、资产与负债",
+    "termIds": [
+      "finance-term-net-interest-income",
+      "finance-term-net-interest-margin-nim",
+      "finance-term-fee-income",
+      "finance-term-demand-deposit",
+      "finance-term-time-deposit",
+      "finance-term-interbank-lending",
+      "finance-term-loan-to-deposit-ratio-ldr",
+      "finance-term-non-performing-loan-npl",
+      "finance-term-loan-loss-provision",
+      "finance-term-provision-coverage-ratio"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-net-interest-income"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-net-interest-margin-nim"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fee-income"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-demand-deposit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-time-deposit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-interbank-lending"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loan-to-deposit-ratio-ldr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-non-performing-loan-npl"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loan-loss-provision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-provision-coverage-ratio"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-net-interest-margin-nim",
+          "finance-term-fee-income",
+          "finance-term-audit-evidence"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-net-interest-margin-nim",
+        "context": "银行将净利息收入除以平均生息资产，得到哪个指标？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-22",
+    "title": "资本充足与风险加权",
+    "termIds": [
+      "finance-term-common-equity-tier-1-cet1",
+      "finance-term-additional-tier-1-at1",
+      "finance-term-tier-2-capital",
+      "finance-term-risk-weighted-assets-rwa",
+      "finance-term-capital-adequacy-ratio-car",
+      "finance-term-capital-conservation-buffer",
+      "finance-term-countercyclical-capital-buffer",
+      "finance-term-basel-leverage-ratio",
+      "finance-term-pillar-2-requirement",
+      "finance-term-stress-capital-buffer"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-common-equity-tier-1-cet1"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-additional-tier-1-at1"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-tier-2-capital"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-risk-weighted-assets-rwa"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-adequacy-ratio-car"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-conservation-buffer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-countercyclical-capital-buffer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-basel-leverage-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-pillar-2-requirement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-stress-capital-buffer"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-additional-tier-1-at1",
+          "finance-term-tier-2-capital",
+          "finance-term-net-interest-income"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-risk-weighted-assets-rwa",
+        "context": "监管计算资本充足率前，先按风险权重调整风险暴露，形成的分母叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-23",
+    "title": "流动性监管与利率敞口",
+    "termIds": [
+      "finance-term-liquidity-coverage-ratio-lcr",
+      "finance-term-net-stable-funding-ratio-nsfr",
+      "finance-term-high-quality-liquid-assets-hqla",
+      "finance-term-asset-liability-management-alm",
+      "finance-term-repricing-gap",
+      "finance-term-liquidity-gap",
+      "finance-term-interest-rate-risk-in-the-banking-book-irrbb",
+      "finance-term-liquidity-stress-test",
+      "finance-term-funding-concentration",
+      "finance-term-contingency-funding-plan"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-liquidity-coverage-ratio-lcr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-net-stable-funding-ratio-nsfr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-high-quality-liquid-assets-hqla"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-asset-liability-management-alm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-repricing-gap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-liquidity-gap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-interest-rate-risk-in-the-banking-book-irrbb"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-liquidity-stress-test"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-funding-concentration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-contingency-funding-plan"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-net-stable-funding-ratio-nsfr",
+          "finance-term-high-quality-liquid-assets-hqla",
+          "finance-term-common-equity-tier-1-cet1"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-liquidity-coverage-ratio-lcr",
+        "context": "要衡量银行能否用优质流动性资产覆盖未来 30 天压力情景下的净现金流出，看哪个指标？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-24",
+    "title": "信用分析与授信审批",
+    "termIds": [
+      "finance-term-creditworthiness",
+      "finance-term-credit-assessment",
+      "finance-term-credit-limit",
+      "finance-term-credit-score",
+      "finance-term-credit-approval",
+      "finance-term-loan-origination",
+      "finance-term-underwriting",
+      "finance-term-debt-service-coverage-ratio-dscr",
+      "finance-term-borrower",
+      "finance-term-guarantor"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-creditworthiness"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-assessment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-score"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-approval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loan-origination"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-underwriting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-debt-service-coverage-ratio-dscr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-borrower"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-guarantor"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-credit-assessment",
+          "finance-term-credit-limit",
+          "finance-term-liquidity-coverage-ratio-lcr"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-debt-service-coverage-ratio-dscr",
+        "context": "信贷经理拿可用于偿债的现金流除以本期应偿付的本息，得到什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-25",
+    "title": "担保结构与贷款合同",
+    "termIds": [
+      "finance-term-secured-loan",
+      "finance-term-unsecured-loan",
+      "finance-term-lien",
+      "finance-term-pledge",
+      "finance-term-guarantee",
+      "finance-term-senior-debt",
+      "finance-term-subordinated-debt",
+      "finance-term-negative-pledge",
+      "finance-term-cross-default-clause",
+      "finance-term-acceleration-clause"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-secured-loan"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-unsecured-loan"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-lien"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-pledge"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-guarantee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-senior-debt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-subordinated-debt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-negative-pledge"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cross-default-clause"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-acceleration-clause"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-unsecured-loan",
+          "finance-term-lien",
+          "finance-term-creditworthiness"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-cross-default-clause",
+        "context": "合同约定，借款人在另一笔指定债务上违约，也可能触发本合同违约。这条叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-26",
+    "title": "贷后预警与风险参数",
+    "termIds": [
+      "finance-term-probability-of-default-pd",
+      "finance-term-loss-given-default-lgd",
+      "finance-term-exposure-at-default-ead",
+      "finance-term-delinquency",
+      "finance-term-days-past-due-dpd",
+      "finance-term-covenant-breach",
+      "finance-term-loan-restructuring",
+      "finance-term-forbearance",
+      "finance-term-write-off",
+      "finance-term-recovery-rate"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-probability-of-default-pd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loss-given-default-lgd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-exposure-at-default-ead"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-delinquency"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-days-past-due-dpd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-covenant-breach"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loan-restructuring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-forbearance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-write-off"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-recovery-rate"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-loss-given-default-lgd",
+          "finance-term-exposure-at-default-ead",
+          "finance-term-secured-loan"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-loss-given-default-lgd",
+        "context": "银行想估算借款人已经违约时，风险暴露中最终损失的比例。这个参数叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-27",
+    "title": "债券发行与承销",
+    "termIds": [
+      "finance-term-issuer",
+      "finance-term-lead-underwriter",
+      "finance-term-bookrunner",
+      "finance-term-bookbuilding",
+      "finance-term-issue-price",
+      "finance-term-issuance-size",
+      "finance-term-bond-indenture",
+      "finance-term-bond-trustee",
+      "finance-term-offering-memorandum",
+      "finance-term-private-placement"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-issuer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-lead-underwriter"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bookrunner"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bookbuilding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-issue-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-issuance-size"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bond-indenture"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bond-trustee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-offering-memorandum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-private-placement"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-lead-underwriter",
+          "finance-term-bookrunner",
+          "finance-term-probability-of-default-pd"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-bookbuilding",
+        "context": "承销团收集机构投资者的认购数量与报价，用来帮助确定发行价格。这一步叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-28",
+    "title": "常见债券品种和结构",
+    "termIds": [
+      "finance-term-treasury-bond",
+      "finance-term-municipal-bond",
+      "finance-term-corporate-bond",
+      "finance-term-floating-rate-note-frn",
+      "finance-term-callable-bond",
+      "finance-term-puttable-bond",
+      "finance-term-convertible-bond",
+      "finance-term-covered-bond",
+      "finance-term-asset-backed-security-abs",
+      "finance-term-mortgage-backed-security-mbs"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-treasury-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-municipal-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-corporate-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-floating-rate-note-frn"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-callable-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-puttable-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-convertible-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-covered-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-asset-backed-security-abs"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-mortgage-backed-security-mbs"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-municipal-bond",
+          "finance-term-corporate-bond",
+          "finance-term-issuer"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-callable-bond",
+        "context": "债券条款给了发行人按条件提前赎回的权利。这是哪类债券？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-29",
+    "title": "债券报价和利率敏感度",
+    "termIds": [
+      "finance-term-clean-price",
+      "finance-term-dirty-price",
+      "finance-term-accrued-interest",
+      "finance-term-par-yield",
+      "finance-term-yield-to-call-ytc",
+      "finance-term-yield-to-worst-ytw",
+      "finance-term-modified-duration",
+      "finance-term-convexity",
+      "finance-term-dv01",
+      "finance-term-option-adjusted-spread-oas"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-clean-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-dirty-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-accrued-interest"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-par-yield"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-yield-to-call-ytc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-yield-to-worst-ytw"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-modified-duration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-convexity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-dv01"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-option-adjusted-spread-oas"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-dirty-price",
+          "finance-term-accrued-interest",
+          "finance-term-treasury-bond"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-dirty-price",
+        "context": "债券成交的结算价格包含报价加上应计利息，这叫哪种价格？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-30",
+    "title": "订单进阶与交易执行",
+    "termIds": [
+      "finance-term-order-book",
+      "finance-term-market-depth",
+      "finance-term-execution-venue",
+      "finance-term-time-in-force-tif",
+      "finance-term-good-till-cancelled-gtc",
+      "finance-term-immediate-or-cancel-ioc",
+      "finance-term-fill-or-kill-fok",
+      "finance-term-partial-fill",
+      "finance-term-volume-weighted-average-price-vwap",
+      "finance-term-implementation-shortfall"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-order-book"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-market-depth"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-execution-venue"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-time-in-force-tif"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-good-till-cancelled-gtc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-immediate-or-cancel-ioc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fill-or-kill-fok"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-partial-fill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-volume-weighted-average-price-vwap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-implementation-shortfall"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-market-depth",
+          "finance-term-execution-venue",
+          "finance-term-clean-price"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-fill-or-kill-fok",
+        "context": "交易员希望整笔订单立刻全部成交，部分成交也不接受。该用什么指令？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-31",
+    "title": "做市、报价与交易流动性",
+    "termIds": [
+      "finance-term-market-maker",
+      "finance-term-dealer",
+      "finance-term-broker",
+      "finance-term-over-the-counter-otc",
+      "finance-term-request-for-quote-rfq",
+      "finance-term-indicative-quote",
+      "finance-term-firm-quote",
+      "finance-term-price-discovery",
+      "finance-term-bid-size",
+      "finance-term-ask-size"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-market-maker"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-dealer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-broker"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-over-the-counter-otc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-request-for-quote-rfq"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-indicative-quote"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-firm-quote"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-price-discovery"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bid-size"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-ask-size"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-dealer",
+          "finance-term-broker",
+          "finance-term-order-book"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-request-for-quote-rfq",
+        "context": "交易台想向几家做市商询问同一笔交易的价格，通常会发送什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-32",
+    "title": "交易后处理和托管",
+    "termIds": [
+      "finance-term-trade-date",
+      "finance-term-settlement-date",
+      "finance-term-trade-confirmation",
+      "finance-term-central-counterparty-ccp",
+      "finance-term-delivery-versus-payment-dvp",
+      "finance-term-custodian",
+      "finance-term-beneficial-ownership",
+      "finance-term-reconciliation",
+      "finance-term-corporate-action",
+      "finance-term-record-date"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-trade-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-trade-confirmation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-central-counterparty-ccp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-delivery-versus-payment-dvp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-custodian"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-beneficial-ownership"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-reconciliation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-corporate-action"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-record-date"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-settlement-date",
+          "finance-term-trade-confirmation",
+          "finance-term-market-maker"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-delivery-versus-payment-dvp",
+        "context": "系统在付款的同时交付证券，并要求两者互为条件。这个交收原则叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-33",
+    "title": "互换、远期和风险参数",
+    "termIds": [
+      "finance-term-interest-rate-swap-irs",
+      "finance-term-fixed-leg",
+      "finance-term-floating-leg",
+      "finance-term-notional-amount",
+      "finance-term-forward-rate-agreement-fra",
+      "finance-term-overnight-index-swap-ois",
+      "finance-term-swap-rate",
+      "finance-term-reset-date",
+      "finance-term-day-count-convention",
+      "finance-term-payment-frequency"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-interest-rate-swap-irs"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fixed-leg"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-floating-leg"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-notional-amount"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-forward-rate-agreement-fra"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-overnight-index-swap-ois"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-swap-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-reset-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-day-count-convention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-payment-frequency"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-fixed-leg",
+          "finance-term-floating-leg",
+          "finance-term-trade-date"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-notional-amount",
+        "context": "互换双方按某笔假设本金计算利息，但本金本身不一定交换。这个金额叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-34",
+    "title": "期权报价与策略",
+    "termIds": [
+      "finance-term-in-the-money-itm",
+      "finance-term-out-of-the-money-otm",
+      "finance-term-exercise",
+      "finance-term-assignment",
+      "finance-term-american-option",
+      "finance-term-european-option",
+      "finance-term-covered-call",
+      "finance-term-protective-put",
+      "finance-term-straddle",
+      "finance-term-volatility-skew"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-in-the-money-itm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-out-of-the-money-otm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-exercise"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-assignment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-american-option"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-european-option"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-covered-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-protective-put"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-straddle"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-volatility-skew"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-out-of-the-money-otm",
+          "finance-term-exercise",
+          "finance-term-interest-rate-swap-irs"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-protective-put",
+        "context": "投资人持有股票，同时买入该股票的看跌期权来防下跌。这种策略叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-35",
+    "title": "回购与衍生品担保品",
+    "termIds": [
+      "finance-term-repurchase-agreement-repo",
+      "finance-term-reverse-repo",
+      "finance-term-haircut",
+      "finance-term-initial-margin-im",
+      "finance-term-variation-margin-vm",
+      "finance-term-margin-call",
+      "finance-term-collateral-substitution",
+      "finance-term-mark-to-market-mtm",
+      "finance-term-close-out-netting",
+      "finance-term-credit-support-annex-csa"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-repurchase-agreement-repo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-reverse-repo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-haircut"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-initial-margin-im"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-variation-margin-vm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-margin-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-collateral-substitution"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-mark-to-market-mtm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-close-out-netting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-support-annex-csa"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-reverse-repo",
+          "finance-term-haircut",
+          "finance-term-in-the-money-itm"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-variation-margin-vm",
+        "context": "衍生品每天根据盯市盈亏补交或返还的担保金额，通常叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-36",
+    "title": "基金交易和运营",
+    "termIds": [
+      "finance-term-open-end-fund",
+      "finance-term-closed-end-fund",
+      "finance-term-fund-subscription",
+      "finance-term-fund-redemption",
+      "finance-term-authorized-participant-ap",
+      "finance-term-creation-unit",
+      "finance-term-in-kind-redemption",
+      "finance-term-premium-to-nav",
+      "finance-term-discount-to-nav",
+      "finance-term-tracking-difference"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-open-end-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-closed-end-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fund-subscription"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fund-redemption"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-authorized-participant-ap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-creation-unit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-in-kind-redemption"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-premium-to-nav"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-discount-to-nav"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-tracking-difference"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-closed-end-fund",
+          "finance-term-fund-subscription",
+          "finance-term-repurchase-agreement-repo"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-authorized-participant-ap",
+        "context": "基金管理人允许某些机构直接以大单位申购或赎回 ETF 份额，这些机构叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-37",
+    "title": "私募基金结构和费用",
+    "termIds": [
+      "finance-term-private-equity-pe",
+      "finance-term-venture-capital-vc",
+      "finance-term-limited-partner-lp",
+      "finance-term-general-partner-gp",
+      "finance-term-capital-commitment",
+      "finance-term-capital-call",
+      "finance-term-management-fee",
+      "finance-term-carried-interest",
+      "finance-term-hurdle-rate",
+      "finance-term-distribution-waterfall"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-private-equity-pe"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-venture-capital-vc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-limited-partner-lp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-general-partner-gp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-commitment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-management-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-carried-interest"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-hurdle-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-distribution-waterfall"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-venture-capital-vc",
+          "finance-term-limited-partner-lp",
+          "finance-term-open-end-fund"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-capital-call",
+        "context": "基金问出资人：请按认缴承诺在下周汇入这笔资金。这个正式通知叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-38",
+    "title": "机构组合与另类资产",
+    "termIds": [
+      "finance-term-real-estate-investment-trust-reit",
+      "finance-term-hedge-fund",
+      "finance-term-fund-of-funds-fof",
+      "finance-term-private-credit",
+      "finance-term-infrastructure-fund",
+      "finance-term-separately-managed-account-sma",
+      "finance-term-investment-mandate",
+      "finance-term-lock-up-period",
+      "finance-term-redemption-gate",
+      "finance-term-gross-exposure"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-real-estate-investment-trust-reit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-hedge-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fund-of-funds-fof"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-private-credit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-infrastructure-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-separately-managed-account-sma"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-investment-mandate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-lock-up-period"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-redemption-gate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gross-exposure"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-hedge-fund",
+          "finance-term-fund-of-funds-fof",
+          "finance-term-private-equity-pe"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-redemption-gate",
+        "context": "为了控制集中赎回，基金在一个赎回窗口限制投资者可取出的份额。这个措施叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-39",
+    "title": "并购流程与交易文件",
+    "termIds": [
+      "finance-term-target-company",
+      "finance-term-acquirer",
+      "finance-term-sell-side-adviser",
+      "finance-term-buy-side-adviser",
+      "finance-term-confidential-information-memorandum-cim",
+      "finance-term-indication-of-interest-ioi",
+      "finance-term-exclusivity-period",
+      "finance-term-definitive-agreement",
+      "finance-term-closing-condition",
+      "finance-term-break-up-fee"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-target-company"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-acquirer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-sell-side-adviser"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-buy-side-adviser"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-confidential-information-memorandum-cim"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-indication-of-interest-ioi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-exclusivity-period"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-definitive-agreement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-closing-condition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-break-up-fee"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-acquirer",
+          "finance-term-sell-side-adviser",
+          "finance-term-real-estate-investment-trust-reit"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-exclusivity-period",
+        "context": "卖方承诺两周内只和一个买家谈判，这段时间叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-40",
+    "title": "交易对价、结构与整合",
+    "termIds": [
+      "finance-term-purchase-price-allocation-ppa",
+      "finance-term-earn-out",
+      "finance-term-working-capital-adjustment",
+      "finance-term-asset-purchase",
+      "finance-term-share-purchase",
+      "finance-term-leveraged-buyout-lbo",
+      "finance-term-management-buyout-mbo",
+      "finance-term-tender-offer",
+      "finance-term-synergy",
+      "finance-term-post-merger-integration-pmi"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-purchase-price-allocation-ppa"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-earn-out"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-working-capital-adjustment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-asset-purchase"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-share-purchase"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-leveraged-buyout-lbo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-management-buyout-mbo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-tender-offer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-synergy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-post-merger-integration-pmi"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-earn-out",
+          "finance-term-working-capital-adjustment",
+          "finance-term-target-company"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-earn-out",
+        "context": "交易约定部分价款要等标的公司达成营收目标后才支付。这种安排叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-41",
+    "title": "公司治理与股东权利",
+    "termIds": [
+      "finance-term-board-of-directors",
+      "finance-term-independent-director",
+      "finance-term-audit-committee",
+      "finance-term-fiduciary-duty",
+      "finance-term-shareholder-meeting",
+      "finance-term-proxy-voting",
+      "finance-term-proxy-statement",
+      "finance-term-pre-emptive-right",
+      "finance-term-tag-along-right",
+      "finance-term-drag-along-right"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-board-of-directors"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-independent-director"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-audit-committee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fiduciary-duty"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-shareholder-meeting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-proxy-voting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-proxy-statement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-pre-emptive-right"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-tag-along-right"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-drag-along-right"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-independent-director",
+          "finance-term-audit-committee",
+          "finance-term-purchase-price-allocation-ppa"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-tag-along-right",
+        "context": "控股股东出售股份时，小股东有权按同样条件跟着卖。这项权利叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-42",
+    "title": "保单、责任与理赔",
+    "termIds": [
+      "finance-term-policyholder",
+      "finance-term-insurer",
+      "finance-term-insurance-premium",
+      "finance-term-policy-term",
+      "finance-term-coverage-limit",
+      "finance-term-deductible",
+      "finance-term-exclusion",
+      "finance-term-insured-event",
+      "finance-term-claim",
+      "finance-term-claims-adjuster"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-policyholder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-insurer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-insurance-premium"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-policy-term"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-coverage-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deductible"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-exclusion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-insured-event"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-claim"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-claims-adjuster"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-insurer",
+          "finance-term-insurance-premium",
+          "finance-term-board-of-directors"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-deductible",
+        "context": "一笔保险赔付中，约定先由被保险人自行承担 1000 元，这部分叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-43",
+    "title": "承保结果与保险储备",
+    "termIds": [
+      "finance-term-earned-premium",
+      "finance-term-unearned-premium",
+      "finance-term-written-premium",
+      "finance-term-loss-ratio",
+      "finance-term-combined-ratio",
+      "finance-term-expense-ratio-insurance",
+      "finance-term-claims-reserve",
+      "finance-term-incurred-but-not-reported-ibnr",
+      "finance-term-underwriting-profit",
+      "finance-term-loss-development"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-earned-premium"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-unearned-premium"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-written-premium"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loss-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-combined-ratio"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-expense-ratio-insurance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-claims-reserve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-incurred-but-not-reported-ibnr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-underwriting-profit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-loss-development"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-unearned-premium",
+          "finance-term-written-premium",
+          "finance-term-policyholder"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-combined-ratio",
+        "context": "想同时看赔付和费用对承保结果的影响，一般用哪个合计指标？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-44",
+    "title": "再保险和风险转移",
+    "termIds": [
+      "finance-term-reinsurance",
+      "finance-term-ceding-company",
+      "finance-term-reinsurer",
+      "finance-term-retention",
+      "finance-term-quota-share",
+      "finance-term-excess-of-loss",
+      "finance-term-treaty-reinsurance",
+      "finance-term-facultative-reinsurance",
+      "finance-term-catastrophe-bond",
+      "finance-term-solvency-margin"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-reinsurance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-ceding-company"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-reinsurer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-retention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-quota-share"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-excess-of-loss"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-treaty-reinsurance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-facultative-reinsurance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-catastrophe-bond"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-solvency-margin"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-ceding-company",
+          "finance-term-reinsurer",
+          "finance-term-earned-premium"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-excess-of-loss",
+        "context": "超过约定自留额的赔款由再保险人按合同承担，这属于哪一种再保险？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-45",
+    "title": "上市披露与财报沟通",
+    "termIds": [
+      "finance-term-annual-report",
+      "finance-term-quarterly-report",
+      "finance-term-current-report",
+      "finance-term-form-10-k",
+      "finance-term-form-10-q",
+      "finance-term-form-8-k",
+      "finance-term-earnings-release",
+      "finance-term-earnings-call",
+      "finance-term-management-discussion-and-analysis-md-a",
+      "finance-term-forward-looking-statement"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-annual-report"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-quarterly-report"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-current-report"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-form-10-k"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-form-10-q"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-form-8-k"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-earnings-release"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-earnings-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-management-discussion-and-analysis-md-a"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-forward-looking-statement"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-quarterly-report",
+          "finance-term-current-report",
+          "finance-term-reinsurance"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-earnings-call",
+        "context": "财报发布后管理层和分析师一起答问。这是什么会议？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-46",
+    "title": "金融合规与客户核验",
+    "termIds": [
+      "finance-term-know-your-customer-kyc",
+      "finance-term-anti-money-laundering-aml",
+      "finance-term-customer-due-diligence-cdd",
+      "finance-term-enhanced-due-diligence-edd",
+      "finance-term-politically-exposed-person-pep",
+      "finance-term-ultimate-beneficial-owner-ubo",
+      "finance-term-sanctions-screening",
+      "finance-term-source-of-funds",
+      "finance-term-suspicious-activity-report-sar",
+      "finance-term-customer-risk-rating"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-know-your-customer-kyc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-anti-money-laundering-aml"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-customer-due-diligence-cdd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-enhanced-due-diligence-edd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-politically-exposed-person-pep"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-ultimate-beneficial-owner-ubo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-sanctions-screening"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-source-of-funds"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-suspicious-activity-report-sar"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-customer-risk-rating"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-anti-money-laundering-aml",
+          "finance-term-customer-due-diligence-cdd",
+          "finance-term-annual-report"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-ultimate-beneficial-owner-ubo",
+        "context": "穿透多层公司后找到最终拥有或控制客户公司的自然人。这个角色叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-47",
+    "title": "风险治理、测试和报告",
+    "termIds": [
+      "finance-term-risk-appetite-statement",
+      "finance-term-risk-limit",
+      "finance-term-key-risk-indicator-kri",
+      "finance-term-risk-register",
+      "finance-term-scenario-analysis",
+      "finance-term-sensitivity-analysis",
+      "finance-term-value-at-risk-var",
+      "finance-term-expected-shortfall-es",
+      "finance-term-model-validation",
+      "finance-term-operational-risk"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-risk-appetite-statement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-risk-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-key-risk-indicator-kri"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-risk-register"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-scenario-analysis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-sensitivity-analysis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-value-at-risk-var"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-expected-shortfall-es"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-model-validation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-operational-risk"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-risk-limit",
+          "finance-term-key-risk-indicator-kri",
+          "finance-term-know-your-customer-kyc"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-sensitivity-analysis",
+        "context": "假定其他输入不变，只调高一个折现率，观察估值变化。这种分析叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-48",
+    "title": "经营指标与项目测算",
+    "termIds": [
+      "finance-term-unit-economics",
+      "finance-term-gross-merchandise-value-gmv",
+      "finance-term-customer-acquisition-cost-cac",
+      "finance-term-customer-lifetime-value-ltv",
+      "finance-term-annual-recurring-revenue-arr",
+      "finance-term-monthly-recurring-revenue-mrr",
+      "finance-term-churn-rate",
+      "finance-term-run-rate",
+      "finance-term-payback-period",
+      "finance-term-return-on-invested-capital-roic"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-unit-economics"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gross-merchandise-value-gmv"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-customer-acquisition-cost-cac"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-customer-lifetime-value-ltv"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-annual-recurring-revenue-arr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-monthly-recurring-revenue-mrr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-churn-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-run-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-payback-period"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-return-on-invested-capital-roic"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-gross-merchandise-value-gmv",
+          "finance-term-customer-acquisition-cost-cac",
+          "finance-term-risk-appetite-statement"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-payback-period",
+        "context": "项目组想知道多久能用净现金流收回最初投入，这个时间指标叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-49",
+    "title": "预算执行与管理会计",
+    "termIds": [
+      "finance-term-direct-cost",
+      "finance-term-indirect-cost",
+      "finance-term-overhead",
+      "finance-term-activity-based-costing-abc",
+      "finance-term-standard-costing",
+      "finance-term-transfer-pricing",
+      "finance-term-cost-allocation",
+      "finance-term-operating-leverage",
+      "finance-term-zero-based-budgeting-zbb",
+      "finance-term-capital-budgeting"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-direct-cost"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-indirect-cost"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-overhead"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-activity-based-costing-abc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-standard-costing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-transfer-pricing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cost-allocation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-operating-leverage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-zero-based-budgeting-zbb"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-budgeting"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-indirect-cost",
+          "finance-term-overhead",
+          "finance-term-unit-economics"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-zero-based-budgeting-zbb",
+        "context": "预算评审要求各部门从零证明每一项开支为什么必要。这种编制方式叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-50",
+    "title": "建模输出与资金管理",
+    "termIds": [
+      "finance-term-financial-projection",
+      "finance-term-terminal-value",
+      "finance-term-perpetuity-growth-rate",
+      "finance-term-comparable-company-analysis",
+      "finance-term-precedent-transaction-analysis",
+      "finance-term-enterprise-value-to-ebitda-ev-ebitda",
+      "finance-term-cash-runway",
+      "finance-term-burn-rate",
+      "finance-term-cash-pooling",
+      "finance-term-intercompany-loan"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-financial-projection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-terminal-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-perpetuity-growth-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-comparable-company-analysis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-precedent-transaction-analysis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-enterprise-value-to-ebitda-ev-ebitda"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-runway"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-burn-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-pooling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-intercompany-loan"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-terminal-value",
+          "finance-term-perpetuity-growth-rate",
+          "finance-term-direct-cost"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-cash-runway",
+        "context": "按眼下现金消耗速度，公司现有现金还能撑几个月。这个指标叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-51",
+    "title": "交易后处理",
+    "termIds": [
+      "finance-term-final-settlement",
+      "finance-term-settlement-interval",
+      "finance-term-settlement-fail",
+      "finance-term-clearing-fund",
+      "finance-term-delivery-versus-payment",
+      "finance-term-payment-versus-payment",
+      "finance-term-novation",
+      "finance-term-settlement-agent",
+      "finance-term-settlement-finality",
+      "finance-term-central-securities-depository"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-final-settlement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement-interval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement-fail"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-clearing-fund"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-delivery-versus-payment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-payment-versus-payment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-novation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement-agent"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-settlement-finality"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-central-securities-depository"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-settlement-interval",
+          "finance-term-settlement-fail",
+          "finance-term-clearing-fund"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-final-settlement",
+        "context": "一笔交易的证券和现金转移已经不可撤销。这次转移叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-52",
+    "title": "抵押品管理",
+    "termIds": [
+      "finance-term-collateral-eligibility",
+      "finance-term-collateral-rehypothecation",
+      "finance-term-collateral-segregation",
+      "finance-term-collateral-transformation",
+      "finance-term-initial-margin-model",
+      "finance-term-margin-period-of-risk",
+      "finance-term-cross-margining",
+      "finance-term-wrong-way-risk",
+      "finance-term-default-waterfall",
+      "finance-term-margin-procyclicality"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-collateral-eligibility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-collateral-rehypothecation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-collateral-segregation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-collateral-transformation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-initial-margin-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-margin-period-of-risk"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cross-margining"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-wrong-way-risk"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-default-waterfall"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-margin-procyclicality"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-collateral-rehypothecation",
+          "finance-term-collateral-segregation",
+          "finance-term-collateral-transformation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-collateral-eligibility",
+        "context": "银行规定只有满足评级、币种等要求的资产才可用于担保。这套要求叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-53",
+    "title": "银行流动性",
+    "termIds": [
+      "finance-term-intraday-liquidity",
+      "finance-term-liquidity-buffer",
+      "finance-term-wholesale-funding",
+      "finance-term-encumbered-assets",
+      "finance-term-unencumbered-assets",
+      "finance-term-deposit-stickiness",
+      "finance-term-funding-gap",
+      "finance-term-deposit-beta",
+      "finance-term-deposit-runoff",
+      "finance-term-survival-horizon"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-intraday-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-liquidity-buffer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-wholesale-funding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-encumbered-assets"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-unencumbered-assets"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deposit-stickiness"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-funding-gap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deposit-beta"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-deposit-runoff"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-survival-horizon"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-liquidity-buffer",
+          "finance-term-wholesale-funding",
+          "finance-term-encumbered-assets"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-intraday-liquidity",
+        "context": "银行要在同一个营业日内筹到资金来及时完成支付。这类流动性叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-54",
+    "title": "公司资金实务",
+    "termIds": [
+      "finance-term-cash-concentration",
+      "finance-term-notional-pooling",
+      "finance-term-zero-balance-account",
+      "finance-term-cash-sweep",
+      "finance-term-in-house-bank",
+      "finance-term-bank-account-rationalization",
+      "finance-term-payment-factory",
+      "finance-term-multilateral-netting",
+      "finance-term-cash-visibility",
+      "finance-term-cash-ladder"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-concentration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-notional-pooling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-zero-balance-account"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-sweep"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-in-house-bank"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-bank-account-rationalization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-payment-factory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-multilateral-netting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-visibility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-cash-ladder"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-notional-pooling",
+          "finance-term-zero-balance-account",
+          "finance-term-cash-sweep"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-cash-concentration",
+        "context": "总部把分散在各子公司账户里的现金汇集到主账户。这项操作叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-55",
+    "title": "应收账款与融资",
+    "termIds": [
+      "finance-term-invoice-factoring",
+      "finance-term-reverse-factoring",
+      "finance-term-non-recourse-factoring",
+      "finance-term-receivables-purchase-agreement",
+      "finance-term-borrowing-base",
+      "finance-term-advance-rate",
+      "finance-term-dilution-reserve",
+      "finance-term-credit-insurance",
+      "finance-term-days-deduction-outstanding",
+      "finance-term-disputed-invoice"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-invoice-factoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-reverse-factoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-non-recourse-factoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-receivables-purchase-agreement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-borrowing-base"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-advance-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-dilution-reserve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-credit-insurance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-days-deduction-outstanding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-disputed-invoice"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-reverse-factoring",
+          "finance-term-non-recourse-factoring",
+          "finance-term-receivables-purchase-agreement"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-invoice-factoring",
+        "context": "供应商把未到期的发票应收款卖给融资机构，提前收取资金。这种安排叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "finance-lesson-56",
+    "title": "私募基金运营",
+    "termIds": [
+      "finance-term-capital-account-statement",
+      "finance-term-unfunded-commitment",
+      "finance-term-recallable-distribution",
+      "finance-term-recycling-provision",
+      "finance-term-subscription-credit-facility",
+      "finance-term-nav-financing",
+      "finance-term-equalization-interest",
+      "finance-term-fund-vintage",
+      "finance-term-gp-led-secondary",
+      "finance-term-continuation-fund"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-capital-account-statement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-unfunded-commitment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-recallable-distribution"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-recycling-provision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-subscription-credit-facility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-nav-financing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-equalization-interest"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-fund-vintage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-gp-led-secondary"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "finance-term-continuation-fund"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "finance-term-unfunded-commitment",
+          "finance-term-recallable-distribution",
+          "finance-term-recycling-provision"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "finance-term-capital-account-statement",
+        "context": "投资人收到报表，里面列出期初资本余额、当期出资、分配和期末资本余额。这份报表叫什么？"
+      }
+    ]
+  }
+]

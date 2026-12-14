@@ -1,0 +1,5553 @@
+[
+  {
+    "id": "term-bitcoin",
+    "en": "Bitcoin",
+    "zh": "比特币",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "BTC，第一个区块链加密货币"
+  },
+  {
+    "id": "term-ethereum",
+    "en": "Ethereum",
+    "zh": "以太坊",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "ETH，跑智能合约的公链"
+  },
+  {
+    "id": "term-blockchain",
+    "en": "Blockchain",
+    "zh": "区块链",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "一串按时间连起来、改不了的账本"
+  },
+  {
+    "id": "term-wallet",
+    "en": "Wallet",
+    "zh": "钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "存私钥、签名交易的工具"
+  },
+  {
+    "id": "term-seed-phrase",
+    "en": "Seed phrase",
+    "zh": "助记词",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "12/24 个单词，丢了钱就没了"
+  },
+  {
+    "id": "term-private-key",
+    "en": "Private key",
+    "zh": "私钥",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "能花币的那把钥匙，绝不外泄"
+  },
+  {
+    "id": "term-public-key",
+    "en": "Public key",
+    "zh": "公钥",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "由私钥推导，用来生成地址"
+  },
+  {
+    "id": "term-gas",
+    "en": "Gas",
+    "zh": "Gas（计算资源单位）",
+    "track": "crypto",
+    "tags": [
+      "fees"
+    ],
+    "tip": "链上执行操作的计算量单位"
+  },
+  {
+    "id": "term-gas-fee",
+    "en": "Gas fee",
+    "zh": "Gas 费 / 手续费",
+    "track": "crypto",
+    "tags": [
+      "fees"
+    ],
+    "tip": "发交易付给网络的手续费"
+  },
+  {
+    "id": "term-gwei",
+    "en": "Gwei",
+    "zh": "Gwei（Gas 计价单位）",
+    "track": "crypto",
+    "tags": [
+      "fees"
+    ],
+    "tip": "1 Gwei = 10^-9 ETH"
+  },
+  {
+    "id": "term-defi",
+    "en": "DeFi",
+    "zh": "去中心化金融",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "Decentralized Finance"
+  },
+  {
+    "id": "term-dex",
+    "en": "DEX",
+    "zh": "去中心化交易所",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "Decentralized Exchange"
+  },
+  {
+    "id": "term-cex",
+    "en": "CEX",
+    "zh": "中心化交易所",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "Centralized Exchange，如币安"
+  },
+  {
+    "id": "term-liquidity",
+    "en": "Liquidity",
+    "zh": "流动性",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "池子里能随时买卖的资金"
+  },
+  {
+    "id": "term-amm",
+    "en": "AMM",
+    "zh": "自动做市商",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "Automated Market Maker"
+  },
+  {
+    "id": "term-yield",
+    "en": "Yield",
+    "zh": "收益",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "存币/质押拿到的回报"
+  },
+  {
+    "id": "term-apy",
+    "en": "APY",
+    "zh": "年化收益率（含复利）",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "Annual Percentage Yield"
+  },
+  {
+    "id": "term-tvl",
+    "en": "TVL",
+    "zh": "总锁仓量",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "Total Value Locked"
+  },
+  {
+    "id": "term-nft",
+    "en": "NFT",
+    "zh": "非同质化代币",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ],
+    "tip": "Non-Fungible Token，独一无二"
+  },
+  {
+    "id": "term-mint",
+    "en": "Mint",
+    "zh": "铸造",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ],
+    "tip": "在链上新生成代币/NFT"
+  },
+  {
+    "id": "term-airdrop",
+    "en": "Airdrop",
+    "zh": "空投",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "项目免费发币"
+  },
+  {
+    "id": "term-whitelist",
+    "en": "Whitelist",
+    "zh": "白名单",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ],
+    "tip": "提前获得参与资格的名单"
+  },
+  {
+    "id": "term-mint-pass",
+    "en": "Mint pass",
+    "zh": "铸造通行证",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ],
+    "tip": "凭它优先 mint"
+  },
+  {
+    "id": "term-rugpull",
+    "en": "Rug pull",
+    "zh": "卷款跑路",
+    "track": "crypto",
+    "tags": [
+      "scam"
+    ],
+    "tip": "项目方卷钱跑了"
+  },
+  {
+    "id": "term-honeypot",
+    "en": "Honeypot",
+    "zh": "蜜罐（只能买不能卖）",
+    "track": "crypto",
+    "tags": [
+      "scam"
+    ],
+    "tip": "买得进、卖不出的骗局"
+  },
+  {
+    "id": "term-phishing",
+    "en": "Phishing",
+    "zh": "钓鱼",
+    "track": "crypto",
+    "tags": [
+      "scam"
+    ],
+    "tip": "假网站/假链接骗你签名"
+  },
+  {
+    "id": "term-bridge",
+    "en": "Bridge",
+    "zh": "跨链桥",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "在两条链之间转移资产"
+  },
+  {
+    "id": "term-layer2",
+    "en": "Layer 2",
+    "zh": "二层网络",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "建在主链上的扩容层"
+  },
+  {
+    "id": "term-rollup",
+    "en": "Rollup",
+    "zh": "Rollup（打包上链的扩容方案）",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "把多笔交易打包回主链"
+  },
+  {
+    "id": "term-staking",
+    "en": "Staking",
+    "zh": "质押",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "锁币帮网络记账赚收益"
+  },
+  {
+    "id": "term-validator",
+    "en": "Validator",
+    "zh": "验证者",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "负责出块和验证的节点"
+  },
+  {
+    "id": "term-node",
+    "en": "Node",
+    "zh": "节点",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "运行区块链软件的电脑"
+  },
+  {
+    "id": "term-hash",
+    "en": "Hash",
+    "zh": "哈希",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "把数据变成固定长度的指纹"
+  },
+  {
+    "id": "term-block",
+    "en": "Block",
+    "zh": "区块",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "打包一批交易的数据块"
+  },
+  {
+    "id": "term-confirmation",
+    "en": "Confirmation",
+    "zh": "确认",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "交易后面又接了几个区块"
+  },
+  {
+    "id": "term-mempool",
+    "en": "Mempool",
+    "zh": "内存池（待打包交易池）",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "等待被打包的交易排队处"
+  },
+  {
+    "id": "term-slippage",
+    "en": "Slippage",
+    "zh": "滑点",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "预期价和成交价的差"
+  },
+  {
+    "id": "term-impermanent-loss",
+    "en": "Impermanent loss",
+    "zh": "无常损失",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "做 LP 因价格变动少赚"
+  },
+  {
+    "id": "term-governance",
+    "en": "Governance",
+    "zh": "治理",
+    "track": "crypto",
+    "tags": [
+      "dao"
+    ],
+    "tip": "持币人对协议投票决策"
+  },
+  {
+    "id": "term-dao",
+    "en": "DAO",
+    "zh": "去中心化自治组织",
+    "track": "crypto",
+    "tags": [
+      "dao"
+    ],
+    "tip": "Decentralized Autonomous Organization"
+  },
+  {
+    "id": "term-tokenomics",
+    "en": "Tokenomics",
+    "zh": "代币经济学",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "代币分配、释放、用途设计"
+  },
+  {
+    "id": "term-vesting",
+    "en": "Vesting",
+    "zh": "归属解锁",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "代币按时间逐步解锁"
+  },
+  {
+    "id": "term-cliff",
+    "en": "Cliff",
+    "zh": "悬崖期",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "解锁前完全不能动的那段时间"
+  },
+  {
+    "id": "term-fdv",
+    "en": "FDV",
+    "zh": "完全稀释估值",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "Fully Diluted Valuation"
+  },
+  {
+    "id": "term-mc",
+    "en": "Market cap",
+    "zh": "市值",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "MC，流通量 × 价格"
+  },
+  {
+    "id": "term-spot",
+    "en": "Spot",
+    "zh": "现货",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "直接买卖实际资产"
+  },
+  {
+    "id": "term-perp",
+    "en": "Perp",
+    "zh": "永续合约",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "Perpetual，不到期的合约"
+  },
+  {
+    "id": "term-leverage",
+    "en": "Leverage",
+    "zh": "杠杆",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "借钱放大仓位"
+  },
+  {
+    "id": "term-liquidation",
+    "en": "Liquidation",
+    "zh": "爆仓 / 清算",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "保证金不够被强制平仓"
+  },
+  {
+    "id": "term-margin",
+    "en": "Margin",
+    "zh": "保证金",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "开杠杆仓位要押的钱"
+  },
+  {
+    "id": "term-long",
+    "en": "Long",
+    "zh": "做多",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "押涨"
+  },
+  {
+    "id": "term-short",
+    "en": "Short",
+    "zh": "做空",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "押跌"
+  },
+  {
+    "id": "term-bull",
+    "en": "Bull",
+    "zh": "牛（看涨）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Bull market 牛市"
+  },
+  {
+    "id": "term-bear",
+    "en": "Bear",
+    "zh": "熊（看跌）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Bear market 熊市"
+  },
+  {
+    "id": "term-fomo",
+    "en": "FOMO",
+    "zh": "错失恐惧（怕踏空）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Fear Of Missing Out"
+  },
+  {
+    "id": "term-fud",
+    "en": "FUD",
+    "zh": "恐惧、不确定、怀疑",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Fear, Uncertainty, Doubt"
+  },
+  {
+    "id": "term-dyor",
+    "en": "DYOR",
+    "zh": "自己做研究",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Do Your Own Research"
+  },
+  {
+    "id": "term-wagmi",
+    "en": "WAGMI",
+    "zh": "我们都会成功",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "We're All Gonna Make It"
+  },
+  {
+    "id": "term-ngmi",
+    "en": "NGMI",
+    "zh": "你/我们没戏了",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Not Gonna Make It"
+  },
+  {
+    "id": "term-gm",
+    "en": "GM",
+    "zh": "早安",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Good Morning，币圈打招呼"
+  },
+  {
+    "id": "term-ser",
+    "en": "Ser",
+    "zh": "兄弟 / 先生",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Sir 的故意错拼"
+  },
+  {
+    "id": "term-wen",
+    "en": "Wen",
+    "zh": "啥时候",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "When 的错拼，如 wen lambo"
+  },
+  {
+    "id": "term-rekt",
+    "en": "Rekt",
+    "zh": "亏惨了 / 被爆",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Wrecked 的错拼"
+  },
+  {
+    "id": "term-bagholder",
+    "en": "Bagholder",
+    "zh": "接盘侠 / 套牢者",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "高位买进被套的人"
+  },
+  {
+    "id": "term-diamond-hands",
+    "en": "Diamond hands",
+    "zh": "钻石手（死拿不卖）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "跌了也不卖"
+  },
+  {
+    "id": "term-paper-hands",
+    "en": "Paper hands",
+    "zh": "纸手（一跌就卖）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "拿不住"
+  },
+  {
+    "id": "term-whale",
+    "en": "Whale",
+    "zh": "巨鲸",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "持仓巨大的大户"
+  },
+  {
+    "id": "term-shrimp",
+    "en": "Shrimp",
+    "zh": "小虾米 / 散户",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "持仓很小的散户"
+  },
+  {
+    "id": "term-alpha",
+    "en": "Alpha",
+    "zh": "阿尔法（超额收益/内幕消息）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "有价值的早期信息"
+  },
+  {
+    "id": "term-beta",
+    "en": "Beta",
+    "zh": "测试版",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "公测阶段的产品"
+  },
+  {
+    "id": "term-onchain",
+    "en": "On-chain",
+    "zh": "链上",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "直接记录在区块链上"
+  },
+  {
+    "id": "term-offchain",
+    "en": "Off-chain",
+    "zh": "链下",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "不在链上处理"
+  },
+  {
+    "id": "term-oracle",
+    "en": "Oracle",
+    "zh": "预言机",
+    "track": "crypto",
+    "tags": [
+      "infra"
+    ],
+    "tip": "把链下数据喂给链上合约"
+  },
+  {
+    "id": "term-stablecoin",
+    "en": "Stablecoin",
+    "zh": "稳定币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "锚定美元等的币"
+  },
+  {
+    "id": "term-usdt",
+    "en": "USDT",
+    "zh": "泰达币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "Tether，最大的稳定币"
+  },
+  {
+    "id": "term-usdc",
+    "en": "USDC",
+    "zh": "USDC 稳定币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "Circle 发行的美元稳定币"
+  },
+  {
+    "id": "term-dai",
+    "en": "DAI",
+    "zh": "DAI 稳定币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "MakerDAO 的去中心化稳定币"
+  },
+  {
+    "id": "term-swap",
+    "en": "Swap",
+    "zh": "兑换",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "一种币换成另一种币"
+  },
+  {
+    "id": "term-approve",
+    "en": "Approve",
+    "zh": "授权",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "允许合约动用你的代币"
+  },
+  {
+    "id": "term-allowance",
+    "en": "Allowance",
+    "zh": "授权额度",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "已授权可被合约花的数量"
+  },
+  {
+    "id": "term-smart-contract",
+    "en": "Smart contract",
+    "zh": "智能合约",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "链上自动执行的代码"
+  },
+  {
+    "id": "term-evm",
+    "en": "EVM",
+    "zh": "以太坊虚拟机",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "Ethereum Virtual Machine"
+  },
+  {
+    "id": "term-abi",
+    "en": "ABI",
+    "zh": "应用二进制接口",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "Application Binary Interface，合约调用说明"
+  },
+  {
+    "id": "term-mainnet",
+    "en": "Mainnet",
+    "zh": "主网",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "真钱运行的正式网络"
+  },
+  {
+    "id": "term-testnet",
+    "en": "Testnet",
+    "zh": "测试网",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "用测试币试玩的网络"
+  },
+  {
+    "id": "term-faucet",
+    "en": "Faucet",
+    "zh": "水龙头",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "免费领测试币的地方"
+  },
+  {
+    "id": "term-multisig",
+    "en": "Multisig",
+    "zh": "多签",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "需要多个私钥签名才能动"
+  },
+  {
+    "id": "term-cold-wallet",
+    "en": "Cold wallet",
+    "zh": "冷钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "离线保存，更安全"
+  },
+  {
+    "id": "term-hot-wallet",
+    "en": "Hot wallet",
+    "zh": "热钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "联网的钱包，方便但风险高"
+  },
+  {
+    "id": "term-hardware-wallet",
+    "en": "Hardware wallet",
+    "zh": "硬件钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "Ledger、Trezor 这类设备"
+  },
+  {
+    "id": "term-seed",
+    "en": "Seed",
+    "zh": "种子",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "生成所有私钥的根"
+  },
+  {
+    "id": "term-mnemonic",
+    "en": "Mnemonic",
+    "zh": "助记词（短语）",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "把种子编成好记的单词"
+  },
+  {
+    "id": "term-address",
+    "en": "Address",
+    "zh": "地址",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "收款用的一串字符"
+  },
+  {
+    "id": "term-checksum",
+    "en": "Checksum",
+    "zh": "校验和",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "检查地址有没有打错"
+  },
+  {
+    "id": "term-hex",
+    "en": "Hex",
+    "zh": "十六进制",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "0x 开头的编码"
+  },
+  {
+    "id": "term-wei",
+    "en": "Wei",
+    "zh": "Wei（ETH 最小单位）",
+    "track": "crypto",
+    "tags": [
+      "fees"
+    ],
+    "tip": "1 ETH = 10^18 Wei"
+  },
+  {
+    "id": "term-satoshi",
+    "en": "Satoshi",
+    "zh": "聪（BTC 最小单位）",
+    "track": "crypto",
+    "tags": [
+      "base"
+    ],
+    "tip": "1 BTC = 1 亿聪"
+  },
+  {
+    "id": "term-halving",
+    "en": "Halving",
+    "zh": "减半",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "BTC 出块奖励每四年减半"
+  },
+  {
+    "id": "term-mining",
+    "en": "Mining",
+    "zh": "挖矿",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "算力竞争出块拿奖励"
+  },
+  {
+    "id": "term-pow",
+    "en": "Proof of Work",
+    "zh": "工作量证明",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "PoW"
+  },
+  {
+    "id": "term-pos",
+    "en": "Proof of Stake",
+    "zh": "权益证明",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "PoS"
+  },
+  {
+    "id": "term-mev",
+    "en": "MEV",
+    "zh": "最大可提取价值",
+    "track": "crypto",
+    "tags": [
+      "infra"
+    ],
+    "tip": "Maximal Extractable Value（最大可提取价值）：通过调整区块内交易的排序、纳入或排除所获得的额外价值。"
+  },
+  {
+    "id": "term-flash-loan",
+    "en": "Flash loan",
+    "zh": "闪电贷",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "同一笔交易里借还，无需抵押"
+  },
+  {
+    "id": "term-governance-token",
+    "en": "Governance token",
+    "zh": "治理代币",
+    "track": "crypto",
+    "tags": [
+      "dao"
+    ],
+    "tip": "用来投票的代币"
+  },
+  {
+    "id": "term-snapshot",
+    "en": "Snapshot",
+    "zh": "快照",
+    "track": "crypto",
+    "tags": [
+      "dao"
+    ],
+    "tip": "某一时刻记录持仓/余额，常用于空投"
+  },
+  {
+    "id": "term-quadratic-voting",
+    "en": "Quadratic voting",
+    "zh": "二次方投票",
+    "track": "crypto",
+    "tags": [
+      "dao"
+    ],
+    "tip": "票数越多每票越贵"
+  },
+  {
+    "id": "term-soulbound",
+    "en": "Soulbound token",
+    "zh": "灵魂绑定代币",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ],
+    "tip": "SBT，不可转让"
+  },
+  {
+    "id": "term-account-abstraction",
+    "en": "Account abstraction",
+    "zh": "账户抽象",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "让钱包像智能合约一样可编程"
+  },
+  {
+    "id": "term-eip-4337",
+    "en": "EIP-4337",
+    "zh": "EIP-4337（账户抽象标准）",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "不改共识层的账户抽象提案"
+  },
+  {
+    "id": "term-bundler",
+    "en": "Bundler",
+    "zh": "打包器",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "把用户操作打包上链的角色"
+  },
+  {
+    "id": "term-paymaster",
+    "en": "Paymaster",
+    "zh": "代付方",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "替用户付 Gas 的合约"
+  },
+  {
+    "id": "term-intent",
+    "en": "Intent",
+    "zh": "意图",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "只说想要什么结果，交给别人执行"
+  },
+  {
+    "id": "term-restaking",
+    "en": "Restaking",
+    "zh": "再质押",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "已质押的币再拿去保护别的服务"
+  },
+  {
+    "id": "term-eigenlayer",
+    "en": "EigenLayer",
+    "zh": "EigenLayer（再质押协议）",
+    "track": "crypto",
+    "tags": [
+      "consensus"
+    ],
+    "tip": "以太坊上的再质押协议"
+  },
+  {
+    "id": "term-blob",
+    "en": "Blob",
+    "zh": "Blob（数据块）",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "给 Rollup 用的临时大数据"
+  },
+  {
+    "id": "term-danksharding",
+    "en": "Danksharding",
+    "zh": "Danksharding（分片方案）",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "以太坊的数据分片路线"
+  },
+  {
+    "id": "term-proto-danksharding",
+    "en": "Proto-danksharding",
+    "zh": "原型 Danksharding",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "EIP-4844，引入 Blob"
+  },
+  {
+    "id": "term-pbs",
+    "en": "PBS",
+    "zh": "提议者-构建者分离",
+    "track": "crypto",
+    "tags": [
+      "infra"
+    ],
+    "tip": "Proposer-Builder Separation"
+  },
+  {
+    "id": "term-builder",
+    "en": "Builder",
+    "zh": "区块构建者",
+    "track": "crypto",
+    "tags": [
+      "infra"
+    ],
+    "tip": "组装区块的角色"
+  },
+  {
+    "id": "term-searcher",
+    "en": "Searcher",
+    "zh": "搜索者",
+    "track": "crypto",
+    "tags": [
+      "infra"
+    ],
+    "tip": "找 MEV 机会的人"
+  },
+  {
+    "id": "term-sandwich",
+    "en": "Sandwich attack",
+    "zh": "三明治攻击",
+    "track": "crypto",
+    "tags": [
+      "scam"
+    ],
+    "tip": "在你交易前后夹单赚差价"
+  },
+  {
+    "id": "term-front-running",
+    "en": "Front-running",
+    "zh": "抢跑",
+    "track": "crypto",
+    "tags": [
+      "scam"
+    ],
+    "tip": "抢在你前面成交"
+  },
+  {
+    "id": "term-back-running",
+    "en": "Back-running",
+    "zh": "尾随交易",
+    "track": "crypto",
+    "tags": [
+      "infra"
+    ],
+    "tip": "紧跟在某笔交易后面成交"
+  },
+  {
+    "id": "term-liquidity-pool",
+    "en": "Liquidity pool",
+    "zh": "流动性池",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "LP 存的两种代币资金池"
+  },
+  {
+    "id": "term-yield-farming",
+    "en": "Yield farming",
+    "zh": "流动性挖矿",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "到处挪资金找高收益"
+  },
+  {
+    "id": "term-collateral",
+    "en": "Collateral",
+    "zh": "抵押品",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "借币时押进去的资产"
+  },
+  {
+    "id": "term-lending",
+    "en": "Lending",
+    "zh": "借贷",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "存币生息或抵押借币"
+  },
+  {
+    "id": "term-liquidation-price",
+    "en": "Liquidation price",
+    "zh": "强平价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "到这个价就会被爆仓"
+  },
+  {
+    "id": "term-funding-rate",
+    "en": "Funding rate",
+    "zh": "资金费率",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "永续合约多空之间互相付的费用"
+  },
+  {
+    "id": "term-dca",
+    "en": "DCA",
+    "zh": "定投",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "Dollar-Cost Averaging"
+  },
+  {
+    "id": "term-hodl",
+    "en": "HODL",
+    "zh": "死拿（长期持有）",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Hold 的错拼，源自 2013 年醉酒帖"
+  },
+  {
+    "id": "term-ath",
+    "en": "ATH",
+    "zh": "历史最高价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "All-Time High"
+  },
+  {
+    "id": "term-pump",
+    "en": "Pump",
+    "zh": "拉盘",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "价格被快速拉高"
+  },
+  {
+    "id": "term-dump",
+    "en": "Dump",
+    "zh": "砸盘",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "大量抛售把价格砸下去"
+  },
+  {
+    "id": "term-degen",
+    "en": "Degen",
+    "zh": "赌狗",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "Degenerate，爱冲高风险的人"
+  },
+  {
+    "id": "term-moon",
+    "en": "Moon",
+    "zh": "暴涨 / 起飞",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "To the moon"
+  },
+  {
+    "id": "term-shill",
+    "en": "Shill",
+    "zh": "托 / 吹票",
+    "track": "crypto",
+    "tags": [
+      "slang"
+    ],
+    "tip": "装作路人拼命推荐某币"
+  },
+  {
+    "id": "term-altcoin",
+    "en": "Altcoin",
+    "zh": "山寨币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "BTC 以外的币"
+  },
+  {
+    "id": "term-memecoin",
+    "en": "Memecoin",
+    "zh": "迷因币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "靠梗和社区炒的币，如 DOGE"
+  },
+  {
+    "id": "term-wrapped-token",
+    "en": "Wrapped token",
+    "zh": "包装代币",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "如 WBTC，别的链上的 BTC 映射"
+  },
+  {
+    "id": "term-circulating-supply",
+    "en": "Circulating supply",
+    "zh": "流通供应量",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "市场上能交易的数量"
+  },
+  {
+    "id": "term-burn",
+    "en": "Burn",
+    "zh": "销毁",
+    "track": "crypto",
+    "tags": [
+      "token"
+    ],
+    "tip": "把币打进没人能动的地址"
+  },
+  {
+    "id": "term-kyc",
+    "en": "KYC",
+    "zh": "身份认证",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ],
+    "tip": "Know Your Customer"
+  },
+  {
+    "id": "term-dapp",
+    "en": "DApp",
+    "zh": "去中心化应用",
+    "track": "crypto",
+    "tags": [
+      "tech"
+    ],
+    "tip": "Decentralized Application"
+  },
+  {
+    "id": "term-zk-rollup",
+    "en": "ZK-rollup",
+    "zh": "零知识 Rollup",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "用有效性证明的 Rollup"
+  },
+  {
+    "id": "term-optimistic-rollup",
+    "en": "Optimistic rollup",
+    "zh": "乐观 Rollup",
+    "track": "crypto",
+    "tags": [
+      "l2"
+    ],
+    "tip": "先假设有效，有人质疑才验证"
+  },
+  {
+    "id": "term-signature",
+    "en": "Signature",
+    "zh": "签名",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "用私钥证明是你本人"
+  },
+  {
+    "id": "term-revoke",
+    "en": "Revoke",
+    "zh": "撤销授权",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "取消之前给合约的授权"
+  },
+  {
+    "id": "term-drainer",
+    "en": "Wallet drainer",
+    "zh": "钱包盗刷器",
+    "track": "crypto",
+    "tags": [
+      "scam"
+    ],
+    "tip": "诱导签名一次清空钱包"
+  },
+  {
+    "id": "term-self-custody",
+    "en": "Self-custody",
+    "zh": "自托管",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ],
+    "tip": "自己保管私钥，Not your keys, not your coins"
+  },
+  {
+    "id": "term-custody",
+    "en": "Custody",
+    "zh": "资产托管",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-watch-only-wallet",
+    "en": "Watch-only Wallet",
+    "zh": "只读钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-receiving-address",
+    "en": "Receiving Address",
+    "zh": "收款地址",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-change-address",
+    "en": "Change Address",
+    "zh": "找零地址",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-address-reuse",
+    "en": "Address Reuse",
+    "zh": "地址复用",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-bip-39",
+    "en": "BIP-39",
+    "zh": "助记词标准",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-passphrase",
+    "en": "Passphrase",
+    "zh": "助记词附加口令",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-entropy",
+    "en": "Entropy",
+    "zh": "随机熵",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-checksum-word",
+    "en": "Checksum Word",
+    "zh": "校验词",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-seed-backup",
+    "en": "Seed Backup",
+    "zh": "种子备份",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-hd-wallet",
+    "en": "HD Wallet",
+    "zh": "分层确定性钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-derivation-path",
+    "en": "Derivation Path",
+    "zh": "密钥派生路径",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-extended-public-key",
+    "en": "Extended Public Key",
+    "zh": "扩展公钥",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-account-index",
+    "en": "Account Index",
+    "zh": "账户索引",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-gap-limit",
+    "en": "Gap Limit",
+    "zh": "地址空档上限",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-air-gapped-wallet",
+    "en": "Air-gapped Wallet",
+    "zh": "物理隔离钱包",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-psbt",
+    "en": "PSBT",
+    "zh": "部分签名比特币交易",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-signing-device",
+    "en": "Signing Device",
+    "zh": "签名设备",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-blind-signing",
+    "en": "Blind Signing",
+    "zh": "盲签",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-clear-signing",
+    "en": "Clear Signing",
+    "zh": "可读签名",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-threshold-signature",
+    "en": "Threshold Signature",
+    "zh": "门限签名",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-social-recovery",
+    "en": "Social Recovery",
+    "zh": "社交恢复",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-recovery-guardian",
+    "en": "Recovery Guardian",
+    "zh": "恢复监护人",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-signing-quorum",
+    "en": "Signing Quorum",
+    "zh": "签名法定人数",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-key-sharding",
+    "en": "Key Sharding",
+    "zh": "密钥分片",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-session-key",
+    "en": "Session Key",
+    "zh": "会话密钥",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-spending-limit",
+    "en": "Spending Limit",
+    "zh": "支出上限",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-transaction-simulation",
+    "en": "Transaction Simulation",
+    "zh": "交易模拟",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-permission-scope",
+    "en": "Permission Scope",
+    "zh": "权限范围",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-delegated-signing",
+    "en": "Delegated Signing",
+    "zh": "委托签名",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-walletconnect",
+    "en": "WalletConnect",
+    "zh": "钱包连接协议",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-injected-provider",
+    "en": "Injected Provider",
+    "zh": "注入式提供者",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-network-switch",
+    "en": "Network Switch",
+    "zh": "切换网络",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-chain-id",
+    "en": "Chain ID",
+    "zh": "链标识符",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-connection-request",
+    "en": "Connection Request",
+    "zh": "连接请求",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-utxo",
+    "en": "UTXO",
+    "zh": "未花费交易输出",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-transaction-input",
+    "en": "Transaction Input",
+    "zh": "交易输入",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-transaction-output",
+    "en": "Transaction Output",
+    "zh": "交易输出",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-dust-output",
+    "en": "Dust Output",
+    "zh": "粉尘输出",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-coin-selection",
+    "en": "Coin Selection",
+    "zh": "选币策略",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-transaction-id",
+    "en": "Transaction ID",
+    "zh": "交易标识符",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-fee-rate",
+    "en": "Fee Rate",
+    "zh": "费率",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-replace-by-fee",
+    "en": "Replace by Fee",
+    "zh": "提费替换",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-child-pays-for-parent",
+    "en": "Child Pays for Parent",
+    "zh": "子交易为父交易付费",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-transaction-relay",
+    "en": "Transaction Relay",
+    "zh": "交易中继",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-address-poisoning",
+    "en": "Address Poisoning",
+    "zh": "地址投毒",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-clipboard-hijacking",
+    "en": "Clipboard Hijacking",
+    "zh": "剪贴板劫持",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-recovery-scam",
+    "en": "Recovery Scam",
+    "zh": "找回资产骗局",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-backup-verification",
+    "en": "Backup Verification",
+    "zh": "备份验证",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-key-rotation",
+    "en": "Key Rotation",
+    "zh": "密钥轮换",
+    "track": "crypto",
+    "tags": [
+      "wallet"
+    ]
+  },
+  {
+    "id": "term-order-book",
+    "en": "Order Book",
+    "zh": "订单簿",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-bid",
+    "en": "Bid",
+    "zh": "买盘报价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-ask",
+    "en": "Ask",
+    "zh": "卖盘报价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-bid-ask-spread",
+    "en": "Bid-Ask Spread",
+    "zh": "买卖价差",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-market-depth",
+    "en": "Market Depth",
+    "zh": "市场深度",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-market-order",
+    "en": "Market Order",
+    "zh": "市价单",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-limit-order",
+    "en": "Limit Order",
+    "zh": "限价单",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-stop-order",
+    "en": "Stop Order",
+    "zh": "止损触发单",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-stop-limit-order",
+    "en": "Stop-Limit Order",
+    "zh": "触发限价单",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-trailing-stop",
+    "en": "Trailing Stop",
+    "zh": "移动止损",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-good-till-canceled",
+    "en": "Good Till Canceled",
+    "zh": "撤销前有效",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-immediate-or-cancel",
+    "en": "Immediate or Cancel",
+    "zh": "立即成交否则撤销",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-fill-or-kill",
+    "en": "Fill or Kill",
+    "zh": "全部成交否则取消",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-post-only",
+    "en": "Post Only",
+    "zh": "只挂单",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-reduce-only",
+    "en": "Reduce Only",
+    "zh": "只减仓",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-partial-fill",
+    "en": "Partial Fill",
+    "zh": "部分成交",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-maker",
+    "en": "Maker",
+    "zh": "挂单方",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-taker",
+    "en": "Taker",
+    "zh": "吃单方",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-trading-pair",
+    "en": "Trading Pair",
+    "zh": "交易对",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-execution-price",
+    "en": "Execution Price",
+    "zh": "成交价格",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-base-asset",
+    "en": "Base Asset",
+    "zh": "基础资产",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-quote-asset",
+    "en": "Quote Asset",
+    "zh": "计价资产",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-last-price",
+    "en": "Last Price",
+    "zh": "最新成交价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-mark-price",
+    "en": "Mark Price",
+    "zh": "标记价格",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-index-price",
+    "en": "Index Price",
+    "zh": "指数价格",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-price-impact",
+    "en": "Price Impact",
+    "zh": "价格影响",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-thin-order-book",
+    "en": "Thin Order Book",
+    "zh": "浅订单簿",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-order-matching",
+    "en": "Order Matching",
+    "zh": "订单撮合",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-self-trade-prevention",
+    "en": "Self-Trade Prevention",
+    "zh": "自成交防止",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-price-band",
+    "en": "Price Band",
+    "zh": "价格限制区间",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-cross-margin",
+    "en": "Cross Margin",
+    "zh": "全仓保证金",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-isolated-margin",
+    "en": "Isolated Margin",
+    "zh": "逐仓保证金",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-initial-margin",
+    "en": "Initial Margin",
+    "zh": "初始保证金",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-maintenance-margin",
+    "en": "Maintenance Margin",
+    "zh": "维持保证金",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-margin-call",
+    "en": "Margin Call",
+    "zh": "追加保证金通知",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-open-interest",
+    "en": "Open Interest",
+    "zh": "未平仓量",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-basis",
+    "en": "Basis",
+    "zh": "基差",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-settlement-price",
+    "en": "Settlement Price",
+    "zh": "结算价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-expiry-date",
+    "en": "Expiry Date",
+    "zh": "到期日",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-funding-payment",
+    "en": "Funding Payment",
+    "zh": "资金费支付",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-arbitrage",
+    "en": "Arbitrage",
+    "zh": "套利",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-market-making",
+    "en": "Market Making",
+    "zh": "做市",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-trading-volume",
+    "en": "Trading Volume",
+    "zh": "成交量",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-liquidity-fragmentation",
+    "en": "Liquidity Fragmentation",
+    "zh": "流动性碎片化",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-price-discovery",
+    "en": "Price Discovery",
+    "zh": "价格发现",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-order-flow",
+    "en": "Order Flow",
+    "zh": "订单流",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-volume-weighted-average-price",
+    "en": "Volume-Weighted Average Price",
+    "zh": "成交量加权平均价",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-realized-volatility",
+    "en": "Realized Volatility",
+    "zh": "已实现波动率",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-drawdown",
+    "en": "Drawdown",
+    "zh": "回撤",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-portfolio-exposure",
+    "en": "Portfolio Exposure",
+    "zh": "组合敞口",
+    "track": "crypto",
+    "tags": [
+      "trading"
+    ]
+  },
+  {
+    "id": "term-constant-product",
+    "en": "Constant Product",
+    "zh": "恒定乘积",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-pool-reserve",
+    "en": "Pool Reserve",
+    "zh": "资金池储备",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-swap-fee",
+    "en": "Swap Fee",
+    "zh": "兑换手续费",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-lp-token",
+    "en": "LP Token",
+    "zh": "流动性凭证代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquidity-provider",
+    "en": "Liquidity Provider (LP)",
+    "zh": "流动性提供者",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ],
+    "tip": "在 DeFi 中，LP 是向池子提供流动性的参与者；在基金募资场景，LP 也可能指 Limited Partner（有限合伙人）。"
+  },
+  {
+    "id": "term-concentrated-liquidity",
+    "en": "Concentrated Liquidity",
+    "zh": "集中流动性",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-price-range",
+    "en": "Price Range",
+    "zh": "价格区间",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-tick",
+    "en": "Tick",
+    "zh": "离散价格刻度",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-out-of-range",
+    "en": "Out of Range",
+    "zh": "超出做市区间",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-fee-tier",
+    "en": "Fee Tier",
+    "zh": "手续费档位",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-dex-aggregator",
+    "en": "DEX Aggregator",
+    "zh": "去中心化交易聚合器",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-swap-route",
+    "en": "Swap Route",
+    "zh": "兑换路径",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-multi-hop-swap",
+    "en": "Multi-hop Swap",
+    "zh": "多跳兑换",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-split-routing",
+    "en": "Split Routing",
+    "zh": "拆单路由",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-minimum-output",
+    "en": "Minimum Output",
+    "zh": "最低输出量",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-collateral-factor",
+    "en": "Collateral Factor",
+    "zh": "抵押系数",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-utilization-rate",
+    "en": "Utilization Rate",
+    "zh": "资金利用率",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-borrow-cap",
+    "en": "Borrow Cap",
+    "zh": "借款上限",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-supply-cap",
+    "en": "Supply Cap",
+    "zh": "存款上限",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-interest-rate-model",
+    "en": "Interest Rate Model",
+    "zh": "利率模型",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-health-factor",
+    "en": "Health Factor",
+    "zh": "健康因子",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-loan-to-value",
+    "en": "Loan-to-Value",
+    "zh": "贷款价值比",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquidation-threshold",
+    "en": "Liquidation Threshold",
+    "zh": "清算阈值",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquidation-bonus",
+    "en": "Liquidation Bonus",
+    "zh": "清算奖励",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-bad-debt",
+    "en": "Bad Debt",
+    "zh": "坏账",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-fiat-backed-stablecoin",
+    "en": "Fiat-backed Stablecoin",
+    "zh": "法币储备型稳定币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-crypto-backed-stablecoin",
+    "en": "Crypto-backed Stablecoin",
+    "zh": "加密资产抵押型稳定币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-algorithmic-stablecoin",
+    "en": "Algorithmic Stablecoin",
+    "zh": "算法稳定币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-peg",
+    "en": "Peg",
+    "zh": "锚定汇率",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-depeg",
+    "en": "Depeg",
+    "zh": "脱锚",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-yield-vault",
+    "en": "Yield Vault",
+    "zh": "收益金库",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-vault-share",
+    "en": "Vault Share",
+    "zh": "金库份额",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-auto-compounding",
+    "en": "Auto-compounding",
+    "zh": "自动复投",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-performance-fee",
+    "en": "Performance Fee",
+    "zh": "业绩费",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-withdrawal-queue",
+    "en": "Withdrawal Queue",
+    "zh": "提款队列",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-price-feed",
+    "en": "Price Feed",
+    "zh": "价格数据源",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-staleness",
+    "en": "Staleness",
+    "zh": "数据陈旧度",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-heartbeat-interval",
+    "en": "Heartbeat Interval",
+    "zh": "定期更新间隔",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-deviation-threshold",
+    "en": "Deviation Threshold",
+    "zh": "偏离更新阈值",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-oracle-manipulation",
+    "en": "Oracle Manipulation",
+    "zh": "预言机操纵",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquid-staking",
+    "en": "Liquid Staking",
+    "zh": "流动性质押",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquid-staking-token",
+    "en": "Liquid Staking Token",
+    "zh": "流动性质押代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-slashing",
+    "en": "Slashing",
+    "zh": "质押罚没",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-unbonding-period",
+    "en": "Unbonding Period",
+    "zh": "解质押等待期",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-validator-commission",
+    "en": "Validator Commission",
+    "zh": "验证者佣金",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-incentive-token",
+    "en": "Incentive Token",
+    "zh": "激励代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-reward-emission",
+    "en": "Reward Emission",
+    "zh": "奖励释放",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-annual-percentage-rate",
+    "en": "Annual Percentage Rate",
+    "zh": "年化利率",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-protocol-revenue",
+    "en": "Protocol Revenue",
+    "zh": "协议收入",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-total-borrowed",
+    "en": "Total Borrowed",
+    "zh": "总借款额",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-erc-20",
+    "en": "ERC-20",
+    "zh": "以太坊同质化代币标准",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-erc-721",
+    "en": "ERC-721",
+    "zh": "以太坊非同质化代币标准",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-erc-1155",
+    "en": "ERC-1155",
+    "zh": "以太坊多代币标准",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-token-id",
+    "en": "Token ID",
+    "zh": "代币编号",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-token-uri",
+    "en": "Token URI",
+    "zh": "代币元数据地址",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-metadata",
+    "en": "Metadata",
+    "zh": "元数据",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-trait",
+    "en": "Trait",
+    "zh": "藏品属性",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-rarity",
+    "en": "Rarity",
+    "zh": "稀有度",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-reveal",
+    "en": "Reveal",
+    "zh": "藏品揭晓",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-content-hash",
+    "en": "Content Hash",
+    "zh": "内容哈希",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-ipfs",
+    "en": "IPFS",
+    "zh": "星际文件系统",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-content-identifier",
+    "en": "Content Identifier",
+    "zh": "内容标识符",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-pinning",
+    "en": "Pinning",
+    "zh": "内容固定",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-gateway",
+    "en": "Gateway",
+    "zh": "网关",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-on-chain-art",
+    "en": "On-chain Art",
+    "zh": "链上艺术",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-generative-art",
+    "en": "Generative Art",
+    "zh": "生成艺术",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-collection",
+    "en": "Collection",
+    "zh": "藏品系列",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-public-mint",
+    "en": "Public Mint",
+    "zh": "公开铸造",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-floor-price",
+    "en": "Floor Price",
+    "zh": "地板价",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-creator-royalty",
+    "en": "Creator Royalty",
+    "zh": "创作者版税",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-listing",
+    "en": "Listing",
+    "zh": "挂牌出售",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-collection-offer",
+    "en": "Collection Offer",
+    "zh": "系列报价",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-token-offer",
+    "en": "Token Offer",
+    "zh": "单件报价",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-dutch-auction",
+    "en": "Dutch Auction",
+    "zh": "荷兰式拍卖",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-reserve-price",
+    "en": "Reserve Price",
+    "zh": "保留价",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-provenance",
+    "en": "Provenance",
+    "zh": "来源记录",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-license",
+    "en": "License",
+    "zh": "使用许可",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-token-gating",
+    "en": "Token Gating",
+    "zh": "代币门禁",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-membership-pass",
+    "en": "Membership Pass",
+    "zh": "会员通行证",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-redeem",
+    "en": "Redeem",
+    "zh": "权益兑换",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-og",
+    "en": "OG",
+    "zh": "早期老玩家",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-wen-lambo",
+    "en": "Wen Lambo",
+    "zh": "什么时候买得起兰博基尼",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-probably-nothing",
+    "en": "Probably Nothing",
+    "zh": "反话式看好",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-this-is-fine",
+    "en": "This Is Fine",
+    "zh": "用镇定反讽危机",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-it-is-what-it-is",
+    "en": "It Is What It Is",
+    "zh": "接受市场现实",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-whitelist-spot",
+    "en": "Whitelist Spot",
+    "zh": "白名单名额",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-community-mod",
+    "en": "Community Mod",
+    "zh": "社群管理员",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-raid",
+    "en": "Raid",
+    "zh": "社群集中互动",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-discord-role",
+    "en": "Discord Role",
+    "zh": "聊天服务器身份组",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-proof-of-attendance",
+    "en": "Proof of Attendance",
+    "zh": "出席证明",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-eligibility",
+    "en": "Eligibility",
+    "zh": "领取资格",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-claim-window",
+    "en": "Claim Window",
+    "zh": "领取窗口",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-merkle-claim",
+    "en": "Merkle Claim",
+    "zh": "默克尔证明领取",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-sybil-filter",
+    "en": "Sybil Filter",
+    "zh": "女巫过滤",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-retroactive-reward",
+    "en": "Retroactive Reward",
+    "zh": "追溯性奖励",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-wash-trading",
+    "en": "Wash Trading",
+    "zh": "洗售交易",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-fake-volume",
+    "en": "Fake Volume",
+    "zh": "虚假成交量",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-floor-sweeping",
+    "en": "Floor Sweeping",
+    "zh": "批量扫地板价",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-exit-liquidity",
+    "en": "Exit Liquidity",
+    "zh": "接盘流动性",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-paid-shill",
+    "en": "Paid Shill",
+    "zh": "有偿喊单",
+    "track": "crypto",
+    "tags": [
+      "nft"
+    ]
+  },
+  {
+    "id": "term-genesis-block",
+    "en": "Genesis Block",
+    "zh": "创世区块",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-block-header",
+    "en": "Block Header",
+    "zh": "区块头",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-block-height",
+    "en": "Block Height",
+    "zh": "区块高度",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-block-reward",
+    "en": "Block Reward",
+    "zh": "区块奖励",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-block-subsidy",
+    "en": "Block Subsidy",
+    "zh": "区块补贴",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-mining-pool",
+    "en": "Mining Pool",
+    "zh": "矿池",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-hash-rate",
+    "en": "Hash Rate",
+    "zh": "哈希率",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-mining-difficulty",
+    "en": "Mining Difficulty",
+    "zh": "挖矿难度",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-nonce",
+    "en": "Nonce",
+    "zh": "随机数",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-difficulty-adjustment",
+    "en": "Difficulty Adjustment",
+    "zh": "难度调整",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-segwit",
+    "en": "SegWit",
+    "zh": "隔离见证",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-taproot",
+    "en": "Taproot",
+    "zh": "主根升级",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-schnorr-signature",
+    "en": "Schnorr Signature",
+    "zh": "施诺尔签名",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-block-weight",
+    "en": "Block Weight",
+    "zh": "区块权重",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-bitcoin-improvement-proposal",
+    "en": "Bitcoin Improvement Proposal",
+    "zh": "比特币改进提案",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-lightning-network",
+    "en": "Lightning Network",
+    "zh": "闪电网络",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-payment-channel",
+    "en": "Payment Channel",
+    "zh": "支付通道",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-channel-capacity",
+    "en": "Channel Capacity",
+    "zh": "通道容量",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-lightning-invoice",
+    "en": "Lightning Invoice",
+    "zh": "闪电网络付款请求",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-htlc",
+    "en": "HTLC",
+    "zh": "哈希时间锁合约",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-slot",
+    "en": "Slot",
+    "zh": "时隙",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-epoch",
+    "en": "Epoch",
+    "zh": "纪元",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-attestation",
+    "en": "Attestation",
+    "zh": "验证者证明",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-finality",
+    "en": "Finality",
+    "zh": "最终性",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-checkpoint",
+    "en": "Checkpoint",
+    "zh": "检查点",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-full-node",
+    "en": "Full Node",
+    "zh": "全节点",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-archive-node",
+    "en": "Archive Node",
+    "zh": "归档节点",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-light-client",
+    "en": "Light Client",
+    "zh": "轻客户端",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-execution-client",
+    "en": "Execution Client",
+    "zh": "执行客户端",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-consensus-client",
+    "en": "Consensus Client",
+    "zh": "共识客户端",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-hard-fork",
+    "en": "Hard Fork",
+    "zh": "硬分叉",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-soft-fork",
+    "en": "Soft Fork",
+    "zh": "软分叉",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-chain-reorganization",
+    "en": "Chain Reorganization",
+    "zh": "链重组",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-fork-choice-rule",
+    "en": "Fork Choice Rule",
+    "zh": "分叉选择规则",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-orphan-block",
+    "en": "Orphan Block",
+    "zh": "孤块",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-merkle-root",
+    "en": "Merkle Root",
+    "zh": "默克尔根",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-merkle-proof",
+    "en": "Merkle Proof",
+    "zh": "默克尔证明",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-data-availability",
+    "en": "Data Availability",
+    "zh": "数据可用性",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-data-availability-sampling",
+    "en": "Data Availability Sampling",
+    "zh": "数据可用性采样",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-erasure-coding",
+    "en": "Erasure Coding",
+    "zh": "纠删编码",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-sequencer",
+    "en": "Sequencer",
+    "zh": "排序器",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-batch-submission",
+    "en": "Batch Submission",
+    "zh": "批次提交",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-fraud-proof",
+    "en": "Fraud Proof",
+    "zh": "欺诈证明",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-validity-proof",
+    "en": "Validity Proof",
+    "zh": "有效性证明",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-challenge-period",
+    "en": "Challenge Period",
+    "zh": "挑战期",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-canonical-bridge",
+    "en": "Canonical Bridge",
+    "zh": "官方跨链桥",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-forced-inclusion",
+    "en": "Forced Inclusion",
+    "zh": "强制纳入",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-escape-hatch",
+    "en": "Escape Hatch",
+    "zh": "紧急退出机制",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-withdrawal-finalization",
+    "en": "Withdrawal Finalization",
+    "zh": "提款最终确认",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-message-relayer",
+    "en": "Message Relayer",
+    "zh": "消息中继者",
+    "track": "crypto",
+    "tags": [
+      "scaling"
+    ]
+  },
+  {
+    "id": "term-token-generation-event",
+    "en": "Token Generation Event",
+    "zh": "代币生成事件",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-initial-allocation",
+    "en": "Initial Allocation",
+    "zh": "初始分配",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-treasury-allocation",
+    "en": "Treasury Allocation",
+    "zh": "财库分配",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-community-allocation",
+    "en": "Community Allocation",
+    "zh": "社区分配",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-launchpad",
+    "en": "Launchpad",
+    "zh": "项目发行平台",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-maximum-supply",
+    "en": "Maximum Supply",
+    "zh": "最大供应量",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-total-supply",
+    "en": "Total Supply",
+    "zh": "当前总供应量",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-token-unlock",
+    "en": "Token Unlock",
+    "zh": "代币解锁",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-emission-schedule",
+    "en": "Emission Schedule",
+    "zh": "释放时间表",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-vesting-schedule",
+    "en": "Vesting Schedule",
+    "zh": "归属时间表",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-governance-proposal",
+    "en": "Governance Proposal",
+    "zh": "治理提案",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-proposal-threshold",
+    "en": "Proposal Threshold",
+    "zh": "提案门槛",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-voting-period",
+    "en": "Voting Period",
+    "zh": "投票期",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-quorum",
+    "en": "Quorum",
+    "zh": "有效投票门槛",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-proposal-execution",
+    "en": "Proposal Execution",
+    "zh": "提案执行",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-vote-delegation",
+    "en": "Vote Delegation",
+    "zh": "投票权委托",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-delegate",
+    "en": "Delegate",
+    "zh": "投票代表",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-voting-power",
+    "en": "Voting Power",
+    "zh": "投票权重",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-token-weighted-voting",
+    "en": "Token-weighted Voting",
+    "zh": "代币加权投票",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-off-chain-voting",
+    "en": "Off-chain Voting",
+    "zh": "链下投票",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-dao-treasury",
+    "en": "DAO Treasury",
+    "zh": "DAO 财库",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-timelock",
+    "en": "Timelock",
+    "zh": "时间锁",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-execution-payload",
+    "en": "Execution Payload",
+    "zh": "执行载荷",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-governance-forum",
+    "en": "Governance Forum",
+    "zh": "治理论坛",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-temperature-check",
+    "en": "Temperature Check",
+    "zh": "意向投票",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-liquidity-mining",
+    "en": "Liquidity Mining",
+    "zh": "流动性挖矿",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-vote-escrow",
+    "en": "Vote Escrow",
+    "zh": "锁仓换投票权",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-gauge",
+    "en": "Gauge",
+    "zh": "激励权重投票池",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-incentive-campaign",
+    "en": "Incentive Campaign",
+    "zh": "激励活动",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-protocol-owned-liquidity",
+    "en": "Protocol-owned Liquidity",
+    "zh": "协议自有流动性",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-real-world-asset",
+    "en": "Real-world Asset",
+    "zh": "真实世界资产",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-asset-tokenization",
+    "en": "Asset Tokenization",
+    "zh": "资产代币化",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-tokenized-treasury",
+    "en": "Tokenized Treasury",
+    "zh": "代币化国债",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-special-purpose-vehicle",
+    "en": "Special Purpose Vehicle",
+    "zh": "特殊目的实体",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-redemption-window",
+    "en": "Redemption Window",
+    "zh": "赎回窗口",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-proof-of-reserves",
+    "en": "Proof of Reserves",
+    "zh": "储备证明",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-proof-of-liabilities",
+    "en": "Proof of Liabilities",
+    "zh": "负债证明",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-attestation-report",
+    "en": "Attestation Report",
+    "zh": "鉴证报告",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-segregated-custody",
+    "en": "Segregated Custody",
+    "zh": "隔离托管",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-reserve-composition",
+    "en": "Reserve Composition",
+    "zh": "储备构成",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-anti-money-laundering",
+    "en": "Anti-Money Laundering",
+    "zh": "反洗钱",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-sanctions-screening",
+    "en": "Sanctions Screening",
+    "zh": "制裁筛查",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-travel-rule",
+    "en": "Travel Rule",
+    "zh": "旅行规则",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-virtual-asset-service-provider",
+    "en": "Virtual Asset Service Provider",
+    "zh": "虚拟资产服务提供商",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-beneficial-owner",
+    "en": "Beneficial Owner",
+    "zh": "受益所有人",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-payment-rail",
+    "en": "Payment Rail",
+    "zh": "支付通道基础设施",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-on-ramp",
+    "en": "On-ramp",
+    "zh": "法币入金通道",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-off-ramp",
+    "en": "Off-ramp",
+    "zh": "法币出金通道",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-settlement-layer",
+    "en": "Settlement Layer",
+    "zh": "结算层",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-stablecoin-remittance",
+    "en": "Stablecoin Remittance",
+    "zh": "稳定币汇款",
+    "track": "crypto",
+    "tags": [
+      "governance"
+    ]
+  },
+  {
+    "id": "term-gas-limit",
+    "en": "Gas Limit",
+    "zh": "Gas 用量上限",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-base-fee",
+    "en": "Base Fee",
+    "zh": "基础费用",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-priority-fee",
+    "en": "Priority Fee",
+    "zh": "优先费",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-max-fee-per-gas",
+    "en": "Max Fee per Gas",
+    "zh": "每单位 Gas 最高费用",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-out-of-gas",
+    "en": "Out of Gas",
+    "zh": "Gas 耗尽",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-bytecode",
+    "en": "Bytecode",
+    "zh": "字节码",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-opcode",
+    "en": "Opcode",
+    "zh": "操作码",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-calldata",
+    "en": "Calldata",
+    "zh": "调用数据",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-storage-slot",
+    "en": "Storage Slot",
+    "zh": "存储槽",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-event-log",
+    "en": "Event Log",
+    "zh": "事件日志",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-function-selector",
+    "en": "Function Selector",
+    "zh": "函数选择器",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-contract-creation",
+    "en": "Contract Creation",
+    "zh": "合约创建",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-internal-call",
+    "en": "Internal Call",
+    "zh": "内部调用",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-static-call",
+    "en": "Static Call",
+    "zh": "静态调用",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-delegatecall",
+    "en": "Delegatecall",
+    "zh": "委托调用指令",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-externally-owned-account",
+    "en": "Externally Owned Account",
+    "zh": "外部拥有账户",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-contract-account",
+    "en": "Contract Account",
+    "zh": "合约账户",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-transaction-nonce",
+    "en": "Transaction Nonce",
+    "zh": "账户交易序号",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-message-signing",
+    "en": "Message Signing",
+    "zh": "消息签名",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-typed-data",
+    "en": "Typed Data",
+    "zh": "类型化数据",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-proxy-contract",
+    "en": "Proxy Contract",
+    "zh": "代理合约",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-implementation-contract",
+    "en": "Implementation Contract",
+    "zh": "实现合约",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-upgradeability",
+    "en": "Upgradeability",
+    "zh": "可升级性",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-access-control",
+    "en": "Access Control",
+    "zh": "访问控制",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-pause-guardian",
+    "en": "Pause Guardian",
+    "zh": "暂停监护人",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-block-explorer",
+    "en": "Block Explorer",
+    "zh": "区块浏览器",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-transaction-receipt",
+    "en": "Transaction Receipt",
+    "zh": "交易回执",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-execution-trace",
+    "en": "Execution Trace",
+    "zh": "执行跟踪",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-contract-verification",
+    "en": "Contract Verification",
+    "zh": "合约源码验证",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-pending-transaction",
+    "en": "Pending Transaction",
+    "zh": "待处理交易",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-security-audit",
+    "en": "Security Audit",
+    "zh": "安全审计",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-bug-bounty",
+    "en": "Bug Bounty",
+    "zh": "漏洞赏金",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-threat-model",
+    "en": "Threat Model",
+    "zh": "威胁模型",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-formal-verification",
+    "en": "Formal Verification",
+    "zh": "形式化验证",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-incident-response",
+    "en": "Incident Response",
+    "zh": "事件响应",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-reentrancy",
+    "en": "Reentrancy",
+    "zh": "重入",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-double-spending",
+    "en": "Double Spending",
+    "zh": "双花",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-sybil-attack",
+    "en": "Sybil Attack",
+    "zh": "女巫攻击",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-fifty-one-percent-attack",
+    "en": "Fifty-One Percent Attack",
+    "zh": "百分之五十一攻击",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-replay-attack",
+    "en": "Replay Attack",
+    "zh": "重放攻击",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-solana-program",
+    "en": "Solana Program",
+    "zh": "Solana 程序",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-program-derived-address",
+    "en": "Program Derived Address",
+    "zh": "程序派生地址",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-associated-token-account",
+    "en": "Associated Token Account",
+    "zh": "关联代币账户",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-recent-blockhash",
+    "en": "Recent Blockhash",
+    "zh": "近期区块哈希",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-compute-unit",
+    "en": "Compute Unit",
+    "zh": "计算单元",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-modular-blockchain",
+    "en": "Modular Blockchain",
+    "zh": "模块化区块链",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-appchain",
+    "en": "Appchain",
+    "zh": "应用链",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-shared-sequencing",
+    "en": "Shared Sequencing",
+    "zh": "共享排序",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-interoperability",
+    "en": "Interoperability",
+    "zh": "互操作性",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-decentralized-physical-infrastructure-network",
+    "en": "Decentralized Physical Infrastructure Network",
+    "zh": "去中心化实体基础设施网络",
+    "track": "crypto",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "term-lp-position",
+    "en": "LP Position",
+    "zh": "流动性仓位",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-lp-fee",
+    "en": "LP Fee",
+    "zh": "流动性提供者手续费",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-in-range-liquidity",
+    "en": "In-range Liquidity",
+    "zh": "区间内活跃流动性",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-tick-spacing",
+    "en": "Tick Spacing",
+    "zh": "价格刻度间距",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-range-order",
+    "en": "Range Order",
+    "zh": "区间订单",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-single-sided-liquidity",
+    "en": "Single-sided Liquidity",
+    "zh": "单边流动性",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-full-range-position",
+    "en": "Full-range Position",
+    "zh": "全价格区间仓位",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-position-manager",
+    "en": "Position Manager",
+    "zh": "仓位管理器",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-protocol-fee",
+    "en": "Protocol Fee",
+    "zh": "协议手续费",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-invariant",
+    "en": "Invariant",
+    "zh": "做市不变量",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-loss-versus-rebalancing",
+    "en": "Loss-versus-Rebalancing",
+    "zh": "相对再平衡损失",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-capital-efficiency",
+    "en": "Capital Efficiency",
+    "zh": "资本效率",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-inventory-risk",
+    "en": "Inventory Risk",
+    "zh": "库存风险",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-fee-apr",
+    "en": "Fee APR",
+    "zh": "手续费年化收益率",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquidity-rebalancing",
+    "en": "Liquidity Rebalancing",
+    "zh": "流动性再平衡",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-withdrawal-slippage",
+    "en": "Withdrawal Slippage",
+    "zh": "退出滑点",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquidity-bootstrapping-pool",
+    "en": "Liquidity Bootstrapping Pool",
+    "zh": "流动性引导池",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-curve-stableswap",
+    "en": "Curve StableSwap",
+    "zh": "Curve 稳定资产兑换机制",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-uniswap-hook",
+    "en": "Uniswap Hook",
+    "zh": "Uniswap 钩子合约",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-liquidity-migration",
+    "en": "Liquidity Migration",
+    "zh": "流动性迁移",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-efficiency-mode-e-mode",
+    "en": "Efficiency Mode (E-Mode)",
+    "zh": "高效借贷模式",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-isolation-mode",
+    "en": "Isolation Mode",
+    "zh": "隔离模式",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-siloed-borrowing",
+    "en": "Siloed Borrowing",
+    "zh": "单资产隔离借款",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-atoken",
+    "en": "aToken",
+    "zh": "Aave 存款凭证代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-variable-debt-token",
+    "en": "Variable Debt Token",
+    "zh": "浮动利率债务代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-debt-ceiling",
+    "en": "Debt Ceiling",
+    "zh": "债务上限",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-close-factor",
+    "en": "Close Factor",
+    "zh": "单次清算比例上限",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-reserve-factor",
+    "en": "Reserve Factor",
+    "zh": "储备因子",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-interest-rate-kink",
+    "en": "Interest Rate Kink",
+    "zh": "利率曲线拐点",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-collateral-swap",
+    "en": "Collateral Swap",
+    "zh": "抵押品置换",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-erc-4626",
+    "en": "ERC-4626",
+    "zh": "以太坊代币化金库标准",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-share-price",
+    "en": "Share Price",
+    "zh": "金库份额价格",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-net-asset-value-nav",
+    "en": "Net Asset Value (NAV)",
+    "zh": "资产净值",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-principal-token-pt",
+    "en": "Principal Token (PT)",
+    "zh": "本金代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-yield-token-yt",
+    "en": "Yield Token (YT)",
+    "zh": "收益权代币",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-yield-tokenization",
+    "en": "Yield Tokenization",
+    "zh": "收益权代币化",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-fixed-yield",
+    "en": "Fixed Yield",
+    "zh": "固定收益",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-maturity-date",
+    "en": "Maturity Date",
+    "zh": "到期日",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-redemption-fee",
+    "en": "Redemption Fee",
+    "zh": "赎回手续费",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-withdrawal-buffer",
+    "en": "Withdrawal Buffer",
+    "zh": "提款流动性缓冲",
+    "track": "crypto",
+    "tags": [
+      "defi"
+    ]
+  },
+  {
+    "id": "term-business-development-bd",
+    "en": "Business Development (BD)",
+    "zh": "商务拓展",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-strategic-partnership",
+    "en": "Strategic Partnership",
+    "zh": "战略合作",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-commercial-terms",
+    "en": "Commercial Terms",
+    "zh": "商务条款",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-non-disclosure-agreement-nda",
+    "en": "Non-disclosure Agreement (NDA)",
+    "zh": "保密协议",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-memorandum-of-understanding-mou",
+    "en": "Memorandum of Understanding (MOU)",
+    "zh": "谅解备忘录",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-letter-of-intent-loi",
+    "en": "Letter of Intent (LOI)",
+    "zh": "意向书",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-master-services-agreement-msa",
+    "en": "Master Services Agreement (MSA)",
+    "zh": "主服务协议",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-statement-of-work-sow",
+    "en": "Statement of Work (SOW)",
+    "zh": "工作说明书",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-service-level-agreement-sla",
+    "en": "Service Level Agreement (SLA)",
+    "zh": "服务级别协议",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-revenue-share",
+    "en": "Revenue Share",
+    "zh": "收入分成",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-limited-partner-lp",
+    "en": "Limited Partner (LP)",
+    "zh": "有限合伙人",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-general-partner-gp",
+    "en": "General Partner (GP)",
+    "zh": "普通合伙人",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-term-sheet",
+    "en": "Term Sheet",
+    "zh": "投资条款清单",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-due-diligence",
+    "en": "Due Diligence",
+    "zh": "尽职调查",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-cap-table",
+    "en": "Cap Table",
+    "zh": "股权结构表",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-data-room",
+    "en": "Data Room",
+    "zh": "尽调资料室",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-safe",
+    "en": "SAFE",
+    "zh": "未来股权简单协议",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-valuation-cap",
+    "en": "Valuation Cap",
+    "zh": "估值上限",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-pro-rata-rights",
+    "en": "Pro Rata Rights",
+    "zh": "按比例跟投权",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-side-letter",
+    "en": "Side Letter",
+    "zh": "补充协议函",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-listing-application",
+    "en": "Listing Application",
+    "zh": "上币申请",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-listing-agreement",
+    "en": "Listing Agreement",
+    "zh": "上币协议",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-market-maker-mandate",
+    "en": "Market Maker Mandate",
+    "zh": "做市委托范围",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-liquidity-commitment",
+    "en": "Liquidity Commitment",
+    "zh": "流动性承诺",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-co-marketing",
+    "en": "Co-marketing",
+    "zh": "联合营销",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-go-to-market-strategy-gtm",
+    "en": "Go-to-market Strategy (GTM)",
+    "zh": "市场进入策略",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-integration-milestone",
+    "en": "Integration Milestone",
+    "zh": "集成里程碑",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-partner-enablement",
+    "en": "Partner Enablement",
+    "zh": "合作伙伴赋能",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-grant-program",
+    "en": "Grant Program",
+    "zh": "资助计划",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-ecosystem-fund",
+    "en": "Ecosystem Fund",
+    "zh": "生态基金",
+    "track": "crypto",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "term-multi-party-computation-mpc",
+    "en": "Multi-party Computation (MPC)",
+    "zh": "多方安全计算",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-omnibus-wallet",
+    "en": "Omnibus Wallet",
+    "zh": "汇总托管钱包",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-segregated-wallet",
+    "en": "Segregated Wallet",
+    "zh": "独立托管钱包",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-vault-account",
+    "en": "Vault Account",
+    "zh": "金库账户",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-deposit-memo",
+    "en": "Deposit Memo",
+    "zh": "充值备注标识",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-sweep-transaction",
+    "en": "Sweep Transaction",
+    "zh": "资金归集交易",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-transaction-approval-policy",
+    "en": "Transaction Approval Policy",
+    "zh": "交易审批策略",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-withdrawal-allowlist",
+    "en": "Withdrawal Allowlist",
+    "zh": "提币地址白名单",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-treasury-operations",
+    "en": "Treasury Operations",
+    "zh": "资金运营",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-key-recovery-procedure",
+    "en": "Key Recovery Procedure",
+    "zh": "密钥恢复流程",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-request-for-quote-rfq",
+    "en": "Request for Quote (RFQ)",
+    "zh": "询价请求",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-over-the-counter-otc",
+    "en": "Over-the-counter (OTC)",
+    "zh": "场外交易",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-prime-brokerage",
+    "en": "Prime Brokerage",
+    "zh": "主经纪服务",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-settlement-instruction",
+    "en": "Settlement Instruction",
+    "zh": "结算指令",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-delivery-versus-payment-dvp",
+    "en": "Delivery versus Payment (DvP)",
+    "zh": "券款对付",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-settlement-finality",
+    "en": "Settlement Finality",
+    "zh": "结算终局性",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-trade-confirmation",
+    "en": "Trade Confirmation",
+    "zh": "成交确认",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-reconciliation",
+    "en": "Reconciliation",
+    "zh": "对账",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-settlement-break",
+    "en": "Settlement Break",
+    "zh": "结算差异",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-counterparty-exposure",
+    "en": "Counterparty Exposure",
+    "zh": "交易对手敞口",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-know-your-business-kyb",
+    "en": "Know Your Business (KYB)",
+    "zh": "企业客户身份核验",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-customer-due-diligence-cdd",
+    "en": "Customer Due Diligence (CDD)",
+    "zh": "客户尽职调查",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-enhanced-due-diligence-edd",
+    "en": "Enhanced Due Diligence (EDD)",
+    "zh": "强化尽职调查",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-source-of-funds",
+    "en": "Source of Funds",
+    "zh": "资金来源",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-source-of-wealth",
+    "en": "Source of Wealth",
+    "zh": "财富来源",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-transaction-monitoring",
+    "en": "Transaction Monitoring",
+    "zh": "交易监测",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-suspicious-activity-report-sar",
+    "en": "Suspicious Activity Report (SAR)",
+    "zh": "可疑活动报告",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-wallet-screening",
+    "en": "Wallet Screening",
+    "zh": "钱包风险筛查",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-risk-appetite",
+    "en": "Risk Appetite",
+    "zh": "风险偏好",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  },
+  {
+    "id": "term-business-continuity-plan-bcp",
+    "en": "Business Continuity Plan (BCP)",
+    "zh": "业务连续性计划",
+    "track": "crypto",
+    "tags": [
+      "institutional"
+    ]
+  }
+]

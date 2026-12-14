@@ -1,0 +1,4212 @@
+[
+  {
+    "id": "lesson-01",
+    "title": "比特币、以太坊与钱包",
+    "termIds": [
+      "term-bitcoin",
+      "term-ethereum",
+      "term-blockchain",
+      "term-satoshi",
+      "term-halving",
+      "term-mining",
+      "term-pow",
+      "term-pos",
+      "term-wallet",
+      "term-seed-phrase"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bitcoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ethereum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-blockchain"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-satoshi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-halving"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mining"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pos"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-seed-phrase"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-bitcoin",
+          "term-ethereum",
+          "term-blockchain"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-bitcoin"
+      }
+    ]
+  },
+  {
+    "id": "lesson-02",
+    "title": "密钥与链上费用",
+    "termIds": [
+      "term-private-key",
+      "term-public-key",
+      "term-self-custody",
+      "term-cold-wallet",
+      "term-hot-wallet",
+      "term-hardware-wallet",
+      "term-gas",
+      "term-gas-fee",
+      "term-gwei",
+      "term-wei"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-private-key"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-public-key"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-self-custody"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-cold-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hot-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hardware-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gas"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gas-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gwei"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wei"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-private-key",
+          "term-public-key",
+          "term-self-custody"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-ethereum"
+      }
+    ]
+  },
+  {
+    "id": "lesson-03",
+    "title": "交易费用与稳定币",
+    "termIds": [
+      "term-mev",
+      "term-sandwich",
+      "term-front-running",
+      "term-back-running",
+      "term-dex",
+      "term-cex",
+      "term-kyc",
+      "term-stablecoin",
+      "term-usdt",
+      "term-usdc"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mev"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-sandwich"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-front-running"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-back-running"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dex"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-cex"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-kyc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-stablecoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-usdt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-usdc"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-mev",
+          "term-sandwich",
+          "term-front-running"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-self-custody"
+      }
+    ]
+  },
+  {
+    "id": "lesson-04",
+    "title": "链上兑换与流动性",
+    "termIds": [
+      "term-dai",
+      "term-swap",
+      "term-defi",
+      "term-liquidity",
+      "term-amm",
+      "term-liquidity-pool",
+      "term-slippage",
+      "term-impermanent-loss",
+      "term-flash-loan",
+      "term-yield"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dai"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-swap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-defi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-amm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-pool"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-slippage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-impermanent-loss"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-flash-loan"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-yield"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-dai",
+          "term-swap",
+          "term-defi"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-back-running"
+      }
+    ]
+  },
+  {
+    "id": "lesson-05",
+    "title": "借贷、质押与收益",
+    "termIds": [
+      "term-apy",
+      "term-tvl",
+      "term-staking",
+      "term-yield-farming",
+      "term-restaking",
+      "term-eigenlayer",
+      "term-nft",
+      "term-mint",
+      "term-airdrop",
+      "term-whitelist"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-apy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-tvl"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-staking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-yield-farming"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-restaking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-eigenlayer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-nft"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-airdrop"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-whitelist"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-apy",
+          "term-tvl",
+          "term-staking"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-amm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-06",
+    "title": "NFT、白名单与空投",
+    "termIds": [
+      "term-mint-pass",
+      "term-soulbound",
+      "term-snapshot",
+      "term-rugpull",
+      "term-honeypot",
+      "term-phishing",
+      "term-approve",
+      "term-allowance",
+      "term-revoke",
+      "term-drainer"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mint-pass"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-soulbound"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-snapshot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-rugpull"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-honeypot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-phishing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-approve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-allowance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-revoke"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-drainer"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-mint-pass",
+          "term-soulbound",
+          "term-snapshot"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-eigenlayer"
+      }
+    ]
+  },
+  {
+    "id": "lesson-07",
+    "title": "资产授权与骗局",
+    "termIds": [
+      "term-signature",
+      "term-bridge",
+      "term-layer2",
+      "term-rollup",
+      "term-zk-rollup",
+      "term-optimistic-rollup",
+      "term-wrapped-token",
+      "term-mainnet",
+      "term-testnet",
+      "term-smart-contract"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-signature"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bridge"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-layer2"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-rollup"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-zk-rollup"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-optimistic-rollup"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wrapped-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mainnet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-testnet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-smart-contract"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-signature",
+          "term-bridge",
+          "term-layer2"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-approve"
+      }
+    ]
+  },
+  {
+    "id": "lesson-08",
+    "title": "跨链、主网和测试网",
+    "termIds": [
+      "term-evm",
+      "term-abi",
+      "term-faucet",
+      "term-dapp",
+      "term-oracle",
+      "term-onchain",
+      "term-offchain",
+      "term-validator",
+      "term-node",
+      "term-hash"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-evm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-abi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-faucet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dapp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-oracle"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-onchain"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-offchain"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-validator"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-node"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hash"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-evm",
+          "term-abi",
+          "term-faucet"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-mainnet"
+      }
+    ]
+  },
+  {
+    "id": "lesson-09",
+    "title": "智能合约与链上数据",
+    "termIds": [
+      "term-block",
+      "term-confirmation",
+      "term-mempool",
+      "term-address",
+      "term-checksum",
+      "term-hex",
+      "term-blob",
+      "term-danksharding",
+      "term-proto-danksharding",
+      "term-pbs"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-confirmation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mempool"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-address"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-checksum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hex"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-blob"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-danksharding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proto-danksharding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pbs"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-block",
+          "term-confirmation",
+          "term-mempool"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-node"
+      }
+    ]
+  },
+  {
+    "id": "lesson-10",
+    "title": "区块确认与以太坊扩容",
+    "termIds": [
+      "term-builder",
+      "term-searcher",
+      "term-account-abstraction",
+      "term-eip-4337",
+      "term-bundler",
+      "term-paymaster",
+      "term-intent",
+      "term-multisig",
+      "term-seed",
+      "term-mnemonic"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-builder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-searcher"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-account-abstraction"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-eip-4337"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bundler"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-paymaster"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-intent"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-multisig"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-seed"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mnemonic"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-builder",
+          "term-searcher",
+          "term-account-abstraction"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-pbs"
+      }
+    ]
+  },
+  {
+    "id": "lesson-11",
+    "title": "账户抽象与 DAO",
+    "termIds": [
+      "term-governance",
+      "term-dao",
+      "term-governance-token",
+      "term-quadratic-voting",
+      "term-tokenomics",
+      "term-vesting",
+      "term-cliff",
+      "term-fdv",
+      "term-mc",
+      "term-circulating-supply"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-governance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dao"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-governance-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-quadratic-voting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-tokenomics"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-vesting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-cliff"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fdv"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-circulating-supply"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-governance",
+          "term-dao",
+          "term-governance-token"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-builder"
+      }
+    ]
+  },
+  {
+    "id": "lesson-12",
+    "title": "代币治理与供应量",
+    "termIds": [
+      "term-burn",
+      "term-ath",
+      "term-altcoin",
+      "term-memecoin",
+      "term-spot",
+      "term-perp",
+      "term-leverage",
+      "term-margin",
+      "term-funding-rate",
+      "term-collateral"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-burn"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ath"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-altcoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-memecoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-spot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-perp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-leverage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-funding-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-collateral"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-burn",
+          "term-ath",
+          "term-altcoin"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-dao"
+      }
+    ]
+  },
+  {
+    "id": "lesson-13",
+    "title": "衍生品和杠杆",
+    "termIds": [
+      "term-lending",
+      "term-liquidation",
+      "term-liquidation-price",
+      "term-long",
+      "term-short",
+      "term-bull",
+      "term-bear",
+      "term-dca",
+      "term-hodl",
+      "term-bagholder"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-lending"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidation-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-long"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-short"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bull"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bear"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dca"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hodl"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bagholder"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-lending",
+          "term-liquidation",
+          "term-liquidation-price"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-altcoin"
+      }
+    ]
+  },
+  {
+    "id": "lesson-14",
+    "title": "持仓黑话与市场情绪",
+    "termIds": [
+      "term-diamond-hands",
+      "term-paper-hands",
+      "term-whale",
+      "term-shrimp",
+      "term-rekt",
+      "term-fomo",
+      "term-fud",
+      "term-dyor",
+      "term-pump",
+      "term-dump"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-diamond-hands"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-paper-hands"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-whale"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-shrimp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-rekt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fomo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fud"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dyor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pump"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dump"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-diamond-hands",
+          "term-paper-hands",
+          "term-whale"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-long"
+      }
+    ]
+  },
+  {
+    "id": "lesson-15",
+    "title": "社群聊天和行情黑话",
+    "termIds": [
+      "term-moon",
+      "term-shill",
+      "term-degen",
+      "term-wagmi",
+      "term-ngmi",
+      "term-gm",
+      "term-ser",
+      "term-wen",
+      "term-alpha",
+      "term-beta"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-moon"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-shill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-degen"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wagmi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ngmi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ser"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wen"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-alpha"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-beta"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-moon",
+          "term-shill",
+          "term-degen"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-rekt"
+      }
+    ]
+  },
+  {
+    "id": "lesson-16",
+    "title": "地址与所有权 · 助记词标准",
+    "termIds": [
+      "term-custody",
+      "term-watch-only-wallet",
+      "term-receiving-address",
+      "term-change-address",
+      "term-address-reuse",
+      "term-bip-39",
+      "term-passphrase",
+      "term-entropy",
+      "term-checksum-word",
+      "term-seed-backup"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-custody"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-watch-only-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-receiving-address"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-change-address"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-address-reuse"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bip-39"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-passphrase"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-entropy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-checksum-word"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-seed-backup"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-custody",
+          "term-watch-only-wallet",
+          "term-receiving-address"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-gm"
+      }
+    ]
+  },
+  {
+    "id": "lesson-17",
+    "title": "派生与账户 · 签名与设备",
+    "termIds": [
+      "term-hd-wallet",
+      "term-derivation-path",
+      "term-extended-public-key",
+      "term-account-index",
+      "term-gap-limit",
+      "term-air-gapped-wallet",
+      "term-psbt",
+      "term-signing-device",
+      "term-blind-signing",
+      "term-clear-signing"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hd-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-derivation-path"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-extended-public-key"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-account-index"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gap-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-air-gapped-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-psbt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-signing-device"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-blind-signing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-clear-signing"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-hd-wallet",
+          "term-derivation-path",
+          "term-extended-public-key"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-passphrase"
+      }
+    ]
+  },
+  {
+    "id": "lesson-18",
+    "title": "多签与恢复 · 账户权限",
+    "termIds": [
+      "term-threshold-signature",
+      "term-social-recovery",
+      "term-recovery-guardian",
+      "term-signing-quorum",
+      "term-key-sharding",
+      "term-session-key",
+      "term-spending-limit",
+      "term-transaction-simulation",
+      "term-permission-scope",
+      "term-delegated-signing"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-threshold-signature"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-social-recovery"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-recovery-guardian"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-signing-quorum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-key-sharding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-session-key"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-spending-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-simulation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-permission-scope"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-delegated-signing"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-threshold-signature",
+          "term-social-recovery",
+          "term-recovery-guardian"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-signing-device"
+      }
+    ]
+  },
+  {
+    "id": "lesson-19",
+    "title": "钱包连接 · 比特币的交易模型",
+    "termIds": [
+      "term-walletconnect",
+      "term-injected-provider",
+      "term-network-switch",
+      "term-chain-id",
+      "term-connection-request",
+      "term-utxo",
+      "term-transaction-input",
+      "term-transaction-output",
+      "term-dust-output",
+      "term-coin-selection"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-walletconnect"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-injected-provider"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-network-switch"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-chain-id"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-connection-request"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-utxo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-input"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-output"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dust-output"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-coin-selection"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-walletconnect",
+          "term-injected-provider",
+          "term-network-switch"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-permission-scope"
+      }
+    ]
+  },
+  {
+    "id": "lesson-20",
+    "title": "交易广播与加速 · 钱包安全复盘",
+    "termIds": [
+      "term-transaction-id",
+      "term-fee-rate",
+      "term-replace-by-fee",
+      "term-child-pays-for-parent",
+      "term-transaction-relay",
+      "term-address-poisoning",
+      "term-clipboard-hijacking",
+      "term-recovery-scam",
+      "term-backup-verification",
+      "term-key-rotation"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-id"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fee-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-replace-by-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-child-pays-for-parent"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-relay"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-address-poisoning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-clipboard-hijacking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-recovery-scam"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-backup-verification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-key-rotation"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-transaction-id",
+          "term-fee-rate",
+          "term-replace-by-fee"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-coin-selection"
+      }
+    ]
+  },
+  {
+    "id": "lesson-21",
+    "title": "认识订单簿 · 下单方式",
+    "termIds": [
+      "term-order-book",
+      "term-bid",
+      "term-ask",
+      "term-bid-ask-spread",
+      "term-market-depth",
+      "term-market-order",
+      "term-limit-order",
+      "term-stop-order",
+      "term-stop-limit-order",
+      "term-trailing-stop"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-order-book"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bid"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ask"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bid-ask-spread"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-market-depth"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-market-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-limit-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-stop-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-stop-limit-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-trailing-stop"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-order-book",
+          "term-bid",
+          "term-ask"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-transaction-id"
+      }
+    ]
+  },
+  {
+    "id": "lesson-22",
+    "title": "订单有效期 · 成交与费用",
+    "termIds": [
+      "term-good-till-canceled",
+      "term-immediate-or-cancel",
+      "term-fill-or-kill",
+      "term-post-only",
+      "term-reduce-only",
+      "term-partial-fill",
+      "term-maker",
+      "term-taker",
+      "term-trading-pair",
+      "term-execution-price"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-good-till-canceled"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-immediate-or-cancel"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fill-or-kill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-post-only"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reduce-only"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-partial-fill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-maker"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-taker"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-trading-pair"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-execution-price"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-good-till-canceled",
+          "term-immediate-or-cancel",
+          "term-fill-or-kill"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-bid"
+      }
+    ]
+  },
+  {
+    "id": "lesson-23",
+    "title": "读懂行情 · 订单风险",
+    "termIds": [
+      "term-base-asset",
+      "term-quote-asset",
+      "term-last-price",
+      "term-mark-price",
+      "term-index-price",
+      "term-price-impact",
+      "term-thin-order-book",
+      "term-order-matching",
+      "term-self-trade-prevention",
+      "term-price-band"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-base-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-quote-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-last-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mark-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-index-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-price-impact"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-thin-order-book"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-order-matching"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-self-trade-prevention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-price-band"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-base-asset",
+          "term-quote-asset",
+          "term-last-price"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-fill-or-kill"
+      }
+    ]
+  },
+  {
+    "id": "lesson-24",
+    "title": "仓位和保证金 · 合约的运行",
+    "termIds": [
+      "term-cross-margin",
+      "term-isolated-margin",
+      "term-initial-margin",
+      "term-maintenance-margin",
+      "term-margin-call",
+      "term-open-interest",
+      "term-basis",
+      "term-settlement-price",
+      "term-expiry-date",
+      "term-funding-payment"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-cross-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-isolated-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-initial-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-maintenance-margin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-margin-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-open-interest"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-basis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-settlement-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-expiry-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-funding-payment"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-cross-margin",
+          "term-isolated-margin",
+          "term-initial-margin"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-mark-price"
+      }
+    ]
+  },
+  {
+    "id": "lesson-25",
+    "title": "市场结构 · 市场数据复盘",
+    "termIds": [
+      "term-arbitrage",
+      "term-market-making",
+      "term-trading-volume",
+      "term-liquidity-fragmentation",
+      "term-price-discovery",
+      "term-order-flow",
+      "term-volume-weighted-average-price",
+      "term-realized-volatility",
+      "term-drawdown",
+      "term-portfolio-exposure"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-arbitrage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-market-making"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-trading-volume"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-fragmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-price-discovery"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-order-flow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-volume-weighted-average-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-realized-volatility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-drawdown"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-portfolio-exposure"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-arbitrage",
+          "term-market-making",
+          "term-trading-volume"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-margin-call"
+      }
+    ]
+  },
+  {
+    "id": "lesson-26",
+    "title": "兑换池的结构 · 集中流动性",
+    "termIds": [
+      "term-constant-product",
+      "term-pool-reserve",
+      "term-swap-fee",
+      "term-lp-token",
+      "term-liquidity-provider",
+      "term-concentrated-liquidity",
+      "term-price-range",
+      "term-tick",
+      "term-out-of-range",
+      "term-fee-tier"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-constant-product"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pool-reserve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-swap-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-lp-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-provider"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-concentrated-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-price-range"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-tick"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-out-of-range"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fee-tier"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-constant-product",
+          "term-pool-reserve",
+          "term-swap-fee"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-order-flow"
+      }
+    ]
+  },
+  {
+    "id": "lesson-27",
+    "title": "流动性路由 · 借贷池",
+    "termIds": [
+      "term-dex-aggregator",
+      "term-swap-route",
+      "term-multi-hop-swap",
+      "term-split-routing",
+      "term-minimum-output",
+      "term-collateral-factor",
+      "term-utilization-rate",
+      "term-borrow-cap",
+      "term-supply-cap",
+      "term-interest-rate-model"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dex-aggregator"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-swap-route"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-multi-hop-swap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-split-routing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-minimum-output"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-collateral-factor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-utilization-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-borrow-cap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-supply-cap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-interest-rate-model"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-dex-aggregator",
+          "term-swap-route",
+          "term-multi-hop-swap"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-price-range"
+      }
+    ]
+  },
+  {
+    "id": "lesson-28",
+    "title": "借贷健康度 · 稳定币机制",
+    "termIds": [
+      "term-health-factor",
+      "term-loan-to-value",
+      "term-liquidation-threshold",
+      "term-liquidation-bonus",
+      "term-bad-debt",
+      "term-fiat-backed-stablecoin",
+      "term-crypto-backed-stablecoin",
+      "term-algorithmic-stablecoin",
+      "term-peg",
+      "term-depeg"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-health-factor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-loan-to-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidation-threshold"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidation-bonus"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bad-debt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fiat-backed-stablecoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-crypto-backed-stablecoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-algorithmic-stablecoin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-peg"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-depeg"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-health-factor",
+          "term-loan-to-value",
+          "term-liquidation-threshold"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-borrow-cap"
+      }
+    ]
+  },
+  {
+    "id": "lesson-29",
+    "title": "金库和策略 · 预言机失效",
+    "termIds": [
+      "term-yield-vault",
+      "term-vault-share",
+      "term-auto-compounding",
+      "term-performance-fee",
+      "term-withdrawal-queue",
+      "term-price-feed",
+      "term-staleness",
+      "term-heartbeat-interval",
+      "term-deviation-threshold",
+      "term-oracle-manipulation"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-yield-vault"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-vault-share"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-auto-compounding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-performance-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-withdrawal-queue"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-price-feed"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-staleness"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-heartbeat-interval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-deviation-threshold"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-oracle-manipulation"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-yield-vault",
+          "term-vault-share",
+          "term-auto-compounding"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-peg"
+      }
+    ]
+  },
+  {
+    "id": "lesson-30",
+    "title": "质押衍生品 · 收益风险复盘",
+    "termIds": [
+      "term-liquid-staking",
+      "term-liquid-staking-token",
+      "term-slashing",
+      "term-unbonding-period",
+      "term-validator-commission",
+      "term-incentive-token",
+      "term-reward-emission",
+      "term-annual-percentage-rate",
+      "term-protocol-revenue",
+      "term-total-borrowed"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquid-staking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquid-staking-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-slashing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-unbonding-period"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-validator-commission"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-incentive-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reward-emission"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-annual-percentage-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-protocol-revenue"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-total-borrowed"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-liquid-staking",
+          "term-liquid-staking-token",
+          "term-slashing"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-oracle-manipulation"
+      }
+    ]
+  },
+  {
+    "id": "lesson-31",
+    "title": "代币标准 · 藏品元数据",
+    "termIds": [
+      "term-erc-20",
+      "term-erc-721",
+      "term-erc-1155",
+      "term-token-id",
+      "term-token-uri",
+      "term-metadata",
+      "term-trait",
+      "term-rarity",
+      "term-reveal",
+      "term-content-hash"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-erc-20"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-erc-721"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-erc-1155"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-id"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-uri"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-metadata"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-trait"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-rarity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reveal"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-content-hash"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-erc-20",
+          "term-erc-721",
+          "term-erc-1155"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-liquid-staking"
+      }
+    ]
+  },
+  {
+    "id": "lesson-32",
+    "title": "内容存储 · 发行与交易",
+    "termIds": [
+      "term-ipfs",
+      "term-content-identifier",
+      "term-pinning",
+      "term-gateway",
+      "term-on-chain-art",
+      "term-generative-art",
+      "term-collection",
+      "term-public-mint",
+      "term-floor-price",
+      "term-creator-royalty"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ipfs"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-content-identifier"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pinning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gateway"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-on-chain-art"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-generative-art"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-collection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-public-mint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-floor-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-creator-royalty"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-ipfs",
+          "term-content-identifier",
+          "term-pinning"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-erc-721"
+      }
+    ]
+  },
+  {
+    "id": "lesson-33",
+    "title": "NFT 市场 · 归属与权益",
+    "termIds": [
+      "term-listing",
+      "term-collection-offer",
+      "term-token-offer",
+      "term-dutch-auction",
+      "term-reserve-price",
+      "term-provenance",
+      "term-license",
+      "term-token-gating",
+      "term-membership-pass",
+      "term-redeem"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-listing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-collection-offer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-offer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dutch-auction"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reserve-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-provenance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-license"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-gating"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-membership-pass"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-redeem"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-listing",
+          "term-collection-offer",
+          "term-token-offer"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-pinning"
+      }
+    ]
+  },
+  {
+    "id": "lesson-34",
+    "title": "迷因语境 · 社群参与",
+    "termIds": [
+      "term-og",
+      "term-wen-lambo",
+      "term-probably-nothing",
+      "term-this-is-fine",
+      "term-it-is-what-it-is",
+      "term-whitelist-spot",
+      "term-community-mod",
+      "term-raid",
+      "term-discord-role",
+      "term-proof-of-attendance"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-og"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wen-lambo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-probably-nothing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-this-is-fine"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-it-is-what-it-is"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-whitelist-spot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-community-mod"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-raid"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-discord-role"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proof-of-attendance"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-og",
+          "term-wen-lambo",
+          "term-probably-nothing"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-dutch-auction"
+      }
+    ]
+  },
+  {
+    "id": "lesson-35",
+    "title": "激励和空投 · 识别炒作",
+    "termIds": [
+      "term-eligibility",
+      "term-claim-window",
+      "term-merkle-claim",
+      "term-sybil-filter",
+      "term-retroactive-reward",
+      "term-wash-trading",
+      "term-fake-volume",
+      "term-floor-sweeping",
+      "term-exit-liquidity",
+      "term-paid-shill"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-eligibility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-claim-window"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-merkle-claim"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-sybil-filter"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-retroactive-reward"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wash-trading"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fake-volume"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-floor-sweeping"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-exit-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-paid-shill"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-eligibility",
+          "term-claim-window",
+          "term-merkle-claim"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-it-is-what-it-is"
+      }
+    ]
+  },
+  {
+    "id": "lesson-36",
+    "title": "比特币区块 · 矿工怎样工作",
+    "termIds": [
+      "term-genesis-block",
+      "term-block-header",
+      "term-block-height",
+      "term-block-reward",
+      "term-block-subsidy",
+      "term-mining-pool",
+      "term-hash-rate",
+      "term-mining-difficulty",
+      "term-nonce",
+      "term-difficulty-adjustment"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-genesis-block"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block-header"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block-height"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block-reward"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block-subsidy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mining-pool"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hash-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-mining-difficulty"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-nonce"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-difficulty-adjustment"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-genesis-block",
+          "term-block-header",
+          "term-block-height"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-wash-trading"
+      }
+    ]
+  },
+  {
+    "id": "lesson-37",
+    "title": "比特币升级 · 闪电网络",
+    "termIds": [
+      "term-segwit",
+      "term-taproot",
+      "term-schnorr-signature",
+      "term-block-weight",
+      "term-bitcoin-improvement-proposal",
+      "term-lightning-network",
+      "term-payment-channel",
+      "term-channel-capacity",
+      "term-lightning-invoice",
+      "term-htlc"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-segwit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-taproot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-schnorr-signature"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block-weight"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bitcoin-improvement-proposal"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-lightning-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-payment-channel"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-channel-capacity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-lightning-invoice"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-htlc"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-segwit",
+          "term-taproot",
+          "term-schnorr-signature"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-hash-rate"
+      }
+    ]
+  },
+  {
+    "id": "lesson-38",
+    "title": "以太坊共识 · 节点和客户端",
+    "termIds": [
+      "term-slot",
+      "term-epoch",
+      "term-attestation",
+      "term-finality",
+      "term-checkpoint",
+      "term-full-node",
+      "term-archive-node",
+      "term-light-client",
+      "term-execution-client",
+      "term-consensus-client"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-slot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-epoch"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-attestation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-finality"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-checkpoint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-full-node"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-archive-node"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-light-client"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-execution-client"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-consensus-client"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-slot",
+          "term-epoch",
+          "term-attestation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-channel-capacity"
+      }
+    ]
+  },
+  {
+    "id": "lesson-39",
+    "title": "分叉与重组 · 证明与可用性",
+    "termIds": [
+      "term-hard-fork",
+      "term-soft-fork",
+      "term-chain-reorganization",
+      "term-fork-choice-rule",
+      "term-orphan-block",
+      "term-merkle-root",
+      "term-merkle-proof",
+      "term-data-availability",
+      "term-data-availability-sampling",
+      "term-erasure-coding"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-hard-fork"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-soft-fork"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-chain-reorganization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fork-choice-rule"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-orphan-block"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-merkle-root"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-merkle-proof"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-data-availability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-data-availability-sampling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-erasure-coding"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-hard-fork",
+          "term-soft-fork",
+          "term-chain-reorganization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-execution-client"
+      }
+    ]
+  },
+  {
+    "id": "lesson-40",
+    "title": "Rollup 部件 · 跨链和退出",
+    "termIds": [
+      "term-sequencer",
+      "term-batch-submission",
+      "term-fraud-proof",
+      "term-validity-proof",
+      "term-challenge-period",
+      "term-canonical-bridge",
+      "term-forced-inclusion",
+      "term-escape-hatch",
+      "term-withdrawal-finalization",
+      "term-message-relayer"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-sequencer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-batch-submission"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fraud-proof"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-validity-proof"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-challenge-period"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-canonical-bridge"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-forced-inclusion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-escape-hatch"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-withdrawal-finalization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-message-relayer"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-sequencer",
+          "term-batch-submission",
+          "term-fraud-proof"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-erasure-coding"
+      }
+    ]
+  },
+  {
+    "id": "lesson-41",
+    "title": "代币初始分配 · 供应和解锁",
+    "termIds": [
+      "term-token-generation-event",
+      "term-initial-allocation",
+      "term-treasury-allocation",
+      "term-community-allocation",
+      "term-launchpad",
+      "term-maximum-supply",
+      "term-total-supply",
+      "term-token-unlock",
+      "term-emission-schedule",
+      "term-vesting-schedule"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-generation-event"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-initial-allocation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-treasury-allocation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-community-allocation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-launchpad"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-maximum-supply"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-total-supply"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-unlock"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-emission-schedule"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-vesting-schedule"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-token-generation-event",
+          "term-initial-allocation",
+          "term-treasury-allocation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-sequencer"
+      }
+    ]
+  },
+  {
+    "id": "lesson-42",
+    "title": "治理提案 · 委托与投票",
+    "termIds": [
+      "term-governance-proposal",
+      "term-proposal-threshold",
+      "term-voting-period",
+      "term-quorum",
+      "term-proposal-execution",
+      "term-vote-delegation",
+      "term-delegate",
+      "term-voting-power",
+      "term-token-weighted-voting",
+      "term-off-chain-voting"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-governance-proposal"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proposal-threshold"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-voting-period"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-quorum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proposal-execution"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-vote-delegation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-delegate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-voting-power"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-token-weighted-voting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-off-chain-voting"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-governance-proposal",
+          "term-proposal-threshold",
+          "term-voting-period"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-initial-allocation"
+      }
+    ]
+  },
+  {
+    "id": "lesson-43",
+    "title": "DAO 工具 · 代币激励",
+    "termIds": [
+      "term-dao-treasury",
+      "term-timelock",
+      "term-execution-payload",
+      "term-governance-forum",
+      "term-temperature-check",
+      "term-liquidity-mining",
+      "term-vote-escrow",
+      "term-gauge",
+      "term-incentive-campaign",
+      "term-protocol-owned-liquidity"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-dao-treasury"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-timelock"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-execution-payload"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-governance-forum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-temperature-check"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-mining"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-vote-escrow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gauge"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-incentive-campaign"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-protocol-owned-liquidity"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-dao-treasury",
+          "term-timelock",
+          "term-execution-payload"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-voting-period"
+      }
+    ]
+  },
+  {
+    "id": "lesson-44",
+    "title": "真实世界资产 · 储备与披露",
+    "termIds": [
+      "term-real-world-asset",
+      "term-asset-tokenization",
+      "term-tokenized-treasury",
+      "term-special-purpose-vehicle",
+      "term-redemption-window",
+      "term-proof-of-reserves",
+      "term-proof-of-liabilities",
+      "term-attestation-report",
+      "term-segregated-custody",
+      "term-reserve-composition"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-real-world-asset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-asset-tokenization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-tokenized-treasury"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-special-purpose-vehicle"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-redemption-window"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proof-of-reserves"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proof-of-liabilities"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-attestation-report"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-segregated-custody"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reserve-composition"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-real-world-asset",
+          "term-asset-tokenization",
+          "term-tokenized-treasury"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-governance-forum"
+      }
+    ]
+  },
+  {
+    "id": "lesson-45",
+    "title": "合规基本词 · 支付基础设施",
+    "termIds": [
+      "term-anti-money-laundering",
+      "term-sanctions-screening",
+      "term-travel-rule",
+      "term-virtual-asset-service-provider",
+      "term-beneficial-owner",
+      "term-payment-rail",
+      "term-on-ramp",
+      "term-off-ramp",
+      "term-settlement-layer",
+      "term-stablecoin-remittance"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-anti-money-laundering"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-sanctions-screening"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-travel-rule"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-virtual-asset-service-provider"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-beneficial-owner"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-payment-rail"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-on-ramp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-off-ramp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-settlement-layer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-stablecoin-remittance"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-anti-money-laundering",
+          "term-sanctions-screening",
+          "term-travel-rule"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-redemption-window"
+      }
+    ]
+  },
+  {
+    "id": "lesson-46",
+    "title": "合约运行 · EVM 读写",
+    "termIds": [
+      "term-gas-limit",
+      "term-base-fee",
+      "term-priority-fee",
+      "term-max-fee-per-gas",
+      "term-out-of-gas",
+      "term-bytecode",
+      "term-opcode",
+      "term-calldata",
+      "term-storage-slot",
+      "term-event-log"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-gas-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-base-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-priority-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-max-fee-per-gas"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-out-of-gas"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bytecode"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-opcode"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-calldata"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-storage-slot"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-event-log"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-gas-limit",
+          "term-base-fee",
+          "term-priority-fee"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-payment-rail"
+      }
+    ]
+  },
+  {
+    "id": "lesson-47",
+    "title": "合约调用 · 以太坊账户",
+    "termIds": [
+      "term-function-selector",
+      "term-contract-creation",
+      "term-internal-call",
+      "term-static-call",
+      "term-delegatecall",
+      "term-externally-owned-account",
+      "term-contract-account",
+      "term-transaction-nonce",
+      "term-message-signing",
+      "term-typed-data"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-function-selector"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-contract-creation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-internal-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-static-call"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-delegatecall"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-externally-owned-account"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-contract-account"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-nonce"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-message-signing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-typed-data"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-function-selector",
+          "term-contract-creation",
+          "term-internal-call"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-opcode"
+      }
+    ]
+  },
+  {
+    "id": "lesson-48",
+    "title": "合约维护 · 区块浏览器",
+    "termIds": [
+      "term-proxy-contract",
+      "term-implementation-contract",
+      "term-upgradeability",
+      "term-access-control",
+      "term-pause-guardian",
+      "term-block-explorer",
+      "term-transaction-receipt",
+      "term-execution-trace",
+      "term-contract-verification",
+      "term-pending-transaction"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-proxy-contract"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-implementation-contract"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-upgradeability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-access-control"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pause-guardian"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-block-explorer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-receipt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-execution-trace"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-contract-verification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pending-transaction"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-proxy-contract",
+          "term-implementation-contract",
+          "term-upgradeability"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-transaction-nonce"
+      }
+    ]
+  },
+  {
+    "id": "lesson-49",
+    "title": "安全审查 · 链上风险识别",
+    "termIds": [
+      "term-security-audit",
+      "term-bug-bounty",
+      "term-threat-model",
+      "term-formal-verification",
+      "term-incident-response",
+      "term-reentrancy",
+      "term-double-spending",
+      "term-sybil-attack",
+      "term-fifty-one-percent-attack",
+      "term-replay-attack"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-security-audit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-bug-bounty"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-threat-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-formal-verification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-incident-response"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reentrancy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-double-spending"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-sybil-attack"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fifty-one-percent-attack"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-replay-attack"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-security-audit",
+          "term-bug-bounty",
+          "term-threat-model"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-contract-verification"
+      }
+    ]
+  },
+  {
+    "id": "lesson-50",
+    "title": "Solana 与其他执行生态 · 生态与综合复习",
+    "termIds": [
+      "term-solana-program",
+      "term-program-derived-address",
+      "term-associated-token-account",
+      "term-recent-blockhash",
+      "term-compute-unit",
+      "term-modular-blockchain",
+      "term-appchain",
+      "term-shared-sequencing",
+      "term-interoperability",
+      "term-decentralized-physical-infrastructure-network"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-solana-program"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-program-derived-address"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-associated-token-account"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-recent-blockhash"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-compute-unit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-modular-blockchain"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-appchain"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-shared-sequencing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-interoperability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-decentralized-physical-infrastructure-network"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-solana-program",
+          "term-program-derived-address",
+          "term-associated-token-account"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-replay-attack"
+      }
+    ]
+  },
+  {
+    "id": "lesson-51",
+    "title": "LP 仓位与资金池操作",
+    "termIds": [
+      "term-lp-position",
+      "term-lp-fee",
+      "term-in-range-liquidity",
+      "term-tick-spacing",
+      "term-range-order",
+      "term-single-sided-liquidity",
+      "term-full-range-position",
+      "term-position-manager",
+      "term-protocol-fee",
+      "term-invariant"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-lp-position"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-lp-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-in-range-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-tick-spacing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-range-order"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-single-sided-liquidity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-full-range-position"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-position-manager"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-protocol-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-invariant"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-lp-position",
+          "term-lp-fee",
+          "term-solana-program"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-lp-position",
+        "context": "在做市周报里，你想说“我们把这笔流动性仓位移到了新的价格区间”，其中“流动性仓位”怎么说？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-52",
+    "title": "做市收益与策略风控",
+    "termIds": [
+      "term-loss-versus-rebalancing",
+      "term-capital-efficiency",
+      "term-inventory-risk",
+      "term-fee-apr",
+      "term-liquidity-rebalancing",
+      "term-withdrawal-slippage",
+      "term-liquidity-bootstrapping-pool",
+      "term-curve-stableswap",
+      "term-uniswap-hook",
+      "term-liquidity-migration"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-loss-versus-rebalancing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-capital-efficiency"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-inventory-risk"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fee-apr"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-rebalancing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-withdrawal-slippage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-bootstrapping-pool"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-curve-stableswap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-uniswap-hook"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-migration"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-loss-versus-rebalancing",
+          "term-capital-efficiency",
+          "term-lp-position"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-inventory-risk",
+        "context": "做市团队讨论某一币种持仓不断增加带来的风险。这个“库存风险”怎么说？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-53",
+    "title": "Aave 借贷及清算",
+    "termIds": [
+      "term-efficiency-mode-e-mode",
+      "term-isolation-mode",
+      "term-siloed-borrowing",
+      "term-atoken",
+      "term-variable-debt-token",
+      "term-debt-ceiling",
+      "term-close-factor",
+      "term-reserve-factor",
+      "term-interest-rate-kink",
+      "term-collateral-swap"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-efficiency-mode-e-mode"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-isolation-mode"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-siloed-borrowing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-atoken"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-variable-debt-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-debt-ceiling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-close-factor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reserve-factor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-interest-rate-kink"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-collateral-swap"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-efficiency-mode-e-mode",
+          "term-isolation-mode",
+          "term-loss-versus-rebalancing"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-debt-ceiling",
+        "context": "风控评审要给某类抵押物能产生的债务设总上限，英文叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-54",
+    "title": "金库接口和收益拆分",
+    "termIds": [
+      "term-erc-4626",
+      "term-share-price",
+      "term-net-asset-value-nav",
+      "term-principal-token-pt",
+      "term-yield-token-yt",
+      "term-yield-tokenization",
+      "term-fixed-yield",
+      "term-maturity-date",
+      "term-redemption-fee",
+      "term-withdrawal-buffer"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-erc-4626"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-share-price"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-net-asset-value-nav"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-principal-token-pt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-yield-token-yt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-yield-tokenization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-fixed-yield"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-maturity-date"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-redemption-fee"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-withdrawal-buffer"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-erc-4626",
+          "term-share-price",
+          "term-efficiency-mode-e-mode"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-principal-token-pt",
+        "context": "同事说某代币代表到期领取底层本金的权利，这种代币怎么说？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-55",
+    "title": "商务合作与合同",
+    "termIds": [
+      "term-business-development-bd",
+      "term-strategic-partnership",
+      "term-commercial-terms",
+      "term-non-disclosure-agreement-nda",
+      "term-memorandum-of-understanding-mou",
+      "term-letter-of-intent-loi",
+      "term-master-services-agreement-msa",
+      "term-statement-of-work-sow",
+      "term-service-level-agreement-sla",
+      "term-revenue-share"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-business-development-bd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-strategic-partnership"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-commercial-terms"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-non-disclosure-agreement-nda"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-memorandum-of-understanding-mou"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-letter-of-intent-loi"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-master-services-agreement-msa"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-statement-of-work-sow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-service-level-agreement-sla"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-revenue-share"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-business-development-bd",
+          "term-strategic-partnership",
+          "term-erc-4626"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-statement-of-work-sow",
+        "context": "对接方问哪份文件写明交付范围、成果和时间表，你说的是哪份文件？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-56",
+    "title": "机构融资与股东协议",
+    "termIds": [
+      "term-limited-partner-lp",
+      "term-general-partner-gp",
+      "term-term-sheet",
+      "term-due-diligence",
+      "term-cap-table",
+      "term-data-room",
+      "term-safe",
+      "term-valuation-cap",
+      "term-pro-rata-rights",
+      "term-side-letter"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-limited-partner-lp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-general-partner-gp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-term-sheet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-due-diligence"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-cap-table"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-data-room"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-safe"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-valuation-cap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-pro-rata-rights"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-side-letter"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-limited-partner-lp",
+          "term-general-partner-gp",
+          "term-business-development-bd"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-limited-partner-lp",
+        "context": "在基金架构的会议上，LP 指出资的有限合伙人。它的英文全称是什么？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-57",
+    "title": "上币合作与项目增长",
+    "termIds": [
+      "term-listing-application",
+      "term-listing-agreement",
+      "term-market-maker-mandate",
+      "term-liquidity-commitment",
+      "term-co-marketing",
+      "term-go-to-market-strategy-gtm",
+      "term-integration-milestone",
+      "term-partner-enablement",
+      "term-grant-program",
+      "term-ecosystem-fund"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-listing-application"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-listing-agreement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-market-maker-mandate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-liquidity-commitment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-co-marketing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-go-to-market-strategy-gtm"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-integration-milestone"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-partner-enablement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-grant-program"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-ecosystem-fund"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-listing-application",
+          "term-listing-agreement",
+          "term-limited-partner-lp"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-liquidity-commitment",
+        "context": "上币会议在谈项目方承诺为指定交易对提供的流动性，这项承诺怎么说？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-58",
+    "title": "托管与资金调度",
+    "termIds": [
+      "term-multi-party-computation-mpc",
+      "term-omnibus-wallet",
+      "term-segregated-wallet",
+      "term-vault-account",
+      "term-deposit-memo",
+      "term-sweep-transaction",
+      "term-transaction-approval-policy",
+      "term-withdrawal-allowlist",
+      "term-treasury-operations",
+      "term-key-recovery-procedure"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-multi-party-computation-mpc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-omnibus-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-segregated-wallet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-vault-account"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-deposit-memo"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-sweep-transaction"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-approval-policy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-withdrawal-allowlist"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-treasury-operations"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-key-recovery-procedure"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-multi-party-computation-mpc",
+          "term-omnibus-wallet",
+          "term-listing-application"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-omnibus-wallet",
+        "context": "机构把不同客户的资产集中在一个链上钱包，分别在内部账本记账。这类钱包怎么说？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-59",
+    "title": "报价、结算与对账",
+    "termIds": [
+      "term-request-for-quote-rfq",
+      "term-over-the-counter-otc",
+      "term-prime-brokerage",
+      "term-settlement-instruction",
+      "term-delivery-versus-payment-dvp",
+      "term-settlement-finality",
+      "term-trade-confirmation",
+      "term-reconciliation",
+      "term-settlement-break",
+      "term-counterparty-exposure"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-request-for-quote-rfq"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-over-the-counter-otc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-prime-brokerage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-settlement-instruction"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-delivery-versus-payment-dvp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-settlement-finality"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-trade-confirmation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-reconciliation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-settlement-break"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-counterparty-exposure"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-request-for-quote-rfq",
+          "term-over-the-counter-otc",
+          "term-multi-party-computation-mpc"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-reconciliation",
+        "context": "财务在逐笔核对内部账本和托管机构的余额，这个流程叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "lesson-60",
+    "title": "客户准入与风险",
+    "termIds": [
+      "term-know-your-business-kyb",
+      "term-customer-due-diligence-cdd",
+      "term-enhanced-due-diligence-edd",
+      "term-source-of-funds",
+      "term-source-of-wealth",
+      "term-transaction-monitoring",
+      "term-suspicious-activity-report-sar",
+      "term-wallet-screening",
+      "term-risk-appetite",
+      "term-business-continuity-plan-bcp"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "term-know-your-business-kyb"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-customer-due-diligence-cdd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-enhanced-due-diligence-edd"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-source-of-funds"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-source-of-wealth"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-transaction-monitoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-suspicious-activity-report-sar"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-wallet-screening"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-risk-appetite"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "term-business-continuity-plan-bcp"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "term-know-your-business-kyb",
+          "term-customer-due-diligence-cdd",
+          "term-request-for-quote-rfq"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "term-know-your-business-kyb",
+        "context": "开户对象是公司，需要核验公司登记信息和实际控制人。这个企业核验流程通常简称什么？"
+      }
+    ]
+  }
+]

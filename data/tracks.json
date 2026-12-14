@@ -1,0 +1,20 @@
+[
+  {
+    "id": "crypto",
+    "name": "Crypto 术语",
+    "blurb": "开会装懂专用 · 首发开放",
+    "available": true
+  },
+  {
+    "id": "finance",
+    "name": "金融术语",
+    "blurb": "从看懂财报到开会聊估值",
+    "available": true
+  },
+  {
+    "id": "ai",
+    "name": "AI 人工智能术语",
+    "blurb": "从机器学习到大模型实战",
+    "available": true
+  }
+]

@@ -1,0 +1,5402 @@
+[
+  {
+    "id": "ai-term-machine-learning",
+    "en": "Machine Learning",
+    "zh": "机器学习",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-deep-learning",
+    "en": "Deep Learning",
+    "zh": "深度学习",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-supervised-learning",
+    "en": "Supervised Learning",
+    "zh": "监督学习",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-unsupervised-learning",
+    "en": "Unsupervised Learning",
+    "zh": "无监督学习",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-reinforcement-learning",
+    "en": "Reinforcement Learning",
+    "zh": "强化学习",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-classification",
+    "en": "Classification",
+    "zh": "分类",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-regression",
+    "en": "Regression",
+    "zh": "回归",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-clustering",
+    "en": "Clustering",
+    "zh": "聚类",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-feature",
+    "en": "Feature",
+    "zh": "特征",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-label",
+    "en": "Label",
+    "zh": "标签",
+    "track": "ai",
+    "tags": [
+      "unit-1"
+    ]
+  },
+  {
+    "id": "ai-term-training-set",
+    "en": "Training Set",
+    "zh": "训练集",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-validation-set",
+    "en": "Validation Set",
+    "zh": "验证集",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-test-set",
+    "en": "Test Set",
+    "zh": "测试集",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-data-augmentation",
+    "en": "Data Augmentation",
+    "zh": "数据增强",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-data-leakage",
+    "en": "Data Leakage",
+    "zh": "数据泄漏",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-loss-function",
+    "en": "Loss Function",
+    "zh": "损失函数",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-gradient-descent",
+    "en": "Gradient Descent",
+    "zh": "梯度下降",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-learning-rate",
+    "en": "Learning Rate",
+    "zh": "学习率",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-epoch",
+    "en": "Epoch",
+    "zh": "训练轮次",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-overfitting",
+    "en": "Overfitting",
+    "zh": "过拟合",
+    "track": "ai",
+    "tags": [
+      "unit-2"
+    ]
+  },
+  {
+    "id": "ai-term-underfitting",
+    "en": "Underfitting",
+    "zh": "欠拟合",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-generalization",
+    "en": "Generalization",
+    "zh": "泛化",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-regularization",
+    "en": "Regularization",
+    "zh": "正则化",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-confusion-matrix",
+    "en": "Confusion Matrix",
+    "zh": "混淆矩阵",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-accuracy",
+    "en": "Accuracy",
+    "zh": "准确率",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-precision",
+    "en": "Precision",
+    "zh": "精确率",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-recall",
+    "en": "Recall",
+    "zh": "召回率",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-f1-score",
+    "en": "F1 Score",
+    "zh": "F1 分数",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-benchmark",
+    "en": "Benchmark",
+    "zh": "基准测试",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-a-b-test",
+    "en": "A/B Test",
+    "zh": "A/B 测试",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-neural-network",
+    "en": "Neural Network",
+    "zh": "神经网络",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-transformer",
+    "en": "Transformer",
+    "zh": "Transformer 架构",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-attention",
+    "en": "Attention",
+    "zh": "注意力机制",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-embedding",
+    "en": "Embedding",
+    "zh": "嵌入向量",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-token",
+    "en": "Token",
+    "zh": "词元",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-tokenizer",
+    "en": "Tokenizer",
+    "zh": "分词器",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-context-window",
+    "en": "Context Window",
+    "zh": "上下文窗口",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-large-language-model",
+    "en": "Large Language Model",
+    "zh": "大语言模型",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-pretraining",
+    "en": "Pretraining",
+    "zh": "预训练",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-fine-tuning",
+    "en": "Fine-tuning",
+    "zh": "微调",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-prompt",
+    "en": "Prompt",
+    "zh": "提示词",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-system-prompt",
+    "en": "System Prompt",
+    "zh": "系统提示词",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-few-shot-prompting",
+    "en": "Few-shot Prompting",
+    "zh": "少样本提示",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-temperature",
+    "en": "Temperature",
+    "zh": "采样温度",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-hallucination",
+    "en": "Hallucination",
+    "zh": "模型幻觉",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-retrieval-augmented-generation",
+    "en": "Retrieval-Augmented Generation",
+    "zh": "检索增强生成",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-vector-database",
+    "en": "Vector Database",
+    "zh": "向量数据库",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-tool-calling",
+    "en": "Tool Calling",
+    "zh": "工具调用",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-ai-agent",
+    "en": "AI Agent",
+    "zh": "AI 智能体",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-multimodal-model",
+    "en": "Multimodal Model",
+    "zh": "多模态模型",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-inference",
+    "en": "Inference",
+    "zh": "推理",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-latency",
+    "en": "Latency",
+    "zh": "延迟",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-throughput",
+    "en": "Throughput",
+    "zh": "吞吐量",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-quantization",
+    "en": "Quantization",
+    "zh": "量化",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-distillation",
+    "en": "Distillation",
+    "zh": "知识蒸馏",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-model-drift",
+    "en": "Model Drift",
+    "zh": "模型漂移",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-model-card",
+    "en": "Model Card",
+    "zh": "模型卡",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-guardrail",
+    "en": "Guardrail",
+    "zh": "护栏机制",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-human-in-the-loop",
+    "en": "Human-in-the-Loop",
+    "zh": "人在回路",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-red-teaming",
+    "en": "Red Teaming",
+    "zh": "红队测试",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-data-ingestion",
+    "en": "Data Ingestion",
+    "zh": "数据摄取",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-pipeline",
+    "en": "Data Pipeline",
+    "zh": "数据管道",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-source",
+    "en": "Data Source",
+    "zh": "数据源",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-web-scraping",
+    "en": "Web Scraping",
+    "zh": "网页数据采集",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-annotation",
+    "en": "Data Annotation",
+    "zh": "数据标注",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-annotation-guideline",
+    "en": "Annotation Guideline",
+    "zh": "标注指南",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-inter-annotator-agreement",
+    "en": "Inter-annotator Agreement",
+    "zh": "标注者一致性",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-weak-supervision",
+    "en": "Weak Supervision",
+    "zh": "弱监督",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-active-learning",
+    "en": "Active Learning",
+    "zh": "主动学习",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-synthetic-data",
+    "en": "Synthetic Data",
+    "zh": "合成数据",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-deduplication",
+    "en": "Deduplication",
+    "zh": "去重",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-missing-value",
+    "en": "Missing Value",
+    "zh": "缺失值",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-imputation",
+    "en": "Imputation",
+    "zh": "缺失值填补",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-outlier",
+    "en": "Outlier",
+    "zh": "异常值",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-normalization",
+    "en": "Data Normalization",
+    "zh": "数据归一化",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-standardization",
+    "en": "Standardization",
+    "zh": "标准化",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-one-hot-encoding",
+    "en": "One-hot Encoding",
+    "zh": "独热编码",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-validation",
+    "en": "Data Validation",
+    "zh": "数据校验",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-schema-evolution",
+    "en": "Schema Evolution",
+    "zh": "模式演进",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-lineage",
+    "en": "Data Lineage",
+    "zh": "数据血缘",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-lake",
+    "en": "Data Lake",
+    "zh": "数据湖",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-warehouse",
+    "en": "Data Warehouse",
+    "zh": "数据仓库",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-lakehouse",
+    "en": "Lakehouse",
+    "zh": "湖仓一体",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-extract-transform-load",
+    "en": "Extract Transform Load",
+    "zh": "抽取转换加载",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-change-data-capture",
+    "en": "Change Data Capture",
+    "zh": "变更数据捕获",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-data-partitioning",
+    "en": "Data Partitioning",
+    "zh": "数据分区",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-columnar-storage",
+    "en": "Columnar Storage",
+    "zh": "列式存储",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-parquet",
+    "en": "Parquet",
+    "zh": "Parquet 列式文件格式",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-feature-store",
+    "en": "Feature Store",
+    "zh": "特征库",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-point-in-time-join",
+    "en": "Point-in-time Join",
+    "zh": "时间点关联",
+    "track": "ai",
+    "tags": [
+      "unit-3"
+    ]
+  },
+  {
+    "id": "ai-term-random-variable",
+    "en": "Random Variable",
+    "zh": "随机变量",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-probability-distribution",
+    "en": "Probability Distribution",
+    "zh": "概率分布",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-expected-value",
+    "en": "Expected Value",
+    "zh": "期望值",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-variance",
+    "en": "Variance",
+    "zh": "方差",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-standard-deviation",
+    "en": "Standard Deviation",
+    "zh": "标准差",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-covariance",
+    "en": "Covariance",
+    "zh": "协方差",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-correlation",
+    "en": "Correlation",
+    "zh": "相关性",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-conditional-probability",
+    "en": "Conditional Probability",
+    "zh": "条件概率",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-bayes-theorem",
+    "en": "Bayes’ Theorem",
+    "zh": "贝叶斯定理",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-maximum-likelihood-estimation",
+    "en": "Maximum Likelihood Estimation",
+    "zh": "最大似然估计",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-sampling-bias",
+    "en": "Sampling Bias",
+    "zh": "抽样偏差",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-stratified-sampling",
+    "en": "Stratified Sampling",
+    "zh": "分层抽样",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-bootstrap-sampling",
+    "en": "Bootstrap Sampling",
+    "zh": "自助抽样",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-confidence-interval",
+    "en": "Confidence Interval",
+    "zh": "置信区间",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-null-hypothesis",
+    "en": "Null Hypothesis",
+    "zh": "零假设",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-p-value",
+    "en": "p-value",
+    "zh": "p 值",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-statistical-power",
+    "en": "Statistical Power",
+    "zh": "统计检验功效",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-effect-size",
+    "en": "Effect Size",
+    "zh": "效应量",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-multiple-testing",
+    "en": "Multiple Testing",
+    "zh": "多重检验",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-holdout-set",
+    "en": "Holdout Set",
+    "zh": "留出集",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-randomized-controlled-trial",
+    "en": "Randomized Controlled Trial",
+    "zh": "随机对照试验",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-confounder",
+    "en": "Confounder",
+    "zh": "混杂变量",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-treatment-effect",
+    "en": "Treatment Effect",
+    "zh": "处理效应",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-propensity-score",
+    "en": "Propensity Score",
+    "zh": "倾向得分",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-difference-in-differences",
+    "en": "Difference-in-Differences",
+    "zh": "双重差分",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-instrumental-variable",
+    "en": "Instrumental Variable",
+    "zh": "工具变量",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-counterfactual",
+    "en": "Counterfactual",
+    "zh": "反事实",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-surrogate-metric",
+    "en": "Surrogate Metric",
+    "zh": "代理指标",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-guardrail-metric",
+    "en": "Guardrail Metric",
+    "zh": "护栏指标",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-sample-ratio-mismatch",
+    "en": "Sample Ratio Mismatch",
+    "zh": "样本比例失配",
+    "track": "ai",
+    "tags": [
+      "unit-4"
+    ]
+  },
+  {
+    "id": "ai-term-linear-regression",
+    "en": "Linear Regression",
+    "zh": "线性回归",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-logistic-regression",
+    "en": "Logistic Regression",
+    "zh": "逻辑回归",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-decision-tree",
+    "en": "Decision Tree",
+    "zh": "决策树",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-random-forest",
+    "en": "Random Forest",
+    "zh": "随机森林",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-gradient-boosting",
+    "en": "Gradient Boosting",
+    "zh": "梯度提升",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-support-vector-machine",
+    "en": "Support Vector Machine",
+    "zh": "支持向量机",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-k-nearest-neighbors",
+    "en": "k-Nearest Neighbors",
+    "zh": "k 近邻",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-naive-bayes",
+    "en": "Naive Bayes",
+    "zh": "朴素贝叶斯",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-k-means",
+    "en": "k-Means",
+    "zh": "k 均值聚类",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-gaussian-mixture-model",
+    "en": "Gaussian Mixture Model",
+    "zh": "高斯混合模型",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-feature-engineering",
+    "en": "Feature Engineering",
+    "zh": "特征工程",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-feature-selection",
+    "en": "Feature Selection",
+    "zh": "特征选择",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-feature-importance",
+    "en": "Feature Importance",
+    "zh": "特征重要性",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-principal-component-analysis",
+    "en": "Principal Component Analysis",
+    "zh": "主成分分析",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-dimensionality-reduction",
+    "en": "Dimensionality Reduction",
+    "zh": "降维",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-hyperparameter",
+    "en": "Hyperparameter",
+    "zh": "超参数",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-grid-search",
+    "en": "Grid Search",
+    "zh": "网格搜索",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-random-search",
+    "en": "Random Search",
+    "zh": "随机搜索",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-cross-validation",
+    "en": "Cross-validation",
+    "zh": "交叉验证",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-class-imbalance",
+    "en": "Class Imbalance",
+    "zh": "类别不平衡",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-baseline-model",
+    "en": "Baseline Model",
+    "zh": "基线模型",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-learning-curve",
+    "en": "Learning Curve",
+    "zh": "学习曲线",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-bias-variance-tradeoff",
+    "en": "Bias–Variance Tradeoff",
+    "zh": "偏差与方差权衡",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-decision-threshold",
+    "en": "Decision Threshold",
+    "zh": "决策阈值",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-roc-curve",
+    "en": "ROC Curve",
+    "zh": "受试者工作特征曲线",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-auroc",
+    "en": "AUROC",
+    "zh": "ROC 曲线下面积",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-precision-recall-curve",
+    "en": "Precision–Recall Curve",
+    "zh": "精确率与召回率曲线",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-calibration",
+    "en": "Calibration",
+    "zh": "概率校准",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-mean-absolute-error",
+    "en": "Mean Absolute Error",
+    "zh": "平均绝对误差",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-root-mean-squared-error",
+    "en": "Root Mean Squared Error",
+    "zh": "均方根误差",
+    "track": "ai",
+    "tags": [
+      "unit-5"
+    ]
+  },
+  {
+    "id": "ai-term-neuron",
+    "en": "Neuron",
+    "zh": "神经元",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-input-layer",
+    "en": "Input Layer",
+    "zh": "输入层",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-hidden-layer",
+    "en": "Hidden Layer",
+    "zh": "隐藏层",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-output-layer",
+    "en": "Output Layer",
+    "zh": "输出层",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-activation-function",
+    "en": "Activation Function",
+    "zh": "激活函数",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-relu",
+    "en": "ReLU",
+    "zh": "修正线性单元",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-sigmoid",
+    "en": "Sigmoid",
+    "zh": "Sigmoid 激活函数",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-softmax",
+    "en": "Softmax",
+    "zh": "归一化指数函数",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-residual-connection",
+    "en": "Residual Connection",
+    "zh": "残差连接",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-layer-normalization",
+    "en": "Layer Normalization",
+    "zh": "层归一化",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-backpropagation",
+    "en": "Backpropagation",
+    "zh": "反向传播",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-mini-batch",
+    "en": "Mini-batch",
+    "zh": "小批量",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-batch-size",
+    "en": "Batch Size",
+    "zh": "批量大小",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-optimizer",
+    "en": "Optimizer",
+    "zh": "优化器",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-adam",
+    "en": "Adam",
+    "zh": "自适应矩估计优化器",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-momentum",
+    "en": "Momentum",
+    "zh": "动量",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-weight-decay",
+    "en": "Weight Decay",
+    "zh": "权重衰减",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-gradient-clipping",
+    "en": "Gradient Clipping",
+    "zh": "梯度裁剪",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-learning-rate-scheduler",
+    "en": "Learning Rate Scheduler",
+    "zh": "学习率调度器",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-early-stopping",
+    "en": "Early Stopping",
+    "zh": "早停",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-dropout",
+    "en": "Dropout",
+    "zh": "随机丢弃",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-batch-normalization",
+    "en": "Batch Normalization",
+    "zh": "批归一化",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-mixed-precision-training",
+    "en": "Mixed Precision Training",
+    "zh": "混合精度训练",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-loss-scaling",
+    "en": "Loss Scaling",
+    "zh": "损失缩放",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-gradient-accumulation",
+    "en": "Gradient Accumulation",
+    "zh": "梯度累积",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-activation-checkpointing",
+    "en": "Activation Checkpointing",
+    "zh": "激活检查点",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-data-parallelism",
+    "en": "Data Parallelism",
+    "zh": "数据并行",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-tensor-parallelism",
+    "en": "Tensor Parallelism",
+    "zh": "张量并行",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-pipeline-parallelism",
+    "en": "Pipeline Parallelism",
+    "zh": "流水线并行",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-distributed-training",
+    "en": "Distributed Training",
+    "zh": "分布式训练",
+    "track": "ai",
+    "tags": [
+      "unit-6"
+    ]
+  },
+  {
+    "id": "ai-term-sequence-modeling",
+    "en": "Sequence Modeling",
+    "zh": "序列建模",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-autoregressive-model",
+    "en": "Autoregressive Model",
+    "zh": "自回归模型",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-causal-mask",
+    "en": "Causal Mask",
+    "zh": "因果掩码",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-self-attention",
+    "en": "Self-attention",
+    "zh": "自注意力",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-cross-attention",
+    "en": "Cross-attention",
+    "zh": "交叉注意力",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-multi-head-attention",
+    "en": "Multi-head Attention",
+    "zh": "多头注意力",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-query-vector",
+    "en": "Query Vector",
+    "zh": "查询向量",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-key-vector",
+    "en": "Key Vector",
+    "zh": "键向量",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-value-vector",
+    "en": "Value Vector",
+    "zh": "值向量",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-positional-encoding",
+    "en": "Positional Encoding",
+    "zh": "位置编码",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-encoder",
+    "en": "Encoder",
+    "zh": "编码器",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-decoder",
+    "en": "Decoder",
+    "zh": "解码器",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-encoder-decoder-architecture",
+    "en": "Encoder–Decoder Architecture",
+    "zh": "编码器与解码器架构",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-decoder-only-model",
+    "en": "Decoder-only Model",
+    "zh": "纯解码器模型",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-feedforward-network",
+    "en": "Feedforward Network",
+    "zh": "前馈网络",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-rotary-position-embedding",
+    "en": "Rotary Position Embedding",
+    "zh": "旋转位置编码",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-grouped-query-attention",
+    "en": "Grouped-query Attention",
+    "zh": "分组查询注意力",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-mixture-of-experts",
+    "en": "Mixture of Experts",
+    "zh": "混合专家模型",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-router-network",
+    "en": "Router Network",
+    "zh": "路由网络",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-expert-parallelism",
+    "en": "Expert Parallelism",
+    "zh": "专家并行",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-vocabulary",
+    "en": "Vocabulary",
+    "zh": "词表",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-subword",
+    "en": "Subword",
+    "zh": "子词",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-byte-pair-encoding",
+    "en": "Byte Pair Encoding",
+    "zh": "字节对编码",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-special-token",
+    "en": "Special Token",
+    "zh": "特殊词元",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-end-of-sequence-token",
+    "en": "End-of-sequence Token",
+    "zh": "序列结束词元",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-logit",
+    "en": "Logit",
+    "zh": "未归一化分数",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-greedy-decoding",
+    "en": "Greedy Decoding",
+    "zh": "贪心解码",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-beam-search",
+    "en": "Beam Search",
+    "zh": "束搜索",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-top-k-sampling",
+    "en": "Top-k Sampling",
+    "zh": "前 k 候选采样",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-top-p-sampling",
+    "en": "Top-p Sampling",
+    "zh": "核采样",
+    "track": "ai",
+    "tags": [
+      "unit-7"
+    ]
+  },
+  {
+    "id": "ai-term-base-model",
+    "en": "Base Model",
+    "zh": "基座模型",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-foundation-model",
+    "en": "Foundation Model",
+    "zh": "基础模型",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-continued-pretraining",
+    "en": "Continued Pretraining",
+    "zh": "持续预训练",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-instruction-tuning",
+    "en": "Instruction Tuning",
+    "zh": "指令微调",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-supervised-fine-tuning",
+    "en": "Supervised Fine-tuning",
+    "zh": "监督微调",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-preference-dataset",
+    "en": "Preference Dataset",
+    "zh": "偏好数据集",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-reward-model",
+    "en": "Reward Model",
+    "zh": "奖励模型",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-reinforcement-learning-from-human-feedback",
+    "en": "Reinforcement Learning from Human Feedback",
+    "zh": "基于人类反馈的强化学习",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-direct-preference-optimization",
+    "en": "Direct Preference Optimization",
+    "zh": "直接偏好优化",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-rejection-sampling",
+    "en": "Rejection Sampling",
+    "zh": "拒绝采样",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-parameter-efficient-fine-tuning",
+    "en": "Parameter-efficient Fine-tuning",
+    "zh": "参数高效微调",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-adapter-layer",
+    "en": "Adapter Layer",
+    "zh": "适配器层",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-low-rank-adaptation",
+    "en": "Low-rank Adaptation",
+    "zh": "低秩适配",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-qlora",
+    "en": "QLoRA",
+    "zh": "量化低秩适配",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-prefix-tuning",
+    "en": "Prefix Tuning",
+    "zh": "前缀微调",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-prompt-tuning",
+    "en": "Prompt Tuning",
+    "zh": "软提示微调",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-frozen-weight",
+    "en": "Frozen Weight",
+    "zh": "冻结权重",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-trainable-parameter",
+    "en": "Trainable Parameter",
+    "zh": "可训练参数",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-model-merging",
+    "en": "Model Merging",
+    "zh": "模型合并",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-catastrophic-forgetting",
+    "en": "Catastrophic Forgetting",
+    "zh": "灾难性遗忘",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-stop-sequence",
+    "en": "Stop Sequence",
+    "zh": "停止序列",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-maximum-output-length",
+    "en": "Maximum Output Length",
+    "zh": "最大输出长度",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-repetition-penalty",
+    "en": "Repetition Penalty",
+    "zh": "重复惩罚",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-constrained-decoding",
+    "en": "Constrained Decoding",
+    "zh": "约束解码",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-structured-output",
+    "en": "Structured Output",
+    "zh": "结构化输出",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-json-schema",
+    "en": "JSON Schema",
+    "zh": "JSON 模式",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-seed",
+    "en": "Seed",
+    "zh": "随机种子",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-deterministic-inference",
+    "en": "Deterministic Inference",
+    "zh": "确定性推理",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-output-parser",
+    "en": "Output Parser",
+    "zh": "输出解析器",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-streaming-response",
+    "en": "Streaming Response",
+    "zh": "流式响应",
+    "track": "ai",
+    "tags": [
+      "unit-8"
+    ]
+  },
+  {
+    "id": "ai-term-document-chunk",
+    "en": "Document Chunk",
+    "zh": "文档分块",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-chunk-overlap",
+    "en": "Chunk Overlap",
+    "zh": "分块重叠",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-text-embedding",
+    "en": "Text Embedding",
+    "zh": "文本嵌入",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-embedding-model",
+    "en": "Embedding Model",
+    "zh": "嵌入模型",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-vector-index",
+    "en": "Vector Index",
+    "zh": "向量索引",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-approximate-nearest-neighbor",
+    "en": "Approximate Nearest Neighbor",
+    "zh": "近似最近邻",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-cosine-similarity",
+    "en": "Cosine Similarity",
+    "zh": "余弦相似度",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-dot-product",
+    "en": "Dot Product",
+    "zh": "点积",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-hnsw",
+    "en": "HNSW",
+    "zh": "分层可导航小世界图",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-metadata-filter",
+    "en": "Metadata Filter",
+    "zh": "元数据过滤",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-keyword-search",
+    "en": "Keyword Search",
+    "zh": "关键词搜索",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-inverted-index",
+    "en": "Inverted Index",
+    "zh": "倒排索引",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-bm25",
+    "en": "BM25",
+    "zh": "BM25 相关性排序",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-dense-retrieval",
+    "en": "Dense Retrieval",
+    "zh": "稠密检索",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-sparse-retrieval",
+    "en": "Sparse Retrieval",
+    "zh": "稀疏检索",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-hybrid-search",
+    "en": "Hybrid Search",
+    "zh": "混合检索",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-reciprocal-rank-fusion",
+    "en": "Reciprocal Rank Fusion",
+    "zh": "倒数排名融合",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-reranker",
+    "en": "Reranker",
+    "zh": "重排序器",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-query-rewriting",
+    "en": "Query Rewriting",
+    "zh": "查询改写",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-query-expansion",
+    "en": "Query Expansion",
+    "zh": "查询扩展",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-grounding",
+    "en": "Grounding",
+    "zh": "依据外部证据生成",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-citation",
+    "en": "Citation",
+    "zh": "引用出处",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-source-document",
+    "en": "Source Document",
+    "zh": "源文档",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-context-assembly",
+    "en": "Context Assembly",
+    "zh": "上下文组装",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-context-compression",
+    "en": "Context Compression",
+    "zh": "上下文压缩",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-document-parsing",
+    "en": "Document Parsing",
+    "zh": "文档解析",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-optical-character-recognition",
+    "en": "Optical Character Recognition",
+    "zh": "光学字符识别",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-knowledge-graph",
+    "en": "Knowledge Graph",
+    "zh": "知识图谱",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-entity-linking",
+    "en": "Entity Linking",
+    "zh": "实体链接",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-graph-retrieval",
+    "en": "Graph Retrieval",
+    "zh": "图检索",
+    "track": "ai",
+    "tags": [
+      "unit-9"
+    ]
+  },
+  {
+    "id": "ai-term-planning",
+    "en": "Planning",
+    "zh": "任务规划",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-task-decomposition",
+    "en": "Task Decomposition",
+    "zh": "任务分解",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-action-space",
+    "en": "Action Space",
+    "zh": "动作空间",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-observation",
+    "en": "Observation",
+    "zh": "观测结果",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-execution-loop",
+    "en": "Execution Loop",
+    "zh": "执行循环",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-working-memory",
+    "en": "Working Memory",
+    "zh": "工作记忆",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-long-term-memory",
+    "en": "Long-term Memory",
+    "zh": "长期记忆",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-state-machine",
+    "en": "State Machine",
+    "zh": "状态机",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-workflow-orchestration",
+    "en": "Workflow Orchestration",
+    "zh": "工作流编排",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-multi-agent-system",
+    "en": "Multi-agent System",
+    "zh": "多智能体系统",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-function-schema",
+    "en": "Function Schema",
+    "zh": "函数模式",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-tool-selection",
+    "en": "Tool Selection",
+    "zh": "工具选择",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-tool-result",
+    "en": "Tool Result",
+    "zh": "工具返回结果",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-tool-registry",
+    "en": "Tool Registry",
+    "zh": "工具注册表",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-model-context-protocol",
+    "en": "Model Context Protocol",
+    "zh": "模型上下文协议",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-resource",
+    "en": "Resource",
+    "zh": "资源",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-capability-negotiation",
+    "en": "Capability Negotiation",
+    "zh": "能力协商",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-approval-gate",
+    "en": "Approval Gate",
+    "zh": "审批关卡",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-sandbox",
+    "en": "Sandbox",
+    "zh": "沙箱",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-least-privilege",
+    "en": "Least Privilege",
+    "zh": "最小权限",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-api-endpoint",
+    "en": "API Endpoint",
+    "zh": "API 端点",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-request-payload",
+    "en": "Request Payload",
+    "zh": "请求载荷",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-rate-limit",
+    "en": "Rate Limit",
+    "zh": "速率限制",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-retry-policy",
+    "en": "Retry Policy",
+    "zh": "重试策略",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-exponential-backoff",
+    "en": "Exponential Backoff",
+    "zh": "指数退避",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-idempotency-key",
+    "en": "Idempotency Key",
+    "zh": "幂等键",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-webhook",
+    "en": "Webhook",
+    "zh": "网络回调",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-server-sent-events",
+    "en": "Server-Sent Events",
+    "zh": "服务器发送事件",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-timeout",
+    "en": "Timeout",
+    "zh": "超时",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-fallback-model",
+    "en": "Fallback Model",
+    "zh": "备用模型",
+    "track": "ai",
+    "tags": [
+      "unit-10"
+    ]
+  },
+  {
+    "id": "ai-term-computer-vision",
+    "en": "Computer Vision",
+    "zh": "计算机视觉",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-image-classification",
+    "en": "Image Classification",
+    "zh": "图像分类",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-object-detection",
+    "en": "Object Detection",
+    "zh": "目标检测",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-bounding-box",
+    "en": "Bounding Box",
+    "zh": "边界框",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-intersection-over-union",
+    "en": "Intersection over Union",
+    "zh": "交并比",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-non-maximum-suppression",
+    "en": "Non-maximum Suppression",
+    "zh": "非极大值抑制",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-image-segmentation",
+    "en": "Image Segmentation",
+    "zh": "图像分割",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-semantic-segmentation",
+    "en": "Semantic Segmentation",
+    "zh": "语义分割",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-instance-segmentation",
+    "en": "Instance Segmentation",
+    "zh": "实例分割",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-keypoint-detection",
+    "en": "Keypoint Detection",
+    "zh": "关键点检测",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-convolutional-neural-network",
+    "en": "Convolutional Neural Network",
+    "zh": "卷积神经网络",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-convolution-kernel",
+    "en": "Convolution Kernel",
+    "zh": "卷积核",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-stride",
+    "en": "Stride",
+    "zh": "步幅",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-padding",
+    "en": "Padding",
+    "zh": "填充",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-pooling-layer",
+    "en": "Pooling Layer",
+    "zh": "池化层",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-receptive-field",
+    "en": "Receptive Field",
+    "zh": "感受野",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-feature-map",
+    "en": "Feature Map",
+    "zh": "特征图",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-vision-transformer",
+    "en": "Vision Transformer",
+    "zh": "视觉 Transformer",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-image-patch",
+    "en": "Image Patch",
+    "zh": "图像块",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-vision-encoder",
+    "en": "Vision Encoder",
+    "zh": "视觉编码器",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-frame-rate",
+    "en": "Frame Rate",
+    "zh": "帧率",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-frame-sampling",
+    "en": "Frame Sampling",
+    "zh": "帧采样",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-optical-flow",
+    "en": "Optical Flow",
+    "zh": "光流",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-object-tracking",
+    "en": "Object Tracking",
+    "zh": "目标跟踪",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-tracking-id",
+    "en": "Tracking ID",
+    "zh": "跟踪编号",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-temporal-segmentation",
+    "en": "Temporal Segmentation",
+    "zh": "时间分割",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-action-recognition",
+    "en": "Action Recognition",
+    "zh": "动作识别",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-depth-estimation",
+    "en": "Depth Estimation",
+    "zh": "深度估计",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-stereo-vision",
+    "en": "Stereo Vision",
+    "zh": "立体视觉",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-semantic-slam",
+    "en": "Semantic SLAM",
+    "zh": "语义同时定位与建图",
+    "track": "ai",
+    "tags": [
+      "unit-11"
+    ]
+  },
+  {
+    "id": "ai-term-automatic-speech-recognition",
+    "en": "Automatic Speech Recognition",
+    "zh": "自动语音识别",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-voice-activity-detection",
+    "en": "Voice Activity Detection",
+    "zh": "语音活动检测",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-speaker-diarization",
+    "en": "Speaker Diarization",
+    "zh": "说话人分段归属",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-speaker-identification",
+    "en": "Speaker Identification",
+    "zh": "说话人识别",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-word-error-rate",
+    "en": "Word Error Rate",
+    "zh": "词错误率",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-phoneme",
+    "en": "Phoneme",
+    "zh": "音素",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-spectrogram",
+    "en": "Spectrogram",
+    "zh": "频谱图",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-mel-frequency-cepstral-coefficients",
+    "en": "Mel-frequency Cepstral Coefficients",
+    "zh": "梅尔频率倒谱系数",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-endpoint-detection",
+    "en": "Endpoint Detection",
+    "zh": "端点检测",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-streaming-transcription",
+    "en": "Streaming Transcription",
+    "zh": "流式转写",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-text-to-speech",
+    "en": "Text-to-Speech",
+    "zh": "文本转语音",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-prosody",
+    "en": "Prosody",
+    "zh": "韵律",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-vocoder",
+    "en": "Vocoder",
+    "zh": "声码器",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-acoustic-model",
+    "en": "Acoustic Model",
+    "zh": "声学模型",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-voice-cloning",
+    "en": "Voice Cloning",
+    "zh": "声音克隆",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-speaker-embedding",
+    "en": "Speaker Embedding",
+    "zh": "说话人嵌入",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-audio-codec",
+    "en": "Audio Codec",
+    "zh": "音频编解码器",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-sample-rate",
+    "en": "Sample Rate",
+    "zh": "采样率",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-noise-suppression",
+    "en": "Noise Suppression",
+    "zh": "噪声抑制",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-voice-conversion",
+    "en": "Voice Conversion",
+    "zh": "语音转换",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-diffusion-model",
+    "en": "Diffusion Model",
+    "zh": "扩散模型",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-denoising",
+    "en": "Denoising",
+    "zh": "去噪",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-noise-schedule",
+    "en": "Noise Schedule",
+    "zh": "噪声调度",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-latent-space",
+    "en": "Latent Space",
+    "zh": "潜在空间",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-variational-autoencoder",
+    "en": "Variational Autoencoder",
+    "zh": "变分自编码器",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-classifier-free-guidance",
+    "en": "Classifier-free Guidance",
+    "zh": "无分类器引导",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-negative-prompt",
+    "en": "Negative Prompt",
+    "zh": "负向提示词",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-inpainting",
+    "en": "Inpainting",
+    "zh": "局部重绘",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-outpainting",
+    "en": "Outpainting",
+    "zh": "画面外扩",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-image-to-image",
+    "en": "Image-to-Image",
+    "zh": "图生图",
+    "track": "ai",
+    "tags": [
+      "unit-12"
+    ]
+  },
+  {
+    "id": "ai-term-graphics-processing-unit",
+    "en": "Graphics Processing Unit",
+    "zh": "图形处理器",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-tensor-processing-unit",
+    "en": "Tensor Processing Unit",
+    "zh": "张量处理器",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-neural-processing-unit",
+    "en": "Neural Processing Unit",
+    "zh": "神经网络处理器",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-tensor-core",
+    "en": "Tensor Core",
+    "zh": "张量核心",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-application-specific-integrated-circuit",
+    "en": "Application-specific Integrated Circuit",
+    "zh": "专用集成电路",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-field-programmable-gate-array",
+    "en": "Field-programmable Gate Array",
+    "zh": "现场可编程门阵列",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-system-on-chip",
+    "en": "System on Chip",
+    "zh": "片上系统",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-chiplet",
+    "en": "Chiplet",
+    "zh": "小芯片",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-edge-accelerator",
+    "en": "Edge Accelerator",
+    "zh": "边缘加速器",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-floating-point-operations-per-second",
+    "en": "Floating-point Operations per Second",
+    "zh": "每秒浮点运算次数",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-high-bandwidth-memory",
+    "en": "High Bandwidth Memory",
+    "zh": "高带宽内存",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-video-ram",
+    "en": "Video RAM",
+    "zh": "显存",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-memory-bandwidth",
+    "en": "Memory Bandwidth",
+    "zh": "内存带宽",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-memory-latency",
+    "en": "Memory Latency",
+    "zh": "内存访问延迟",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-cache-line",
+    "en": "Cache Line",
+    "zh": "缓存行",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-static-ram",
+    "en": "Static RAM",
+    "zh": "静态随机存取存储器",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-direct-memory-access",
+    "en": "Direct Memory Access",
+    "zh": "直接内存访问",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-pci-express",
+    "en": "PCI Express",
+    "zh": "PCIe 高速总线",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-nvlink",
+    "en": "NVLink",
+    "zh": "NVLink 高速互连",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-remote-direct-memory-access",
+    "en": "Remote Direct Memory Access",
+    "zh": "远程直接内存访问",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-infiniband",
+    "en": "InfiniBand",
+    "zh": "InfiniBand 高速网络",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-ethernet-fabric",
+    "en": "Ethernet Fabric",
+    "zh": "以太网交换网络",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-network-interface-card",
+    "en": "Network Interface Card",
+    "zh": "网络接口卡",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-switch-asic",
+    "en": "Switch ASIC",
+    "zh": "交换芯片",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-rack-density",
+    "en": "Rack Density",
+    "zh": "机架密度",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-thermal-design-power",
+    "en": "Thermal Design Power",
+    "zh": "热设计功耗",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-liquid-cooling",
+    "en": "Liquid Cooling",
+    "zh": "液冷",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-power-usage-effectiveness",
+    "en": "Power Usage Effectiveness",
+    "zh": "电能使用效率",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-accelerator-utilization",
+    "en": "Accelerator Utilization",
+    "zh": "加速器利用率",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-compute-node",
+    "en": "Compute Node",
+    "zh": "算力节点",
+    "track": "ai",
+    "tags": [
+      "unit-13"
+    ]
+  },
+  {
+    "id": "ai-term-cuda",
+    "en": "CUDA",
+    "zh": "CUDA 并行计算平台",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-gpu-kernel",
+    "en": "GPU Kernel",
+    "zh": "GPU 内核函数",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-thread-block",
+    "en": "Thread Block",
+    "zh": "线程块",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-warp",
+    "en": "Warp",
+    "zh": "线程束",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-shared-memory",
+    "en": "Shared Memory",
+    "zh": "共享内存",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-global-memory",
+    "en": "Global Memory",
+    "zh": "全局存储器",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-memory-coalescing",
+    "en": "Memory Coalescing",
+    "zh": "合并内存访问",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-occupancy",
+    "en": "Occupancy",
+    "zh": "占用率",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-warp-divergence",
+    "en": "Warp Divergence",
+    "zh": "线程束分歧",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-kernel-launch",
+    "en": "Kernel Launch",
+    "zh": "内核启动",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-computational-graph",
+    "en": "Computational Graph",
+    "zh": "计算图",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-graph-optimization",
+    "en": "Graph Optimization",
+    "zh": "计算图优化",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-operator-fusion",
+    "en": "Operator Fusion",
+    "zh": "算子融合",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-intermediate-representation",
+    "en": "Intermediate Representation",
+    "zh": "中间表示",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-ahead-of-time-compilation",
+    "en": "Ahead-of-time Compilation",
+    "zh": "提前编译",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-just-in-time-compilation",
+    "en": "Just-in-time Compilation",
+    "zh": "即时编译",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-onnx",
+    "en": "ONNX",
+    "zh": "开放神经网络交换格式",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-onnx-runtime",
+    "en": "ONNX Runtime",
+    "zh": "ONNX 运行时",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-tensorrt",
+    "en": "TensorRT",
+    "zh": "TensorRT 推理优化框架",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-static-shape",
+    "en": "Static Shape",
+    "zh": "静态张量形状",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-collective-communication",
+    "en": "Collective Communication",
+    "zh": "集合通信",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-all-reduce",
+    "en": "All-reduce",
+    "zh": "全规约",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-all-gather",
+    "en": "All-gather",
+    "zh": "全收集",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-reduce-scatter",
+    "en": "Reduce-scatter",
+    "zh": "规约散发",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-broadcast",
+    "en": "Broadcast",
+    "zh": "广播",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-nccl",
+    "en": "NCCL",
+    "zh": "NVIDIA 集合通信库",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-process-rank",
+    "en": "Process Rank",
+    "zh": "进程编号",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-world-size",
+    "en": "World Size",
+    "zh": "进程总数",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-gradient-synchronization",
+    "en": "Gradient Synchronization",
+    "zh": "梯度同步",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-communication-overlap",
+    "en": "Communication Overlap",
+    "zh": "通信与计算重叠",
+    "track": "ai",
+    "tags": [
+      "unit-14"
+    ]
+  },
+  {
+    "id": "ai-term-model-serving",
+    "en": "Model Serving",
+    "zh": "模型服务化",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-inference-server",
+    "en": "Inference Server",
+    "zh": "推理服务器",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-online-inference",
+    "en": "Online Inference",
+    "zh": "在线推理",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-batch-inference",
+    "en": "Batch Inference",
+    "zh": "批量推理",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-dynamic-batching",
+    "en": "Dynamic Batching",
+    "zh": "动态批处理",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-continuous-batching",
+    "en": "Continuous Batching",
+    "zh": "连续批处理",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-prefill",
+    "en": "Prefill",
+    "zh": "提示词预填充",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-decode-phase",
+    "en": "Decode Phase",
+    "zh": "解码阶段",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-kv-cache",
+    "en": "KV Cache",
+    "zh": "键值缓存",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-speculative-decoding",
+    "en": "Speculative Decoding",
+    "zh": "推测解码",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-time-to-first-token",
+    "en": "Time to First Token",
+    "zh": "首词元延迟",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-time-per-output-token",
+    "en": "Time per Output Token",
+    "zh": "单输出词元耗时",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-tokens-per-second",
+    "en": "Tokens per Second",
+    "zh": "每秒生成词元数",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-tail-latency",
+    "en": "Tail Latency",
+    "zh": "尾延迟",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-peak-memory-usage",
+    "en": "Peak Memory Usage",
+    "zh": "峰值内存占用",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-post-training-quantization",
+    "en": "Post-training Quantization",
+    "zh": "训练后量化",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-quantization-aware-training",
+    "en": "Quantization-aware Training",
+    "zh": "量化感知训练",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-weight-only-quantization",
+    "en": "Weight-only Quantization",
+    "zh": "仅权重量化",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-pruning",
+    "en": "Pruning",
+    "zh": "剪枝",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-sparsity",
+    "en": "Sparsity",
+    "zh": "稀疏度",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-container-image",
+    "en": "Container Image",
+    "zh": "容器镜像",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-kubernetes",
+    "en": "Kubernetes",
+    "zh": "Kubernetes 容器编排平台",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-model-replica",
+    "en": "Model Replica",
+    "zh": "模型副本",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-load-balancer",
+    "en": "Load Balancer",
+    "zh": "负载均衡器",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-autoscaling",
+    "en": "Autoscaling",
+    "zh": "自动扩缩容",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-cold-start",
+    "en": "Cold Start",
+    "zh": "冷启动",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-canary-deployment",
+    "en": "Canary Deployment",
+    "zh": "金丝雀发布",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-blue-green-deployment",
+    "en": "Blue–Green Deployment",
+    "zh": "蓝绿部署",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-shadow-deployment",
+    "en": "Shadow Deployment",
+    "zh": "影子部署",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-rollback",
+    "en": "Rollback",
+    "zh": "回滚",
+    "track": "ai",
+    "tags": [
+      "unit-15"
+    ]
+  },
+  {
+    "id": "ai-term-mlops",
+    "en": "MLOps",
+    "zh": "机器学习运维",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-experiment-tracking",
+    "en": "Experiment Tracking",
+    "zh": "实验追踪",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-model-registry",
+    "en": "Model Registry",
+    "zh": "模型注册库",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-model-artifact",
+    "en": "Model Artifact",
+    "zh": "模型产物",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-model-checkpoint",
+    "en": "Model Checkpoint",
+    "zh": "模型检查点",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-dataset-versioning",
+    "en": "Dataset Versioning",
+    "zh": "数据集版本管理",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-reproducibility",
+    "en": "Reproducibility",
+    "zh": "可复现性",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-configuration-management",
+    "en": "Configuration Management",
+    "zh": "配置管理",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-model-promotion",
+    "en": "Model Promotion",
+    "zh": "模型晋级",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-training-pipeline",
+    "en": "Training Pipeline",
+    "zh": "训练流水线",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-continuous-integration",
+    "en": "Continuous Integration",
+    "zh": "持续集成",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-continuous-delivery",
+    "en": "Continuous Delivery",
+    "zh": "持续交付",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-continuous-training",
+    "en": "Continuous Training",
+    "zh": "持续训练",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-pipeline-trigger",
+    "en": "Pipeline Trigger",
+    "zh": "流水线触发器",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-task-scheduler",
+    "en": "Task Scheduler",
+    "zh": "任务调度器",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-dependency-graph",
+    "en": "Dependency Graph",
+    "zh": "依赖图",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-reprocessing",
+    "en": "Reprocessing",
+    "zh": "重新处理",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-backfill",
+    "en": "Backfill",
+    "zh": "历史数据回填",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-service-level-objective",
+    "en": "Service-level Objective",
+    "zh": "服务级别目标",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-error-budget",
+    "en": "Error Budget",
+    "zh": "错误预算",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-observability",
+    "en": "Observability",
+    "zh": "可观测性",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-distributed-tracing",
+    "en": "Distributed Tracing",
+    "zh": "分布式追踪",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-trace-span",
+    "en": "Trace Span",
+    "zh": "追踪跨度",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-model-monitoring",
+    "en": "Model Monitoring",
+    "zh": "模型监控",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-data-drift",
+    "en": "Data Drift",
+    "zh": "数据漂移",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-concept-drift",
+    "en": "Concept Drift",
+    "zh": "概念漂移",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-training-serving-skew",
+    "en": "Training-serving Skew",
+    "zh": "训练与服务偏差",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-alert-threshold",
+    "en": "Alert Threshold",
+    "zh": "告警阈值",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-incident-response",
+    "en": "Incident Response",
+    "zh": "事件响应",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-root-cause-analysis",
+    "en": "Root Cause Analysis",
+    "zh": "根因分析",
+    "track": "ai",
+    "tags": [
+      "unit-16"
+    ]
+  },
+  {
+    "id": "ai-term-evaluation-dataset",
+    "en": "Evaluation Dataset",
+    "zh": "评测数据集",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-golden-dataset",
+    "en": "Golden Dataset",
+    "zh": "金标准数据集",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-human-evaluation",
+    "en": "Human Evaluation",
+    "zh": "人工评估",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-pairwise-evaluation",
+    "en": "Pairwise Evaluation",
+    "zh": "成对评估",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-llm-as-a-judge",
+    "en": "LLM-as-a-Judge",
+    "zh": "大模型裁判",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-rubric",
+    "en": "Rubric",
+    "zh": "评分准则",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-factuality",
+    "en": "Factuality",
+    "zh": "事实准确性",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-faithfulness",
+    "en": "Faithfulness",
+    "zh": "忠实度",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-answer-relevance",
+    "en": "Answer Relevance",
+    "zh": "答案相关性",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-retrieval-recall",
+    "en": "Retrieval Recall",
+    "zh": "检索召回率",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-prompt-injection",
+    "en": "Prompt Injection",
+    "zh": "提示词注入",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-indirect-prompt-injection",
+    "en": "Indirect Prompt Injection",
+    "zh": "间接提示词注入",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-jailbreak",
+    "en": "Jailbreak",
+    "zh": "越狱提示",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-content-moderation",
+    "en": "Content Moderation",
+    "zh": "内容审核",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-input-sanitization",
+    "en": "Input Sanitization",
+    "zh": "输入清理",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-output-filtering",
+    "en": "Output Filtering",
+    "zh": "输出过滤",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-tool-permission",
+    "en": "Tool Permission",
+    "zh": "工具权限",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-data-exfiltration",
+    "en": "Data Exfiltration",
+    "zh": "数据外传",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-abuse-monitoring",
+    "en": "Abuse Monitoring",
+    "zh": "滥用监控",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-adversarial-example",
+    "en": "Adversarial Example",
+    "zh": "对抗样本",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-personally-identifiable-information",
+    "en": "Personally Identifiable Information",
+    "zh": "个人可识别信息",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-data-minimization",
+    "en": "Data Minimization",
+    "zh": "数据最小化",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-data-retention",
+    "en": "Data Retention",
+    "zh": "数据保留",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-anonymization",
+    "en": "Anonymization",
+    "zh": "匿名化",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-pseudonymization",
+    "en": "Pseudonymization",
+    "zh": "假名化",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-differential-privacy",
+    "en": "Differential Privacy",
+    "zh": "差分隐私",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-federated-learning",
+    "en": "Federated Learning",
+    "zh": "联邦学习",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-model-transparency",
+    "en": "Model Transparency",
+    "zh": "模型透明度",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-audit-trail",
+    "en": "Audit Trail",
+    "zh": "审计轨迹",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-algorithmic-fairness",
+    "en": "Algorithmic Fairness",
+    "zh": "算法公平性",
+    "track": "ai",
+    "tags": [
+      "unit-17"
+    ]
+  },
+  {
+    "id": "ai-term-actuator",
+    "en": "Actuator",
+    "zh": "执行器",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-degrees-of-freedom",
+    "en": "Degrees of Freedom",
+    "zh": "自由度",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-end-effector",
+    "en": "End Effector",
+    "zh": "末端执行器",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-forward-kinematics",
+    "en": "Forward Kinematics",
+    "zh": "正运动学",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-inverse-kinematics",
+    "en": "Inverse Kinematics",
+    "zh": "逆运动学",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-motion-planning",
+    "en": "Motion Planning",
+    "zh": "运动规划",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-trajectory-tracking",
+    "en": "Trajectory Tracking",
+    "zh": "轨迹跟踪",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-collision-avoidance",
+    "en": "Collision Avoidance",
+    "zh": "避碰",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-proprioception",
+    "en": "Proprioception",
+    "zh": "本体感知",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-sensor-fusion",
+    "en": "Sensor Fusion",
+    "zh": "传感器融合",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-imitation-learning",
+    "en": "Imitation Learning",
+    "zh": "模仿学习",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-behavior-cloning",
+    "en": "Behavior Cloning",
+    "zh": "行为克隆",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-policy-network",
+    "en": "Policy Network",
+    "zh": "策略网络",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-reward-shaping",
+    "en": "Reward Shaping",
+    "zh": "奖励塑形",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-domain-randomization",
+    "en": "Domain Randomization",
+    "zh": "域随机化",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-sim-to-real-transfer",
+    "en": "Sim-to-real Transfer",
+    "zh": "仿真到现实迁移",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-teleoperation",
+    "en": "Teleoperation",
+    "zh": "远程操控",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-embodied-ai",
+    "en": "Embodied AI",
+    "zh": "具身智能",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-vision-language-action-model",
+    "en": "Vision–Language–Action Model",
+    "zh": "视觉语言动作模型",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-world-model",
+    "en": "World Model",
+    "zh": "世界模型",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-edge-computing",
+    "en": "Edge Computing",
+    "zh": "边缘计算",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-on-device-inference",
+    "en": "On-device Inference",
+    "zh": "端侧推理",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-tinyml",
+    "en": "TinyML",
+    "zh": "微型机器学习",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-edge-gateway",
+    "en": "Edge Gateway",
+    "zh": "边缘网关",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-offline-inference",
+    "en": "Offline Inference",
+    "zh": "离线推理",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-power-budget",
+    "en": "Power Budget",
+    "zh": "功耗预算",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-real-time-constraint",
+    "en": "Real-time Constraint",
+    "zh": "实时约束",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-model-footprint",
+    "en": "Model Footprint",
+    "zh": "模型资源占用",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-over-the-air-update",
+    "en": "Over-the-air Update",
+    "zh": "无线更新",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-sensor-calibration",
+    "en": "Sensor Calibration",
+    "zh": "传感器校准",
+    "track": "ai",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "ai-term-recommendation-system",
+    "en": "Recommendation System",
+    "zh": "推荐系统",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-collaborative-filtering",
+    "en": "Collaborative Filtering",
+    "zh": "协同过滤",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-candidate-generation",
+    "en": "Candidate Generation",
+    "zh": "候选召回",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-learning-to-rank",
+    "en": "Learning to Rank",
+    "zh": "学习排序",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-click-through-rate",
+    "en": "Click-through Rate",
+    "zh": "点击率",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-conversion-rate",
+    "en": "Conversion Rate",
+    "zh": "转化率",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-intent-classification",
+    "en": "Intent Classification",
+    "zh": "意图分类",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-named-entity-recognition",
+    "en": "Named Entity Recognition",
+    "zh": "命名实体识别",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-semantic-search",
+    "en": "Semantic Search",
+    "zh": "语义搜索",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-agent-assist",
+    "en": "Agent Assist",
+    "zh": "坐席辅助",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-predictive-maintenance",
+    "en": "Predictive Maintenance",
+    "zh": "预测性维护",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-visual-inspection",
+    "en": "Visual Inspection",
+    "zh": "视觉质检",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-anomaly-detection",
+    "en": "Anomaly Detection",
+    "zh": "异常检测",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-demand-forecasting",
+    "en": "Demand Forecasting",
+    "zh": "需求预测",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-fraud-detection",
+    "en": "Fraud Detection",
+    "zh": "欺诈识别",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-credit-scoring",
+    "en": "Credit Scoring",
+    "zh": "信用评分",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-clinical-decision-support",
+    "en": "Clinical Decision Support",
+    "zh": "临床决策支持",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-medical-image-segmentation",
+    "en": "Medical Image Segmentation",
+    "zh": "医学图像分割",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-digital-twin",
+    "en": "Digital Twin",
+    "zh": "数字孪生",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-intelligent-document-processing",
+    "en": "Intelligent Document Processing",
+    "zh": "智能文档处理",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-proof-of-concept",
+    "en": "Proof of Concept",
+    "zh": "概念验证",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-pilot-deployment",
+    "en": "Pilot Deployment",
+    "zh": "试点部署",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-acceptance-criteria",
+    "en": "Acceptance Criteria",
+    "zh": "验收标准",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-buy-versus-build-decision",
+    "en": "Buy-versus-build Decision",
+    "zh": "采购与自研决策",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-total-cost-of-ownership",
+    "en": "Total Cost of Ownership",
+    "zh": "总拥有成本",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-cost-per-inference",
+    "en": "Cost per Inference",
+    "zh": "单次推理成本",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-token-budget",
+    "en": "Token Budget",
+    "zh": "词元预算",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-compute-quota",
+    "en": "Compute Quota",
+    "zh": "算力配额",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-vendor-lock-in",
+    "en": "Vendor Lock-in",
+    "zh": "供应商锁定",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-model-license",
+    "en": "Model License",
+    "zh": "模型许可证",
+    "track": "ai",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "ai-term-time-series",
+    "en": "Time Series",
+    "zh": "时间序列",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-forecast-horizon",
+    "en": "Forecast Horizon",
+    "zh": "预测时域",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-seasonality",
+    "en": "Seasonality",
+    "zh": "季节性",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-trend-component",
+    "en": "Trend Component",
+    "zh": "趋势成分",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-lag-feature",
+    "en": "Lag Feature",
+    "zh": "滞后特征",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-rolling-window",
+    "en": "Rolling Window",
+    "zh": "滚动窗口",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-moving-average",
+    "en": "Moving Average",
+    "zh": "移动平均",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-backtesting",
+    "en": "Backtesting",
+    "zh": "回测",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-prediction-interval",
+    "en": "Prediction Interval",
+    "zh": "预测区间",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-hierarchical-forecasting",
+    "en": "Hierarchical Forecasting",
+    "zh": "分层预测",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-markov-decision-process",
+    "en": "Markov Decision Process",
+    "zh": "马尔可夫决策过程",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-state",
+    "en": "State",
+    "zh": "状态",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-action",
+    "en": "Action",
+    "zh": "动作",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-reward",
+    "en": "Reward",
+    "zh": "奖励",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-discount-factor",
+    "en": "Discount Factor",
+    "zh": "折扣因子",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-return",
+    "en": "Return",
+    "zh": "累计回报",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-value-function",
+    "en": "Value Function",
+    "zh": "价值函数",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-exploration",
+    "en": "Exploration",
+    "zh": "探索",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-exploitation",
+    "en": "Exploitation",
+    "zh": "利用",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-episode",
+    "en": "Episode",
+    "zh": "回合",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-q-learning",
+    "en": "Q-learning",
+    "zh": "Q 学习",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-deep-q-network",
+    "en": "Deep Q-Network",
+    "zh": "深度 Q 网络",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-policy-gradient",
+    "en": "Policy Gradient",
+    "zh": "策略梯度",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-actor-critic",
+    "en": "Actor–Critic",
+    "zh": "行动者评论家架构",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-proximal-policy-optimization",
+    "en": "Proximal Policy Optimization",
+    "zh": "近端策略优化",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-experience-replay",
+    "en": "Experience Replay",
+    "zh": "经验回放",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-replay-buffer",
+    "en": "Replay Buffer",
+    "zh": "回放缓冲区",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-temporal-difference-learning",
+    "en": "Temporal Difference Learning",
+    "zh": "时序差分学习",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-offline-reinforcement-learning",
+    "en": "Offline Reinforcement Learning",
+    "zh": "离线强化学习",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "ai-term-contextual-bandit",
+    "en": "Contextual Bandit",
+    "zh": "情境多臂老虎机",
+    "track": "ai",
+    "tags": [
+      "unit-20"
+    ]
+  }
+]

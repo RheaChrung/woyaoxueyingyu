@@ -1,0 +1,811 @@
+{
+  "sections": [
+    {
+      "id": "finance-section-1",
+      "title": "读懂公司账本",
+      "order": 1
+    },
+    {
+      "id": "finance-section-2",
+      "title": "证券市场与投资工具",
+      "order": 2
+    },
+    {
+      "id": "finance-section-3",
+      "title": "交易、风控与宏观",
+      "order": 3
+    },
+    {
+      "id": "finance-section-4",
+      "title": "公司金融与商务实务",
+      "order": 4
+    },
+    {
+      "id": "finance-section-5",
+      "title": "外汇与银行支付",
+      "order": 5
+    },
+    {
+      "id": "finance-section-6",
+      "title": "组合分析与期权进阶",
+      "order": 6
+    },
+    {
+      "id": "finance-section-7",
+      "title": "财报进阶与审计",
+      "order": 7
+    },
+    {
+      "id": "finance-section-8",
+      "title": "银行资产负债与监管",
+      "order": 8
+    },
+    {
+      "id": "finance-section-9",
+      "title": "信贷、担保与贷后管理",
+      "order": 9
+    },
+    {
+      "id": "finance-section-10",
+      "title": "固定收益与债务资本市场",
+      "order": 10
+    },
+    {
+      "id": "finance-section-11",
+      "title": "市场微观结构与交易后台",
+      "order": 11
+    },
+    {
+      "id": "finance-section-12",
+      "title": "衍生品定价与抵押品管理",
+      "order": 12
+    },
+    {
+      "id": "finance-section-13",
+      "title": "公募、私募与机构资产管理",
+      "order": 13
+    },
+    {
+      "id": "finance-section-14",
+      "title": "并购、股权交易与公司治理",
+      "order": 14
+    },
+    {
+      "id": "finance-section-15",
+      "title": "保险与再保险",
+      "order": 15
+    },
+    {
+      "id": "finance-section-16",
+      "title": "披露、合规与风险治理",
+      "order": 16
+    },
+    {
+      "id": "finance-section-17",
+      "title": "财务建模与业务经营",
+      "order": 17
+    },
+    {
+      "id": "finance-section-18",
+      "title": "交易后处理",
+      "order": 18
+    },
+    {
+      "id": "finance-section-19",
+      "title": "抵押品管理",
+      "order": 19
+    },
+    {
+      "id": "finance-section-20",
+      "title": "银行流动性",
+      "order": 20
+    },
+    {
+      "id": "finance-section-21",
+      "title": "公司资金实务",
+      "order": 21
+    },
+    {
+      "id": "finance-section-22",
+      "title": "应收账款与融资",
+      "order": 22
+    },
+    {
+      "id": "finance-section-23",
+      "title": "私募基金运营",
+      "order": 23
+    }
+  ],
+  "units": [
+    {
+      "id": "finance-unit-1",
+      "sectionId": "finance-section-1",
+      "title": "读懂公司账本",
+      "subtitle": "财报、预算差异和资金周转",
+      "nodeIds": [
+        "finance-node-1",
+        "finance-node-2",
+        "finance-node-3",
+        "finance-node-19",
+        "finance-node-20"
+      ]
+    },
+    {
+      "id": "finance-unit-2",
+      "sectionId": "finance-section-2",
+      "title": "证券市场与投资工具",
+      "subtitle": "股票、债券、基金和交易",
+      "nodeIds": [
+        "finance-node-4",
+        "finance-node-5",
+        "finance-node-6"
+      ]
+    },
+    {
+      "id": "finance-unit-3",
+      "sectionId": "finance-section-3",
+      "title": "交易、风控与宏观",
+      "subtitle": "从下单到读懂央行新闻",
+      "nodeIds": [
+        "finance-node-7",
+        "finance-node-8",
+        "finance-node-9"
+      ]
+    },
+    {
+      "id": "finance-unit-4",
+      "sectionId": "finance-section-4",
+      "title": "公司金融与商务实务",
+      "subtitle": "估值、融资和商务会议里的词",
+      "nodeIds": [
+        "finance-node-10",
+        "finance-node-11",
+        "finance-node-12"
+      ]
+    },
+    {
+      "id": "finance-unit-5",
+      "sectionId": "finance-section-5",
+      "title": "外汇与银行支付",
+      "subtitle": "换汇报价、交收与银行后台",
+      "nodeIds": [
+        "finance-node-13",
+        "finance-node-14"
+      ]
+    },
+    {
+      "id": "finance-unit-6",
+      "sectionId": "finance-section-6",
+      "title": "组合分析与期权进阶",
+      "subtitle": "看懂业绩归因和期权风险",
+      "nodeIds": [
+        "finance-node-15",
+        "finance-node-16"
+      ]
+    },
+    {
+      "id": "finance-unit-7",
+      "sectionId": "finance-section-7",
+      "title": "财报进阶与审计",
+      "subtitle": "读财报附注，听懂审计会议",
+      "nodeIds": [
+        "finance-node-17",
+        "finance-node-18"
+      ]
+    },
+    {
+      "id": "finance-unit-8",
+      "sectionId": "finance-section-8",
+      "title": "银行资产负债与监管",
+      "subtitle": "看懂银行经营和监管报表",
+      "nodeIds": [
+        "finance-node-21",
+        "finance-node-22",
+        "finance-node-23"
+      ]
+    },
+    {
+      "id": "finance-unit-9",
+      "sectionId": "finance-section-9",
+      "title": "信贷、担保与贷后管理",
+      "subtitle": "从审批到违约处置",
+      "nodeIds": [
+        "finance-node-24",
+        "finance-node-25",
+        "finance-node-26"
+      ]
+    },
+    {
+      "id": "finance-unit-10",
+      "sectionId": "finance-section-10",
+      "title": "固定收益与债务资本市场",
+      "subtitle": "债券发行、条款和定价",
+      "nodeIds": [
+        "finance-node-27",
+        "finance-node-28",
+        "finance-node-29"
+      ]
+    },
+    {
+      "id": "finance-unit-11",
+      "sectionId": "finance-section-11",
+      "title": "市场微观结构与交易后台",
+      "subtitle": "执行质量、报价和交收",
+      "nodeIds": [
+        "finance-node-30",
+        "finance-node-31",
+        "finance-node-32"
+      ]
+    },
+    {
+      "id": "finance-unit-12",
+      "sectionId": "finance-section-12",
+      "title": "衍生品定价与抵押品管理",
+      "subtitle": "把合约、曲线和担保串起来",
+      "nodeIds": [
+        "finance-node-33",
+        "finance-node-34",
+        "finance-node-35"
+      ]
+    },
+    {
+      "id": "finance-unit-13",
+      "sectionId": "finance-section-13",
+      "title": "公募、私募与机构资产管理",
+      "subtitle": "从 ETF 运作到私募基金现金流",
+      "nodeIds": [
+        "finance-node-36",
+        "finance-node-37",
+        "finance-node-38"
+      ]
+    },
+    {
+      "id": "finance-unit-14",
+      "sectionId": "finance-section-14",
+      "title": "并购、股权交易与公司治理",
+      "subtitle": "听懂交易文件和董事会",
+      "nodeIds": [
+        "finance-node-39",
+        "finance-node-40",
+        "finance-node-41"
+      ]
+    },
+    {
+      "id": "finance-unit-15",
+      "sectionId": "finance-section-15",
+      "title": "保险与再保险",
+      "subtitle": "理解保单、理赔和承保利润",
+      "nodeIds": [
+        "finance-node-42",
+        "finance-node-43",
+        "finance-node-44"
+      ]
+    },
+    {
+      "id": "finance-unit-16",
+      "sectionId": "finance-section-16",
+      "title": "披露、合规与风险治理",
+      "subtitle": "看懂披露文件和内控流程",
+      "nodeIds": [
+        "finance-node-45",
+        "finance-node-46",
+        "finance-node-47"
+      ]
+    },
+    {
+      "id": "finance-unit-17",
+      "sectionId": "finance-section-17",
+      "title": "财务建模与业务经营",
+      "subtitle": "学会在预算会和项目会上使用的术语",
+      "nodeIds": [
+        "finance-node-48",
+        "finance-node-49",
+        "finance-node-50"
+      ]
+    },
+    {
+      "id": "finance-unit-18",
+      "sectionId": "finance-section-18",
+      "title": "交易后处理",
+      "nodeIds": [
+        "finance-node-51"
+      ],
+      "subtitle": "10 个新术语"
+    },
+    {
+      "id": "finance-unit-19",
+      "sectionId": "finance-section-19",
+      "title": "抵押品管理",
+      "nodeIds": [
+        "finance-node-52"
+      ],
+      "subtitle": "10 个新术语"
+    },
+    {
+      "id": "finance-unit-20",
+      "sectionId": "finance-section-20",
+      "title": "银行流动性",
+      "nodeIds": [
+        "finance-node-53"
+      ],
+      "subtitle": "10 个新术语"
+    },
+    {
+      "id": "finance-unit-21",
+      "sectionId": "finance-section-21",
+      "title": "公司资金实务",
+      "nodeIds": [
+        "finance-node-54"
+      ],
+      "subtitle": "10 个新术语"
+    },
+    {
+      "id": "finance-unit-22",
+      "sectionId": "finance-section-22",
+      "title": "应收账款与融资",
+      "nodeIds": [
+        "finance-node-55"
+      ],
+      "subtitle": "10 个新术语"
+    },
+    {
+      "id": "finance-unit-23",
+      "sectionId": "finance-section-23",
+      "title": "私募基金运营",
+      "nodeIds": [
+        "finance-node-56"
+      ],
+      "subtitle": "10 个新术语"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "finance-node-1",
+      "index": 1,
+      "unitId": "finance-unit-1",
+      "lessonId": "finance-lesson-01",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-2",
+      "index": 2,
+      "unitId": "finance-unit-1",
+      "lessonId": "finance-lesson-02",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-3",
+      "index": 3,
+      "unitId": "finance-unit-1",
+      "lessonId": "finance-lesson-03",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-19",
+      "index": 4,
+      "unitId": "finance-unit-1",
+      "lessonId": "finance-lesson-19",
+      "locked": false,
+      "type": "lesson"
+    },
+    {
+      "id": "finance-node-20",
+      "index": 5,
+      "unitId": "finance-unit-1",
+      "lessonId": "finance-lesson-20",
+      "locked": false,
+      "type": "unit_test"
+    },
+    {
+      "id": "finance-node-4",
+      "index": 6,
+      "unitId": "finance-unit-2",
+      "lessonId": "finance-lesson-04",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-5",
+      "index": 7,
+      "unitId": "finance-unit-2",
+      "lessonId": "finance-lesson-05",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-6",
+      "index": 8,
+      "unitId": "finance-unit-2",
+      "lessonId": "finance-lesson-06",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-7",
+      "index": 9,
+      "unitId": "finance-unit-3",
+      "lessonId": "finance-lesson-07",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-8",
+      "index": 10,
+      "unitId": "finance-unit-3",
+      "lessonId": "finance-lesson-08",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-9",
+      "index": 11,
+      "unitId": "finance-unit-3",
+      "lessonId": "finance-lesson-09",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-10",
+      "index": 12,
+      "unitId": "finance-unit-4",
+      "lessonId": "finance-lesson-10",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-11",
+      "index": 13,
+      "unitId": "finance-unit-4",
+      "lessonId": "finance-lesson-11",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-12",
+      "index": 14,
+      "unitId": "finance-unit-4",
+      "lessonId": "finance-lesson-12",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-13",
+      "index": 15,
+      "unitId": "finance-unit-5",
+      "lessonId": "finance-lesson-13",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-14",
+      "index": 16,
+      "unitId": "finance-unit-5",
+      "lessonId": "finance-lesson-14",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-15",
+      "index": 17,
+      "unitId": "finance-unit-6",
+      "lessonId": "finance-lesson-15",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-16",
+      "index": 18,
+      "unitId": "finance-unit-6",
+      "lessonId": "finance-lesson-16",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-17",
+      "index": 19,
+      "unitId": "finance-unit-7",
+      "lessonId": "finance-lesson-17",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-18",
+      "index": 20,
+      "unitId": "finance-unit-7",
+      "lessonId": "finance-lesson-18",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-21",
+      "index": 21,
+      "unitId": "finance-unit-8",
+      "lessonId": "finance-lesson-21",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-22",
+      "index": 22,
+      "unitId": "finance-unit-8",
+      "lessonId": "finance-lesson-22",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-23",
+      "index": 23,
+      "unitId": "finance-unit-8",
+      "lessonId": "finance-lesson-23",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-24",
+      "index": 24,
+      "unitId": "finance-unit-9",
+      "lessonId": "finance-lesson-24",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-25",
+      "index": 25,
+      "unitId": "finance-unit-9",
+      "lessonId": "finance-lesson-25",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-26",
+      "index": 26,
+      "unitId": "finance-unit-9",
+      "lessonId": "finance-lesson-26",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-27",
+      "index": 27,
+      "unitId": "finance-unit-10",
+      "lessonId": "finance-lesson-27",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-28",
+      "index": 28,
+      "unitId": "finance-unit-10",
+      "lessonId": "finance-lesson-28",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-29",
+      "index": 29,
+      "unitId": "finance-unit-10",
+      "lessonId": "finance-lesson-29",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-30",
+      "index": 30,
+      "unitId": "finance-unit-11",
+      "lessonId": "finance-lesson-30",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-31",
+      "index": 31,
+      "unitId": "finance-unit-11",
+      "lessonId": "finance-lesson-31",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-32",
+      "index": 32,
+      "unitId": "finance-unit-11",
+      "lessonId": "finance-lesson-32",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-33",
+      "index": 33,
+      "unitId": "finance-unit-12",
+      "lessonId": "finance-lesson-33",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-34",
+      "index": 34,
+      "unitId": "finance-unit-12",
+      "lessonId": "finance-lesson-34",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-35",
+      "index": 35,
+      "unitId": "finance-unit-12",
+      "lessonId": "finance-lesson-35",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-36",
+      "index": 36,
+      "unitId": "finance-unit-13",
+      "lessonId": "finance-lesson-36",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-37",
+      "index": 37,
+      "unitId": "finance-unit-13",
+      "lessonId": "finance-lesson-37",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-38",
+      "index": 38,
+      "unitId": "finance-unit-13",
+      "lessonId": "finance-lesson-38",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-39",
+      "index": 39,
+      "unitId": "finance-unit-14",
+      "lessonId": "finance-lesson-39",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-40",
+      "index": 40,
+      "unitId": "finance-unit-14",
+      "lessonId": "finance-lesson-40",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-41",
+      "index": 41,
+      "unitId": "finance-unit-14",
+      "lessonId": "finance-lesson-41",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-42",
+      "index": 42,
+      "unitId": "finance-unit-15",
+      "lessonId": "finance-lesson-42",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-43",
+      "index": 43,
+      "unitId": "finance-unit-15",
+      "lessonId": "finance-lesson-43",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-44",
+      "index": 44,
+      "unitId": "finance-unit-15",
+      "lessonId": "finance-lesson-44",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-45",
+      "index": 45,
+      "unitId": "finance-unit-16",
+      "lessonId": "finance-lesson-45",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-46",
+      "index": 46,
+      "unitId": "finance-unit-16",
+      "lessonId": "finance-lesson-46",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-47",
+      "index": 47,
+      "unitId": "finance-unit-16",
+      "lessonId": "finance-lesson-47",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-48",
+      "index": 48,
+      "unitId": "finance-unit-17",
+      "lessonId": "finance-lesson-48",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-49",
+      "index": 49,
+      "unitId": "finance-unit-17",
+      "lessonId": "finance-lesson-49",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-50",
+      "index": 50,
+      "unitId": "finance-unit-17",
+      "lessonId": "finance-lesson-50",
+      "type": "unit_test",
+      "locked": false
+    },
+    {
+      "id": "finance-node-51",
+      "index": 51,
+      "unitId": "finance-unit-18",
+      "lessonId": "finance-lesson-51",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-52",
+      "index": 52,
+      "unitId": "finance-unit-19",
+      "lessonId": "finance-lesson-52",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-53",
+      "index": 53,
+      "unitId": "finance-unit-20",
+      "lessonId": "finance-lesson-53",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-54",
+      "index": 54,
+      "unitId": "finance-unit-21",
+      "lessonId": "finance-lesson-54",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-55",
+      "index": 55,
+      "unitId": "finance-unit-22",
+      "lessonId": "finance-lesson-55",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "finance-node-56",
+      "index": 56,
+      "unitId": "finance-unit-23",
+      "lessonId": "finance-lesson-56",
+      "type": "lesson",
+      "locked": false
+    }
+  ]
+}

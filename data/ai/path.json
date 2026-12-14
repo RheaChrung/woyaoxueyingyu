@@ -1,0 +1,678 @@
+{
+  "sections": [
+    {
+      "id": "ai-section-1",
+      "title": "AI 基础到大模型应用",
+      "order": 1
+    },
+    {
+      "id": "ai-section-7",
+      "title": "数据工程与统计实验",
+      "order": 2
+    },
+    {
+      "id": "ai-section-9",
+      "title": "机器学习模型与深度训练",
+      "order": 3
+    },
+    {
+      "id": "ai-section-11",
+      "title": "大模型架构与对齐",
+      "order": 4
+    },
+    {
+      "id": "ai-section-13",
+      "title": "知识库检索与智能体",
+      "order": 5
+    },
+    {
+      "id": "ai-section-15",
+      "title": "视觉、视频与语音生成",
+      "order": 6
+    },
+    {
+      "id": "ai-section-17",
+      "title": "芯片硬件与加速软件",
+      "order": 7
+    },
+    {
+      "id": "ai-section-19",
+      "title": "推理部署与机器学习运维",
+      "order": 8
+    },
+    {
+      "id": "ai-section-21",
+      "title": "AI 安全治理与机器人",
+      "order": 9
+    },
+    {
+      "id": "ai-section-23",
+      "title": "行业应用、预测与强化学习",
+      "order": 10
+    }
+  ],
+  "units": [
+    {
+      "id": "ai-unit-1",
+      "sectionId": "ai-section-1",
+      "title": "AI 基础到大模型应用",
+      "nodeIds": [
+        "ai-node-1",
+        "ai-node-2",
+        "ai-node-3",
+        "ai-node-4",
+        "ai-node-5",
+        "ai-node-6"
+      ],
+      "subtitle": "6 节课程 · 60 个术语"
+    },
+    {
+      "id": "ai-unit-7",
+      "sectionId": "ai-section-7",
+      "title": "数据工程与统计实验",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-7",
+        "ai-node-8",
+        "ai-node-9",
+        "ai-node-10",
+        "ai-node-11",
+        "ai-node-12"
+      ]
+    },
+    {
+      "id": "ai-unit-9",
+      "sectionId": "ai-section-9",
+      "title": "机器学习模型与深度训练",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-13",
+        "ai-node-14",
+        "ai-node-15",
+        "ai-node-16",
+        "ai-node-17",
+        "ai-node-18"
+      ]
+    },
+    {
+      "id": "ai-unit-11",
+      "sectionId": "ai-section-11",
+      "title": "大模型架构与对齐",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-19",
+        "ai-node-20",
+        "ai-node-21",
+        "ai-node-22",
+        "ai-node-23",
+        "ai-node-24"
+      ]
+    },
+    {
+      "id": "ai-unit-13",
+      "sectionId": "ai-section-13",
+      "title": "知识库检索与智能体",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-25",
+        "ai-node-26",
+        "ai-node-27",
+        "ai-node-28",
+        "ai-node-29",
+        "ai-node-30"
+      ]
+    },
+    {
+      "id": "ai-unit-15",
+      "sectionId": "ai-section-15",
+      "title": "视觉、视频与语音生成",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-31",
+        "ai-node-32",
+        "ai-node-33",
+        "ai-node-34",
+        "ai-node-35",
+        "ai-node-36"
+      ]
+    },
+    {
+      "id": "ai-unit-17",
+      "sectionId": "ai-section-17",
+      "title": "芯片硬件与加速软件",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-37",
+        "ai-node-38",
+        "ai-node-39",
+        "ai-node-40",
+        "ai-node-41",
+        "ai-node-42"
+      ]
+    },
+    {
+      "id": "ai-unit-19",
+      "sectionId": "ai-section-19",
+      "title": "推理部署与机器学习运维",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-43",
+        "ai-node-44",
+        "ai-node-45",
+        "ai-node-46",
+        "ai-node-47",
+        "ai-node-48"
+      ]
+    },
+    {
+      "id": "ai-unit-21",
+      "sectionId": "ai-section-21",
+      "title": "AI 安全治理与机器人",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-49",
+        "ai-node-50",
+        "ai-node-51",
+        "ai-node-52",
+        "ai-node-53",
+        "ai-node-54"
+      ]
+    },
+    {
+      "id": "ai-unit-23",
+      "sectionId": "ai-section-23",
+      "title": "行业应用、预测与强化学习",
+      "subtitle": "6 节课程 · 60 个术语",
+      "nodeIds": [
+        "ai-node-55",
+        "ai-node-56",
+        "ai-node-57",
+        "ai-node-58",
+        "ai-node-59",
+        "ai-node-60"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ai-node-1",
+      "index": 1,
+      "unitId": "ai-unit-1",
+      "lessonId": "ai-lesson-1",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-2",
+      "index": 2,
+      "unitId": "ai-unit-1",
+      "lessonId": "ai-lesson-2",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-3",
+      "index": 3,
+      "unitId": "ai-unit-1",
+      "lessonId": "ai-lesson-3",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-4",
+      "index": 4,
+      "unitId": "ai-unit-1",
+      "lessonId": "ai-lesson-4",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-5",
+      "index": 5,
+      "unitId": "ai-unit-1",
+      "lessonId": "ai-lesson-5",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-6",
+      "index": 6,
+      "unitId": "ai-unit-1",
+      "lessonId": "ai-lesson-6",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-7",
+      "index": 7,
+      "unitId": "ai-unit-7",
+      "lessonId": "ai-lesson-7",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-8",
+      "index": 8,
+      "unitId": "ai-unit-7",
+      "lessonId": "ai-lesson-8",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-9",
+      "index": 9,
+      "unitId": "ai-unit-7",
+      "lessonId": "ai-lesson-9",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-10",
+      "index": 10,
+      "unitId": "ai-unit-7",
+      "lessonId": "ai-lesson-10",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-11",
+      "index": 11,
+      "unitId": "ai-unit-7",
+      "lessonId": "ai-lesson-11",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-12",
+      "index": 12,
+      "unitId": "ai-unit-7",
+      "lessonId": "ai-lesson-12",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-13",
+      "index": 13,
+      "unitId": "ai-unit-9",
+      "lessonId": "ai-lesson-13",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-14",
+      "index": 14,
+      "unitId": "ai-unit-9",
+      "lessonId": "ai-lesson-14",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-15",
+      "index": 15,
+      "unitId": "ai-unit-9",
+      "lessonId": "ai-lesson-15",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-16",
+      "index": 16,
+      "unitId": "ai-unit-9",
+      "lessonId": "ai-lesson-16",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-17",
+      "index": 17,
+      "unitId": "ai-unit-9",
+      "lessonId": "ai-lesson-17",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-18",
+      "index": 18,
+      "unitId": "ai-unit-9",
+      "lessonId": "ai-lesson-18",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-19",
+      "index": 19,
+      "unitId": "ai-unit-11",
+      "lessonId": "ai-lesson-19",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-20",
+      "index": 20,
+      "unitId": "ai-unit-11",
+      "lessonId": "ai-lesson-20",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-21",
+      "index": 21,
+      "unitId": "ai-unit-11",
+      "lessonId": "ai-lesson-21",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-22",
+      "index": 22,
+      "unitId": "ai-unit-11",
+      "lessonId": "ai-lesson-22",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-23",
+      "index": 23,
+      "unitId": "ai-unit-11",
+      "lessonId": "ai-lesson-23",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-24",
+      "index": 24,
+      "unitId": "ai-unit-11",
+      "lessonId": "ai-lesson-24",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-25",
+      "index": 25,
+      "unitId": "ai-unit-13",
+      "lessonId": "ai-lesson-25",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-26",
+      "index": 26,
+      "unitId": "ai-unit-13",
+      "lessonId": "ai-lesson-26",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-27",
+      "index": 27,
+      "unitId": "ai-unit-13",
+      "lessonId": "ai-lesson-27",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-28",
+      "index": 28,
+      "unitId": "ai-unit-13",
+      "lessonId": "ai-lesson-28",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-29",
+      "index": 29,
+      "unitId": "ai-unit-13",
+      "lessonId": "ai-lesson-29",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-30",
+      "index": 30,
+      "unitId": "ai-unit-13",
+      "lessonId": "ai-lesson-30",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-31",
+      "index": 31,
+      "unitId": "ai-unit-15",
+      "lessonId": "ai-lesson-31",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-32",
+      "index": 32,
+      "unitId": "ai-unit-15",
+      "lessonId": "ai-lesson-32",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-33",
+      "index": 33,
+      "unitId": "ai-unit-15",
+      "lessonId": "ai-lesson-33",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-34",
+      "index": 34,
+      "unitId": "ai-unit-15",
+      "lessonId": "ai-lesson-34",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-35",
+      "index": 35,
+      "unitId": "ai-unit-15",
+      "lessonId": "ai-lesson-35",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-36",
+      "index": 36,
+      "unitId": "ai-unit-15",
+      "lessonId": "ai-lesson-36",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-37",
+      "index": 37,
+      "unitId": "ai-unit-17",
+      "lessonId": "ai-lesson-37",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-38",
+      "index": 38,
+      "unitId": "ai-unit-17",
+      "lessonId": "ai-lesson-38",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-39",
+      "index": 39,
+      "unitId": "ai-unit-17",
+      "lessonId": "ai-lesson-39",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-40",
+      "index": 40,
+      "unitId": "ai-unit-17",
+      "lessonId": "ai-lesson-40",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-41",
+      "index": 41,
+      "unitId": "ai-unit-17",
+      "lessonId": "ai-lesson-41",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-42",
+      "index": 42,
+      "unitId": "ai-unit-17",
+      "lessonId": "ai-lesson-42",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-43",
+      "index": 43,
+      "unitId": "ai-unit-19",
+      "lessonId": "ai-lesson-43",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-44",
+      "index": 44,
+      "unitId": "ai-unit-19",
+      "lessonId": "ai-lesson-44",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-45",
+      "index": 45,
+      "unitId": "ai-unit-19",
+      "lessonId": "ai-lesson-45",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-46",
+      "index": 46,
+      "unitId": "ai-unit-19",
+      "lessonId": "ai-lesson-46",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-47",
+      "index": 47,
+      "unitId": "ai-unit-19",
+      "lessonId": "ai-lesson-47",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-48",
+      "index": 48,
+      "unitId": "ai-unit-19",
+      "lessonId": "ai-lesson-48",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-49",
+      "index": 49,
+      "unitId": "ai-unit-21",
+      "lessonId": "ai-lesson-49",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-50",
+      "index": 50,
+      "unitId": "ai-unit-21",
+      "lessonId": "ai-lesson-50",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-51",
+      "index": 51,
+      "unitId": "ai-unit-21",
+      "lessonId": "ai-lesson-51",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-52",
+      "index": 52,
+      "unitId": "ai-unit-21",
+      "lessonId": "ai-lesson-52",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-53",
+      "index": 53,
+      "unitId": "ai-unit-21",
+      "lessonId": "ai-lesson-53",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-54",
+      "index": 54,
+      "unitId": "ai-unit-21",
+      "lessonId": "ai-lesson-54",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-55",
+      "index": 55,
+      "unitId": "ai-unit-23",
+      "lessonId": "ai-lesson-55",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-56",
+      "index": 56,
+      "unitId": "ai-unit-23",
+      "lessonId": "ai-lesson-56",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-57",
+      "index": 57,
+      "unitId": "ai-unit-23",
+      "lessonId": "ai-lesson-57",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-58",
+      "index": 58,
+      "unitId": "ai-unit-23",
+      "lessonId": "ai-lesson-58",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-59",
+      "index": 59,
+      "unitId": "ai-unit-23",
+      "lessonId": "ai-lesson-59",
+      "type": "lesson",
+      "locked": false
+    },
+    {
+      "id": "ai-node-60",
+      "index": 60,
+      "unitId": "ai-unit-23",
+      "lessonId": "ai-lesson-60",
+      "type": "lesson",
+      "locked": false
+    }
+  ]
+}

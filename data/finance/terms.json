@@ -1,0 +1,5062 @@
+[
+  {
+    "id": "finance-term-balance-sheet",
+    "en": "Balance Sheet",
+    "zh": "资产负债表",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-asset",
+    "en": "Asset",
+    "zh": "资产",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-liability",
+    "en": "Liability",
+    "zh": "负债",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-shareholders-equity",
+    "en": "Shareholders' Equity",
+    "zh": "股东权益",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-current-asset",
+    "en": "Current Asset",
+    "zh": "流动资产",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-current-liability",
+    "en": "Current Liability",
+    "zh": "流动负债",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-accounts-receivable-ar",
+    "en": "Accounts Receivable (AR)",
+    "zh": "应收账款",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-accounts-payable-ap",
+    "en": "Accounts Payable (AP)",
+    "zh": "应付账款",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-inventory",
+    "en": "Inventory",
+    "zh": "存货",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-working-capital",
+    "en": "Working Capital",
+    "zh": "营运资金",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-income-statement",
+    "en": "Income Statement",
+    "zh": "利润表",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-revenue",
+    "en": "Revenue",
+    "zh": "营业收入",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-cost-of-goods-sold-cogs",
+    "en": "Cost of Goods Sold (COGS)",
+    "zh": "销货成本",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-gross-profit",
+    "en": "Gross Profit",
+    "zh": "毛利润",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-gross-margin",
+    "en": "Gross Margin",
+    "zh": "毛利率",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-operating-expense-opex",
+    "en": "Operating Expense (Opex)",
+    "zh": "运营费用",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-operating-profit",
+    "en": "Operating Profit",
+    "zh": "营业利润",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-net-income",
+    "en": "Net Income",
+    "zh": "净利润",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-earnings-per-share-eps",
+    "en": "Earnings per Share (EPS)",
+    "zh": "每股收益",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-depreciation",
+    "en": "Depreciation",
+    "zh": "折旧",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-cash-flow-statement",
+    "en": "Cash Flow Statement",
+    "zh": "现金流量表",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-cash-equivalents",
+    "en": "Cash Equivalents",
+    "zh": "现金等价物",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-operating-cash-flow",
+    "en": "Operating Cash Flow",
+    "zh": "经营活动现金流",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-investing-cash-flow",
+    "en": "Investing Cash Flow",
+    "zh": "投资活动现金流",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-financing-cash-flow",
+    "en": "Financing Cash Flow",
+    "zh": "筹资活动现金流",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-capital-expenditure-capex",
+    "en": "Capital Expenditure (CapEx)",
+    "zh": "资本支出",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-free-cash-flow-fcf",
+    "en": "Free Cash Flow (FCF)",
+    "zh": "自由现金流",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-accrual-accounting",
+    "en": "Accrual Accounting",
+    "zh": "权责发生制",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-deferred-revenue",
+    "en": "Deferred Revenue",
+    "zh": "递延收入",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-cash-conversion-cycle-ccc",
+    "en": "Cash Conversion Cycle (CCC)",
+    "zh": "现金周转周期",
+    "track": "finance",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "finance-term-common-stock",
+    "en": "Common Stock",
+    "zh": "普通股",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-preferred-stock",
+    "en": "Preferred Stock",
+    "zh": "优先股",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-dividend",
+    "en": "Dividend",
+    "zh": "股息",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-market-capitalization",
+    "en": "Market Capitalization",
+    "zh": "市值",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-initial-public-offering-ipo",
+    "en": "Initial Public Offering (IPO)",
+    "zh": "首次公开发行",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-primary-market",
+    "en": "Primary Market",
+    "zh": "一级市场",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-secondary-market",
+    "en": "Secondary Market",
+    "zh": "二级市场",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-share-buyback",
+    "en": "Share Buyback",
+    "zh": "股票回购",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-stock-split",
+    "en": "Stock Split",
+    "zh": "股票拆分",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-prospectus",
+    "en": "Prospectus",
+    "zh": "招股说明书或募集说明书",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-bond",
+    "en": "Bond",
+    "zh": "债券",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-face-value",
+    "en": "Face Value",
+    "zh": "面值",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-coupon-rate",
+    "en": "Coupon Rate",
+    "zh": "票面利率",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-maturity-date",
+    "en": "Maturity Date",
+    "zh": "到期日",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-yield-to-maturity-ytm",
+    "en": "Yield to Maturity (YTM)",
+    "zh": "到期收益率",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-duration",
+    "en": "Duration",
+    "zh": "久期",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-credit-rating",
+    "en": "Credit Rating",
+    "zh": "信用评级",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-default",
+    "en": "Default",
+    "zh": "违约",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-credit-spread",
+    "en": "Credit Spread",
+    "zh": "信用利差",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-zero-coupon-bond",
+    "en": "Zero-coupon Bond",
+    "zh": "零息债券",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-mutual-fund",
+    "en": "Mutual Fund",
+    "zh": "共同基金",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-exchange-traded-fund-etf",
+    "en": "Exchange-Traded Fund (ETF)",
+    "zh": "交易所交易基金",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-index-fund",
+    "en": "Index Fund",
+    "zh": "指数基金",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-benchmark",
+    "en": "Benchmark",
+    "zh": "业绩比较基准",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-net-asset-value-nav",
+    "en": "Net Asset Value (NAV)",
+    "zh": "资产净值",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-expense-ratio",
+    "en": "Expense Ratio",
+    "zh": "费用率",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-assets-under-management-aum",
+    "en": "Assets Under Management (AUM)",
+    "zh": "管理资产规模",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-asset-allocation",
+    "en": "Asset Allocation",
+    "zh": "资产配置",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-diversification",
+    "en": "Diversification",
+    "zh": "分散投资",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-rebalancing",
+    "en": "Rebalancing",
+    "zh": "再平衡",
+    "track": "finance",
+    "tags": [
+      "securities"
+    ]
+  },
+  {
+    "id": "finance-term-market-order",
+    "en": "Market Order",
+    "zh": "市价单",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-limit-order",
+    "en": "Limit Order",
+    "zh": "限价单",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-stop-order",
+    "en": "Stop Order",
+    "zh": "触发单",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-bid",
+    "en": "Bid",
+    "zh": "买方报价",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-ask",
+    "en": "Ask",
+    "zh": "卖方报价",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-bid-ask-spread",
+    "en": "Bid-Ask Spread",
+    "zh": "买卖价差",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-liquidity",
+    "en": "Liquidity",
+    "zh": "流动性",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-trading-volume",
+    "en": "Trading Volume",
+    "zh": "成交量",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-slippage",
+    "en": "Slippage",
+    "zh": "滑点",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-settlement",
+    "en": "Settlement",
+    "zh": "交收",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-volatility",
+    "en": "Volatility",
+    "zh": "波动率",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-maximum-drawdown",
+    "en": "Maximum Drawdown",
+    "zh": "最大回撤",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-risk-premium",
+    "en": "Risk Premium",
+    "zh": "风险溢价",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-hedging",
+    "en": "Hedging",
+    "zh": "对冲",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-futures-contract",
+    "en": "Futures Contract",
+    "zh": "期货合约",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-call-option",
+    "en": "Call Option",
+    "zh": "看涨期权",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-put-option",
+    "en": "Put Option",
+    "zh": "看跌期权",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-strike-price",
+    "en": "Strike Price",
+    "zh": "行权价",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-margin",
+    "en": "Margin",
+    "zh": "保证金",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-counterparty-risk",
+    "en": "Counterparty Risk",
+    "zh": "交易对手风险",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-gross-domestic-product-gdp",
+    "en": "Gross Domestic Product (GDP)",
+    "zh": "国内生产总值",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-consumer-price-index-cpi",
+    "en": "Consumer Price Index (CPI)",
+    "zh": "消费者价格指数",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-inflation",
+    "en": "Inflation",
+    "zh": "通货膨胀",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-deflation",
+    "en": "Deflation",
+    "zh": "通货紧缩",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-monetary-policy",
+    "en": "Monetary Policy",
+    "zh": "货币政策",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-fiscal-policy",
+    "en": "Fiscal Policy",
+    "zh": "财政政策",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-policy-rate",
+    "en": "Policy Rate",
+    "zh": "政策利率",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-basis-point-bp",
+    "en": "Basis Point (bp)",
+    "zh": "基点",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-yield-curve",
+    "en": "Yield Curve",
+    "zh": "收益率曲线",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-exchange-rate",
+    "en": "Exchange Rate",
+    "zh": "汇率",
+    "track": "finance",
+    "tags": [
+      "risk"
+    ]
+  },
+  {
+    "id": "finance-term-enterprise-value-ev",
+    "en": "Enterprise Value (EV)",
+    "zh": "企业价值",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-equity-value",
+    "en": "Equity Value",
+    "zh": "股权价值",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-ebitda",
+    "en": "EBITDA",
+    "zh": "息税折旧摊销前利润",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-price-to-earnings-ratio-p-e",
+    "en": "Price-to-Earnings Ratio (P/E)",
+    "zh": "市盈率",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-price-to-book-ratio-p-b",
+    "en": "Price-to-Book Ratio (P/B)",
+    "zh": "市净率",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-discounted-cash-flow-dcf",
+    "en": "Discounted Cash Flow (DCF)",
+    "zh": "折现现金流法",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-discount-rate",
+    "en": "Discount Rate",
+    "zh": "折现率",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-net-present-value-npv",
+    "en": "Net Present Value (NPV)",
+    "zh": "净现值",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-internal-rate-of-return-irr",
+    "en": "Internal Rate of Return (IRR)",
+    "zh": "内部收益率",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-weighted-average-cost-of-capital-wacc",
+    "en": "Weighted Average Cost of Capital (WACC)",
+    "zh": "加权平均资本成本",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-principal",
+    "en": "Principal",
+    "zh": "本金",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-interest-rate",
+    "en": "Interest Rate",
+    "zh": "利率",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-compound-interest",
+    "en": "Compound Interest",
+    "zh": "复利",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-collateral",
+    "en": "Collateral",
+    "zh": "抵押品",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-credit-facility",
+    "en": "Credit Facility",
+    "zh": "授信额度",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-revolving-credit-facility",
+    "en": "Revolving Credit Facility",
+    "zh": "循环信贷额度",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-covenant",
+    "en": "Covenant",
+    "zh": "贷款约束条款",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-leverage",
+    "en": "Leverage",
+    "zh": "杠杆",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-debt-to-equity-ratio",
+    "en": "Debt-to-Equity Ratio",
+    "zh": "债务权益比率",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-refinancing",
+    "en": "Refinancing",
+    "zh": "再融资",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-due-diligence",
+    "en": "Due Diligence",
+    "zh": "尽职调查",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-term-sheet",
+    "en": "Term Sheet",
+    "zh": "交易条款清单",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-capitalization-table-cap-table",
+    "en": "Capitalization Table (Cap Table)",
+    "zh": "股权结构表",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-dilution",
+    "en": "Dilution",
+    "zh": "股权稀释",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-pre-money-valuation",
+    "en": "Pre-money Valuation",
+    "zh": "投前估值",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-post-money-valuation",
+    "en": "Post-money Valuation",
+    "zh": "投后估值",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-merger",
+    "en": "Merger",
+    "zh": "合并",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-acquisition",
+    "en": "Acquisition",
+    "zh": "收购",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-non-disclosure-agreement-nda",
+    "en": "Non-disclosure Agreement (NDA)",
+    "zh": "保密协议",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-letter-of-intent-loi",
+    "en": "Letter of Intent (LOI)",
+    "zh": "意向书",
+    "track": "finance",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "finance-term-foreign-exchange-fx",
+    "en": "Foreign Exchange (FX)",
+    "zh": "外汇",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-currency-pair",
+    "en": "Currency Pair",
+    "zh": "货币对",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-spot-exchange-rate",
+    "en": "Spot Exchange Rate",
+    "zh": "即期汇率",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-forward-exchange-rate",
+    "en": "Forward Exchange Rate",
+    "zh": "远期汇率",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-forward-points",
+    "en": "Forward Points",
+    "zh": "远期点数",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-fx-swap",
+    "en": "FX Swap",
+    "zh": "外汇掉期",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-cross-currency-swap",
+    "en": "Cross-currency Swap",
+    "zh": "交叉货币互换",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-non-deliverable-forward-ndf",
+    "en": "Non-deliverable Forward (NDF)",
+    "zh": "无本金交割远期",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-currency-peg",
+    "en": "Currency Peg",
+    "zh": "汇率锚定",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-devaluation",
+    "en": "Devaluation",
+    "zh": "官方货币贬值",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-wire-transfer",
+    "en": "Wire Transfer",
+    "zh": "电汇",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-correspondent-bank",
+    "en": "Correspondent Bank",
+    "zh": "代理行",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-intermediary-bank",
+    "en": "Intermediary Bank",
+    "zh": "中间行",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-swift-message",
+    "en": "SWIFT Message",
+    "zh": "SWIFT 报文",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-beneficiary",
+    "en": "Beneficiary",
+    "zh": "收款人",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-value-date",
+    "en": "Value Date",
+    "zh": "起息日或资金交收日期",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-payment-versus-payment-pvp",
+    "en": "Payment versus Payment (PvP)",
+    "zh": "款款对付",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-payment-clearing",
+    "en": "Payment Clearing",
+    "zh": "支付清算",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-settlement-failure",
+    "en": "Settlement Failure",
+    "zh": "交收失败",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-netting",
+    "en": "Netting",
+    "zh": "轧差",
+    "track": "finance",
+    "tags": [
+      "fx-payments"
+    ]
+  },
+  {
+    "id": "finance-term-alpha",
+    "en": "Alpha",
+    "zh": "阿尔法收益",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-beta",
+    "en": "Beta",
+    "zh": "市场敏感度系数",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-sharpe-ratio",
+    "en": "Sharpe Ratio",
+    "zh": "夏普比率",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-tracking-error",
+    "en": "Tracking Error",
+    "zh": "跟踪误差",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-information-ratio",
+    "en": "Information Ratio",
+    "zh": "信息比率",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-active-return",
+    "en": "Active Return",
+    "zh": "相对基准超额收益",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-risk-free-rate",
+    "en": "Risk-free Rate",
+    "zh": "无风险利率",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-time-weighted-return-twr",
+    "en": "Time-weighted Return (TWR)",
+    "zh": "时间加权收益率",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-money-weighted-return-mwr",
+    "en": "Money-weighted Return (MWR)",
+    "zh": "资金加权收益率",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-performance-attribution",
+    "en": "Performance Attribution",
+    "zh": "业绩归因",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-underlying-asset",
+    "en": "Underlying Asset",
+    "zh": "标的资产",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-option-premium",
+    "en": "Option Premium",
+    "zh": "期权费",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-intrinsic-value",
+    "en": "Intrinsic Value",
+    "zh": "内在价值",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-time-value",
+    "en": "Time Value",
+    "zh": "时间价值",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-implied-volatility-iv",
+    "en": "Implied Volatility (IV)",
+    "zh": "隐含波动率",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-delta",
+    "en": "Delta",
+    "zh": "期权价格对标的价格的一阶敏感度",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-gamma",
+    "en": "Gamma",
+    "zh": "Delta 对标的价格的敏感度",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-theta",
+    "en": "Theta",
+    "zh": "期权价格对时间流逝的敏感度",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-vega",
+    "en": "Vega",
+    "zh": "期权价格对隐含波动率的敏感度",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-at-the-money-atm",
+    "en": "At the Money (ATM)",
+    "zh": "平值",
+    "track": "finance",
+    "tags": [
+      "portfolio"
+    ]
+  },
+  {
+    "id": "finance-term-fair-value",
+    "en": "Fair Value",
+    "zh": "公允价值",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-amortized-cost",
+    "en": "Amortized Cost",
+    "zh": "摊余成本",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-expected-credit-loss-ecl",
+    "en": "Expected Credit Loss (ECL)",
+    "zh": "预期信用损失",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-impairment-loss",
+    "en": "Impairment Loss",
+    "zh": "减值损失",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-goodwill",
+    "en": "Goodwill",
+    "zh": "商誉",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-intangible-asset",
+    "en": "Intangible Asset",
+    "zh": "无形资产",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-deferred-tax-asset",
+    "en": "Deferred Tax Asset",
+    "zh": "递延所得税资产",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-right-of-use-asset",
+    "en": "Right-of-use Asset",
+    "zh": "使用权资产",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-lease-liability",
+    "en": "Lease Liability",
+    "zh": "租赁负债",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-contingent-liability",
+    "en": "Contingent Liability",
+    "zh": "或有负债",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-audit-evidence",
+    "en": "Audit Evidence",
+    "zh": "审计证据",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-materiality",
+    "en": "Materiality",
+    "zh": "重要性",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-internal-control",
+    "en": "Internal Control",
+    "zh": "内部控制",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-segregation-of-duties",
+    "en": "Segregation of Duties",
+    "zh": "不相容职责分离",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-substantive-procedure",
+    "en": "Substantive Procedure",
+    "zh": "实质性程序",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-going-concern",
+    "en": "Going Concern",
+    "zh": "持续经营",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-unmodified-opinion",
+    "en": "Unmodified Opinion",
+    "zh": "无保留审计意见",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-qualified-opinion",
+    "en": "Qualified Opinion",
+    "zh": "保留审计意见",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-adverse-opinion",
+    "en": "Adverse Opinion",
+    "zh": "否定审计意见",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-disclaimer-of-opinion",
+    "en": "Disclaimer of Opinion",
+    "zh": "无法表示审计意见",
+    "track": "finance",
+    "tags": [
+      "reporting-audit"
+    ]
+  },
+  {
+    "id": "finance-term-budget",
+    "en": "Budget",
+    "zh": "预算",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-forecast",
+    "en": "Forecast",
+    "zh": "预测",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-actuals",
+    "en": "Actuals",
+    "zh": "实际发生额",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-budget-variance",
+    "en": "Budget Variance",
+    "zh": "预算差异",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-rolling-forecast",
+    "en": "Rolling Forecast",
+    "zh": "滚动预测",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-cost-center",
+    "en": "Cost Center",
+    "zh": "成本中心",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-fixed-cost",
+    "en": "Fixed Cost",
+    "zh": "固定成本",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-variable-cost",
+    "en": "Variable Cost",
+    "zh": "变动成本",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-break-even-point",
+    "en": "Break-even Point",
+    "zh": "盈亏平衡点",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-contribution-margin",
+    "en": "Contribution Margin",
+    "zh": "边际贡献",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "预算"
+    ]
+  },
+  {
+    "id": "finance-term-current-ratio",
+    "en": "Current Ratio",
+    "zh": "流动比率",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-quick-ratio",
+    "en": "Quick Ratio",
+    "zh": "速动比率",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-cash-ratio",
+    "en": "Cash Ratio",
+    "zh": "现金比率",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-days-sales-outstanding-dso",
+    "en": "Days Sales Outstanding (DSO)",
+    "zh": "应收账款周转天数",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-days-payable-outstanding-dpo",
+    "en": "Days Payable Outstanding (DPO)",
+    "zh": "应付账款周转天数",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-days-inventory-outstanding-dio",
+    "en": "Days Inventory Outstanding (DIO)",
+    "zh": "存货周转天数",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-aging-schedule",
+    "en": "Aging Schedule",
+    "zh": "账龄表",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-bad-debt-expense",
+    "en": "Bad Debt Expense",
+    "zh": "坏账费用",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-debt-service",
+    "en": "Debt Service",
+    "zh": "债务本息偿付",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-interest-coverage-ratio",
+    "en": "Interest Coverage Ratio",
+    "zh": "利息保障倍数",
+    "track": "finance",
+    "tags": [
+      "accounting",
+      "流动比率"
+    ]
+  },
+  {
+    "id": "finance-term-net-interest-income",
+    "en": "Net Interest Income",
+    "zh": "净利息收入",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-net-interest-margin-nim",
+    "en": "Net Interest Margin (NIM)",
+    "zh": "净息差",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-fee-income",
+    "en": "Fee Income",
+    "zh": "手续费收入",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-demand-deposit",
+    "en": "Demand Deposit",
+    "zh": "活期存款",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-time-deposit",
+    "en": "Time Deposit",
+    "zh": "定期存款",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-interbank-lending",
+    "en": "Interbank Lending",
+    "zh": "同业拆借",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-loan-to-deposit-ratio-ldr",
+    "en": "Loan-to-Deposit Ratio (LDR)",
+    "zh": "存贷比",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-non-performing-loan-npl",
+    "en": "Non-performing Loan (NPL)",
+    "zh": "不良贷款",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-loan-loss-provision",
+    "en": "Loan Loss Provision",
+    "zh": "贷款损失拨备",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-provision-coverage-ratio",
+    "en": "Provision Coverage Ratio",
+    "zh": "拨备覆盖率",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-common-equity-tier-1-cet1",
+    "en": "Common Equity Tier 1 (CET1)",
+    "zh": "普通股一级资本",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-additional-tier-1-at1",
+    "en": "Additional Tier 1 (AT1)",
+    "zh": "其他一级资本",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-tier-2-capital",
+    "en": "Tier 2 Capital",
+    "zh": "二级资本",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-risk-weighted-assets-rwa",
+    "en": "Risk-weighted Assets (RWA)",
+    "zh": "风险加权资产",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-capital-adequacy-ratio-car",
+    "en": "Capital Adequacy Ratio (CAR)",
+    "zh": "资本充足率",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-capital-conservation-buffer",
+    "en": "Capital Conservation Buffer",
+    "zh": "资本留存缓冲",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-countercyclical-capital-buffer",
+    "en": "Countercyclical Capital Buffer",
+    "zh": "逆周期资本缓冲",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-basel-leverage-ratio",
+    "en": "Basel Leverage Ratio",
+    "zh": "巴塞尔杠杆率",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-pillar-2-requirement",
+    "en": "Pillar 2 Requirement",
+    "zh": "第二支柱资本要求",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-stress-capital-buffer",
+    "en": "Stress Capital Buffer",
+    "zh": "压力资本缓冲",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-liquidity-coverage-ratio-lcr",
+    "en": "Liquidity Coverage Ratio (LCR)",
+    "zh": "流动性覆盖率",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-net-stable-funding-ratio-nsfr",
+    "en": "Net Stable Funding Ratio (NSFR)",
+    "zh": "净稳定资金比率",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-high-quality-liquid-assets-hqla",
+    "en": "High-quality Liquid Assets (HQLA)",
+    "zh": "优质流动性资产",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-asset-liability-management-alm",
+    "en": "Asset-Liability Management (ALM)",
+    "zh": "资产负债管理",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-repricing-gap",
+    "en": "Repricing Gap",
+    "zh": "重定价缺口",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-liquidity-gap",
+    "en": "Liquidity Gap",
+    "zh": "流动性缺口",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-interest-rate-risk-in-the-banking-book-irrbb",
+    "en": "Interest Rate Risk in the Banking Book (IRRBB)",
+    "zh": "银行账簿利率风险",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-liquidity-stress-test",
+    "en": "Liquidity Stress Test",
+    "zh": "流动性压力测试",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-funding-concentration",
+    "en": "Funding Concentration",
+    "zh": "融资集中度",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-contingency-funding-plan",
+    "en": "Contingency Funding Plan",
+    "zh": "应急融资计划",
+    "track": "finance",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "finance-term-creditworthiness",
+    "en": "Creditworthiness",
+    "zh": "信用资质",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-credit-assessment",
+    "en": "Credit Assessment",
+    "zh": "信用评估",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-credit-limit",
+    "en": "Credit Limit",
+    "zh": "信用额度",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-credit-score",
+    "en": "Credit Score",
+    "zh": "信用评分",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-credit-approval",
+    "en": "Credit Approval",
+    "zh": "授信审批",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-loan-origination",
+    "en": "Loan Origination",
+    "zh": "贷款发起",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-underwriting",
+    "en": "Underwriting",
+    "zh": "承保或授信审核",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-debt-service-coverage-ratio-dscr",
+    "en": "Debt Service Coverage Ratio (DSCR)",
+    "zh": "偿债覆盖率",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-borrower",
+    "en": "Borrower",
+    "zh": "借款人",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-guarantor",
+    "en": "Guarantor",
+    "zh": "担保人",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-secured-loan",
+    "en": "Secured Loan",
+    "zh": "有担保贷款",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-unsecured-loan",
+    "en": "Unsecured Loan",
+    "zh": "无担保贷款",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-lien",
+    "en": "Lien",
+    "zh": "留置权或担保权益",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-pledge",
+    "en": "Pledge",
+    "zh": "质押",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-guarantee",
+    "en": "Guarantee",
+    "zh": "保证担保",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-senior-debt",
+    "en": "Senior Debt",
+    "zh": "优先债务",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-subordinated-debt",
+    "en": "Subordinated Debt",
+    "zh": "次级债务",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-negative-pledge",
+    "en": "Negative Pledge",
+    "zh": "限制设定担保承诺",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-cross-default-clause",
+    "en": "Cross-default Clause",
+    "zh": "交叉违约条款",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-acceleration-clause",
+    "en": "Acceleration Clause",
+    "zh": "加速到期条款",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-probability-of-default-pd",
+    "en": "Probability of Default (PD)",
+    "zh": "违约概率",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-loss-given-default-lgd",
+    "en": "Loss Given Default (LGD)",
+    "zh": "违约损失率",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-exposure-at-default-ead",
+    "en": "Exposure at Default (EAD)",
+    "zh": "违约风险暴露",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-delinquency",
+    "en": "Delinquency",
+    "zh": "拖欠",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-days-past-due-dpd",
+    "en": "Days Past Due (DPD)",
+    "zh": "逾期天数",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-covenant-breach",
+    "en": "Covenant Breach",
+    "zh": "违反债务约束条款",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-loan-restructuring",
+    "en": "Loan Restructuring",
+    "zh": "贷款重组",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-forbearance",
+    "en": "Forbearance",
+    "zh": "债务宽限",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-write-off",
+    "en": "Write-off",
+    "zh": "核销",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-recovery-rate",
+    "en": "Recovery Rate",
+    "zh": "回收率",
+    "track": "finance",
+    "tags": [
+      "credit"
+    ]
+  },
+  {
+    "id": "finance-term-issuer",
+    "en": "Issuer",
+    "zh": "发行人",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-lead-underwriter",
+    "en": "Lead Underwriter",
+    "zh": "主承销商",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-bookrunner",
+    "en": "Bookrunner",
+    "zh": "簿记管理人",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-bookbuilding",
+    "en": "Bookbuilding",
+    "zh": "簿记建档",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-issue-price",
+    "en": "Issue Price",
+    "zh": "发行价格",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-issuance-size",
+    "en": "Issuance Size",
+    "zh": "发行规模",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-bond-indenture",
+    "en": "Bond Indenture",
+    "zh": "债券契约",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-bond-trustee",
+    "en": "Bond Trustee",
+    "zh": "债券受托管理人",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-offering-memorandum",
+    "en": "Offering Memorandum",
+    "zh": "发行备忘录",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-private-placement",
+    "en": "Private Placement",
+    "zh": "私募发行",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-treasury-bond",
+    "en": "Treasury Bond",
+    "zh": "国债",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-municipal-bond",
+    "en": "Municipal Bond",
+    "zh": "市政债券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-corporate-bond",
+    "en": "Corporate Bond",
+    "zh": "公司债券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-floating-rate-note-frn",
+    "en": "Floating-rate Note (FRN)",
+    "zh": "浮动利率票据",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-callable-bond",
+    "en": "Callable Bond",
+    "zh": "可赎回债券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-puttable-bond",
+    "en": "Puttable Bond",
+    "zh": "可回售债券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-convertible-bond",
+    "en": "Convertible Bond",
+    "zh": "可转换债券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-covered-bond",
+    "en": "Covered Bond",
+    "zh": "担保债券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-asset-backed-security-abs",
+    "en": "Asset-backed Security (ABS)",
+    "zh": "资产支持证券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-mortgage-backed-security-mbs",
+    "en": "Mortgage-backed Security (MBS)",
+    "zh": "抵押贷款支持证券",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-clean-price",
+    "en": "Clean Price",
+    "zh": "净价",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-dirty-price",
+    "en": "Dirty Price",
+    "zh": "全价",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-accrued-interest",
+    "en": "Accrued Interest",
+    "zh": "应计利息",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-par-yield",
+    "en": "Par Yield",
+    "zh": "平价收益率",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-yield-to-call-ytc",
+    "en": "Yield to Call (YTC)",
+    "zh": "赎回收益率",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-yield-to-worst-ytw",
+    "en": "Yield to Worst (YTW)",
+    "zh": "最差收益率",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-modified-duration",
+    "en": "Modified Duration",
+    "zh": "修正久期",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-convexity",
+    "en": "Convexity",
+    "zh": "凸性",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-dv01",
+    "en": "DV01",
+    "zh": "利率变动一个基点的价格变化",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-option-adjusted-spread-oas",
+    "en": "Option-adjusted Spread (OAS)",
+    "zh": "期权调整利差",
+    "track": "finance",
+    "tags": [
+      "fixed-income"
+    ]
+  },
+  {
+    "id": "finance-term-order-book",
+    "en": "Order Book",
+    "zh": "订单簿",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-market-depth",
+    "en": "Market Depth",
+    "zh": "市场深度",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-execution-venue",
+    "en": "Execution Venue",
+    "zh": "交易场所",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-time-in-force-tif",
+    "en": "Time in Force (TIF)",
+    "zh": "订单有效期条件",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-good-till-cancelled-gtc",
+    "en": "Good Till Cancelled (GTC)",
+    "zh": "撤销前有效订单",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-immediate-or-cancel-ioc",
+    "en": "Immediate or Cancel (IOC)",
+    "zh": "立刻成交否则取消",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-fill-or-kill-fok",
+    "en": "Fill or Kill (FOK)",
+    "zh": "全数成交否则取消",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-partial-fill",
+    "en": "Partial Fill",
+    "zh": "部分成交",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-volume-weighted-average-price-vwap",
+    "en": "Volume-weighted Average Price (VWAP)",
+    "zh": "成交量加权平均价",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-implementation-shortfall",
+    "en": "Implementation Shortfall",
+    "zh": "实施差额",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-market-maker",
+    "en": "Market Maker",
+    "zh": "做市商",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-dealer",
+    "en": "Dealer",
+    "zh": "自营交易商",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-broker",
+    "en": "Broker",
+    "zh": "经纪商",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-over-the-counter-otc",
+    "en": "Over-the-counter (OTC)",
+    "zh": "场外交易",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-request-for-quote-rfq",
+    "en": "Request for Quote (RFQ)",
+    "zh": "询价请求",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-indicative-quote",
+    "en": "Indicative Quote",
+    "zh": "指示性报价",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-firm-quote",
+    "en": "Firm Quote",
+    "zh": "实盘报价",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-price-discovery",
+    "en": "Price Discovery",
+    "zh": "价格发现",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-bid-size",
+    "en": "Bid Size",
+    "zh": "买盘报价数量",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-ask-size",
+    "en": "Ask Size",
+    "zh": "卖盘报价数量",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-trade-date",
+    "en": "Trade Date",
+    "zh": "交易日",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-settlement-date",
+    "en": "Settlement Date",
+    "zh": "交收日",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-trade-confirmation",
+    "en": "Trade Confirmation",
+    "zh": "成交确认",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-central-counterparty-ccp",
+    "en": "Central Counterparty (CCP)",
+    "zh": "中央对手方",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-delivery-versus-payment-dvp",
+    "en": "Delivery versus Payment (DvP)",
+    "zh": "券款对付",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-custodian",
+    "en": "Custodian",
+    "zh": "托管机构",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-beneficial-ownership",
+    "en": "Beneficial Ownership",
+    "zh": "实益所有权",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-reconciliation",
+    "en": "Reconciliation",
+    "zh": "对账",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-corporate-action",
+    "en": "Corporate Action",
+    "zh": "公司行动",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-record-date",
+    "en": "Record Date",
+    "zh": "权益登记日",
+    "track": "finance",
+    "tags": [
+      "market-operations"
+    ]
+  },
+  {
+    "id": "finance-term-interest-rate-swap-irs",
+    "en": "Interest Rate Swap (IRS)",
+    "zh": "利率互换",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-fixed-leg",
+    "en": "Fixed Leg",
+    "zh": "固定利率端",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-floating-leg",
+    "en": "Floating Leg",
+    "zh": "浮动利率端",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-notional-amount",
+    "en": "Notional Amount",
+    "zh": "名义本金",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-forward-rate-agreement-fra",
+    "en": "Forward Rate Agreement (FRA)",
+    "zh": "远期利率协议",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-overnight-index-swap-ois",
+    "en": "Overnight Index Swap (OIS)",
+    "zh": "隔夜指数互换",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-swap-rate",
+    "en": "Swap Rate",
+    "zh": "互换固定利率",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-reset-date",
+    "en": "Reset Date",
+    "zh": "利率重置日",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-day-count-convention",
+    "en": "Day Count Convention",
+    "zh": "计息天数惯例",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-payment-frequency",
+    "en": "Payment Frequency",
+    "zh": "付息频率",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-in-the-money-itm",
+    "en": "In the Money (ITM)",
+    "zh": "实值",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-out-of-the-money-otm",
+    "en": "Out of the Money (OTM)",
+    "zh": "虚值",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-exercise",
+    "en": "Exercise",
+    "zh": "行权",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-assignment",
+    "en": "Assignment",
+    "zh": "履约指派",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-american-option",
+    "en": "American Option",
+    "zh": "美式期权",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-european-option",
+    "en": "European Option",
+    "zh": "欧式期权",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-covered-call",
+    "en": "Covered Call",
+    "zh": "备兑看涨期权策略",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-protective-put",
+    "en": "Protective Put",
+    "zh": "保护性看跌期权策略",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-straddle",
+    "en": "Straddle",
+    "zh": "跨式组合",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-volatility-skew",
+    "en": "Volatility Skew",
+    "zh": "波动率偏斜",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-repurchase-agreement-repo",
+    "en": "Repurchase Agreement (Repo)",
+    "zh": "回购协议",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-reverse-repo",
+    "en": "Reverse Repo",
+    "zh": "逆回购",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-haircut",
+    "en": "Haircut",
+    "zh": "抵押品折扣率",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-initial-margin-im",
+    "en": "Initial Margin (IM)",
+    "zh": "初始保证金",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-variation-margin-vm",
+    "en": "Variation Margin (VM)",
+    "zh": "变动保证金",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-margin-call",
+    "en": "Margin Call",
+    "zh": "追加保证金通知",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-collateral-substitution",
+    "en": "Collateral Substitution",
+    "zh": "抵押品替换",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-mark-to-market-mtm",
+    "en": "Mark-to-market (MTM)",
+    "zh": "按市值计量",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-close-out-netting",
+    "en": "Close-out Netting",
+    "zh": "终止净额结算",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-credit-support-annex-csa",
+    "en": "Credit Support Annex (CSA)",
+    "zh": "信用支持附件",
+    "track": "finance",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "finance-term-open-end-fund",
+    "en": "Open-end Fund",
+    "zh": "开放式基金",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-closed-end-fund",
+    "en": "Closed-end Fund",
+    "zh": "封闭式基金",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-fund-subscription",
+    "en": "Fund Subscription",
+    "zh": "基金申购",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-fund-redemption",
+    "en": "Fund Redemption",
+    "zh": "基金赎回",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-authorized-participant-ap",
+    "en": "Authorized Participant (AP)",
+    "zh": "授权参与人",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-creation-unit",
+    "en": "Creation Unit",
+    "zh": "ETF 申赎单位",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-in-kind-redemption",
+    "en": "In-kind Redemption",
+    "zh": "实物赎回",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-premium-to-nav",
+    "en": "Premium to NAV",
+    "zh": "相对净值溢价",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-discount-to-nav",
+    "en": "Discount to NAV",
+    "zh": "相对净值折价",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-tracking-difference",
+    "en": "Tracking Difference",
+    "zh": "跟踪偏离",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-private-equity-pe",
+    "en": "Private Equity (PE)",
+    "zh": "私募股权",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-venture-capital-vc",
+    "en": "Venture Capital (VC)",
+    "zh": "风险投资",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-limited-partner-lp",
+    "en": "Limited Partner (LP)",
+    "zh": "有限合伙人",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-general-partner-gp",
+    "en": "General Partner (GP)",
+    "zh": "普通合伙人",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-capital-commitment",
+    "en": "Capital Commitment",
+    "zh": "认缴出资承诺",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-capital-call",
+    "en": "Capital Call",
+    "zh": "缴款通知",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-management-fee",
+    "en": "Management Fee",
+    "zh": "管理费",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-carried-interest",
+    "en": "Carried Interest",
+    "zh": "业绩分成",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-hurdle-rate",
+    "en": "Hurdle Rate",
+    "zh": "业绩门槛收益率",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-distribution-waterfall",
+    "en": "Distribution Waterfall",
+    "zh": "收益分配瀑布",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-real-estate-investment-trust-reit",
+    "en": "Real Estate Investment Trust (REIT)",
+    "zh": "房地产投资信托基金",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-hedge-fund",
+    "en": "Hedge Fund",
+    "zh": "对冲基金",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-fund-of-funds-fof",
+    "en": "Fund of Funds (FoF)",
+    "zh": "基金中基金",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-private-credit",
+    "en": "Private Credit",
+    "zh": "私募信贷",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-infrastructure-fund",
+    "en": "Infrastructure Fund",
+    "zh": "基础设施基金",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-separately-managed-account-sma",
+    "en": "Separately Managed Account (SMA)",
+    "zh": "独立管理账户",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-investment-mandate",
+    "en": "Investment Mandate",
+    "zh": "投资授权",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-lock-up-period",
+    "en": "Lock-up Period",
+    "zh": "锁定期",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-redemption-gate",
+    "en": "Redemption Gate",
+    "zh": "赎回限制",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-gross-exposure",
+    "en": "Gross Exposure",
+    "zh": "总敞口",
+    "track": "finance",
+    "tags": [
+      "asset-management"
+    ]
+  },
+  {
+    "id": "finance-term-target-company",
+    "en": "Target Company",
+    "zh": "标的公司",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-acquirer",
+    "en": "Acquirer",
+    "zh": "收购方",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-sell-side-adviser",
+    "en": "Sell-side Adviser",
+    "zh": "卖方顾问",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-buy-side-adviser",
+    "en": "Buy-side Adviser",
+    "zh": "买方顾问",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-confidential-information-memorandum-cim",
+    "en": "Confidential Information Memorandum (CIM)",
+    "zh": "机密信息备忘录",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-indication-of-interest-ioi",
+    "en": "Indication of Interest (IOI)",
+    "zh": "初步意向",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-exclusivity-period",
+    "en": "Exclusivity Period",
+    "zh": "排他期",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-definitive-agreement",
+    "en": "Definitive Agreement",
+    "zh": "正式协议",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-closing-condition",
+    "en": "Closing Condition",
+    "zh": "交割先决条件",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-break-up-fee",
+    "en": "Break-up Fee",
+    "zh": "解约费",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-purchase-price-allocation-ppa",
+    "en": "Purchase Price Allocation (PPA)",
+    "zh": "购买价分摊",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-earn-out",
+    "en": "Earn-out",
+    "zh": "或有对价的业绩补偿安排",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-working-capital-adjustment",
+    "en": "Working Capital Adjustment",
+    "zh": "营运资金调整",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-asset-purchase",
+    "en": "Asset Purchase",
+    "zh": "资产收购",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-share-purchase",
+    "en": "Share Purchase",
+    "zh": "股份收购",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-leveraged-buyout-lbo",
+    "en": "Leveraged Buyout (LBO)",
+    "zh": "杠杆收购",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-management-buyout-mbo",
+    "en": "Management Buyout (MBO)",
+    "zh": "管理层收购",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-tender-offer",
+    "en": "Tender Offer",
+    "zh": "要约收购",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-synergy",
+    "en": "Synergy",
+    "zh": "协同效应",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-post-merger-integration-pmi",
+    "en": "Post-merger Integration (PMI)",
+    "zh": "并购后整合",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-board-of-directors",
+    "en": "Board of Directors",
+    "zh": "董事会",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-independent-director",
+    "en": "Independent Director",
+    "zh": "独立董事",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-audit-committee",
+    "en": "Audit Committee",
+    "zh": "审计委员会",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-fiduciary-duty",
+    "en": "Fiduciary Duty",
+    "zh": "信义义务",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-shareholder-meeting",
+    "en": "Shareholder Meeting",
+    "zh": "股东大会",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-proxy-voting",
+    "en": "Proxy Voting",
+    "zh": "委托投票",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-proxy-statement",
+    "en": "Proxy Statement",
+    "zh": "委托投票说明书",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-pre-emptive-right",
+    "en": "Pre-emptive Right",
+    "zh": "优先认购权",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-tag-along-right",
+    "en": "Tag-along Right",
+    "zh": "随售权",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-drag-along-right",
+    "en": "Drag-along Right",
+    "zh": "拖售权",
+    "track": "finance",
+    "tags": [
+      "corporate-transactions"
+    ]
+  },
+  {
+    "id": "finance-term-policyholder",
+    "en": "Policyholder",
+    "zh": "投保人",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-insurer",
+    "en": "Insurer",
+    "zh": "保险人",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-insurance-premium",
+    "en": "Insurance Premium",
+    "zh": "保险费",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-policy-term",
+    "en": "Policy Term",
+    "zh": "保险期间",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-coverage-limit",
+    "en": "Coverage Limit",
+    "zh": "保障限额",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-deductible",
+    "en": "Deductible",
+    "zh": "免赔额",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-exclusion",
+    "en": "Exclusion",
+    "zh": "除外责任",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-insured-event",
+    "en": "Insured Event",
+    "zh": "保险事故",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-claim",
+    "en": "Claim",
+    "zh": "理赔申请",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-claims-adjuster",
+    "en": "Claims Adjuster",
+    "zh": "理赔查勘定损人员",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-earned-premium",
+    "en": "Earned Premium",
+    "zh": "已赚保费",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-unearned-premium",
+    "en": "Unearned Premium",
+    "zh": "未赚保费",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-written-premium",
+    "en": "Written Premium",
+    "zh": "签单保费",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-loss-ratio",
+    "en": "Loss Ratio",
+    "zh": "赔付率",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-combined-ratio",
+    "en": "Combined Ratio",
+    "zh": "综合成本率",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-expense-ratio-insurance",
+    "en": "Expense Ratio (Insurance)",
+    "zh": "保险费用率",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-claims-reserve",
+    "en": "Claims Reserve",
+    "zh": "赔款准备金",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-incurred-but-not-reported-ibnr",
+    "en": "Incurred but Not Reported (IBNR)",
+    "zh": "已发生未报告赔款",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-underwriting-profit",
+    "en": "Underwriting Profit",
+    "zh": "承保利润",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-loss-development",
+    "en": "Loss Development",
+    "zh": "赔款发展",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-reinsurance",
+    "en": "Reinsurance",
+    "zh": "再保险",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-ceding-company",
+    "en": "Ceding Company",
+    "zh": "分出保险公司",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-reinsurer",
+    "en": "Reinsurer",
+    "zh": "再保险人",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-retention",
+    "en": "Retention",
+    "zh": "自留额",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-quota-share",
+    "en": "Quota Share",
+    "zh": "成数再保险",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-excess-of-loss",
+    "en": "Excess of Loss",
+    "zh": "超额赔款再保险",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-treaty-reinsurance",
+    "en": "Treaty Reinsurance",
+    "zh": "合约再保险",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-facultative-reinsurance",
+    "en": "Facultative Reinsurance",
+    "zh": "临时再保险",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-catastrophe-bond",
+    "en": "Catastrophe Bond",
+    "zh": "巨灾债券",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-solvency-margin",
+    "en": "Solvency Margin",
+    "zh": "偿付能力裕度",
+    "track": "finance",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "finance-term-annual-report",
+    "en": "Annual Report",
+    "zh": "年度报告",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-quarterly-report",
+    "en": "Quarterly Report",
+    "zh": "季度报告",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-current-report",
+    "en": "Current Report",
+    "zh": "临时报告",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-form-10-k",
+    "en": "Form 10-K",
+    "zh": "美国年度报告表格",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-form-10-q",
+    "en": "Form 10-Q",
+    "zh": "美国季度报告表格",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-form-8-k",
+    "en": "Form 8-K",
+    "zh": "美国重大事项临时报告表格",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-earnings-release",
+    "en": "Earnings Release",
+    "zh": "财报新闻稿",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-earnings-call",
+    "en": "Earnings Call",
+    "zh": "财报电话会议",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-management-discussion-and-analysis-md-a",
+    "en": "Management Discussion and Analysis (MD&A)",
+    "zh": "管理层讨论与分析",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-forward-looking-statement",
+    "en": "Forward-looking Statement",
+    "zh": "前瞻性陈述",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-know-your-customer-kyc",
+    "en": "Know Your Customer (KYC)",
+    "zh": "了解你的客户",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-anti-money-laundering-aml",
+    "en": "Anti-Money Laundering (AML)",
+    "zh": "反洗钱",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-customer-due-diligence-cdd",
+    "en": "Customer Due Diligence (CDD)",
+    "zh": "客户尽职调查",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-enhanced-due-diligence-edd",
+    "en": "Enhanced Due Diligence (EDD)",
+    "zh": "强化尽职调查",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-politically-exposed-person-pep",
+    "en": "Politically Exposed Person (PEP)",
+    "zh": "政治公众人物",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-ultimate-beneficial-owner-ubo",
+    "en": "Ultimate Beneficial Owner (UBO)",
+    "zh": "最终受益所有人",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-sanctions-screening",
+    "en": "Sanctions Screening",
+    "zh": "制裁筛查",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-source-of-funds",
+    "en": "Source of Funds",
+    "zh": "资金来源",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-suspicious-activity-report-sar",
+    "en": "Suspicious Activity Report (SAR)",
+    "zh": "可疑活动报告",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-customer-risk-rating",
+    "en": "Customer Risk Rating",
+    "zh": "客户风险评级",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-risk-appetite-statement",
+    "en": "Risk Appetite Statement",
+    "zh": "风险偏好声明",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-risk-limit",
+    "en": "Risk Limit",
+    "zh": "风险限额",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-key-risk-indicator-kri",
+    "en": "Key Risk Indicator (KRI)",
+    "zh": "关键风险指标",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-risk-register",
+    "en": "Risk Register",
+    "zh": "风险登记册",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-scenario-analysis",
+    "en": "Scenario Analysis",
+    "zh": "情景分析",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-sensitivity-analysis",
+    "en": "Sensitivity Analysis",
+    "zh": "敏感性分析",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-value-at-risk-var",
+    "en": "Value at Risk (VaR)",
+    "zh": "风险价值",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-expected-shortfall-es",
+    "en": "Expected Shortfall (ES)",
+    "zh": "预期损失尾部均值",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-model-validation",
+    "en": "Model Validation",
+    "zh": "模型验证",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-operational-risk",
+    "en": "Operational Risk",
+    "zh": "操作风险",
+    "track": "finance",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "id": "finance-term-unit-economics",
+    "en": "Unit Economics",
+    "zh": "单位经济模型",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-gross-merchandise-value-gmv",
+    "en": "Gross Merchandise Value (GMV)",
+    "zh": "商品交易总额",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-customer-acquisition-cost-cac",
+    "en": "Customer Acquisition Cost (CAC)",
+    "zh": "获客成本",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-customer-lifetime-value-ltv",
+    "en": "Customer Lifetime Value (LTV)",
+    "zh": "客户终身价值",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-annual-recurring-revenue-arr",
+    "en": "Annual Recurring Revenue (ARR)",
+    "zh": "年度经常性收入",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-monthly-recurring-revenue-mrr",
+    "en": "Monthly Recurring Revenue (MRR)",
+    "zh": "月度经常性收入",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-churn-rate",
+    "en": "Churn Rate",
+    "zh": "流失率",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-run-rate",
+    "en": "Run Rate",
+    "zh": "按当前速度推算的水平",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-payback-period",
+    "en": "Payback Period",
+    "zh": "投资回收期",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-return-on-invested-capital-roic",
+    "en": "Return on Invested Capital (ROIC)",
+    "zh": "投入资本回报率",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-direct-cost",
+    "en": "Direct Cost",
+    "zh": "直接成本",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-indirect-cost",
+    "en": "Indirect Cost",
+    "zh": "间接成本",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-overhead",
+    "en": "Overhead",
+    "zh": "间接费用",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-activity-based-costing-abc",
+    "en": "Activity-based Costing (ABC)",
+    "zh": "作业成本法",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-standard-costing",
+    "en": "Standard Costing",
+    "zh": "标准成本法",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-transfer-pricing",
+    "en": "Transfer Pricing",
+    "zh": "转让定价",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-cost-allocation",
+    "en": "Cost Allocation",
+    "zh": "成本分配",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-operating-leverage",
+    "en": "Operating Leverage",
+    "zh": "经营杠杆",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-zero-based-budgeting-zbb",
+    "en": "Zero-based Budgeting (ZBB)",
+    "zh": "零基预算",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-capital-budgeting",
+    "en": "Capital Budgeting",
+    "zh": "资本预算",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-financial-projection",
+    "en": "Financial Projection",
+    "zh": "财务预测",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-terminal-value",
+    "en": "Terminal Value",
+    "zh": "终值",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-perpetuity-growth-rate",
+    "en": "Perpetuity Growth Rate",
+    "zh": "永续增长率",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-comparable-company-analysis",
+    "en": "Comparable Company Analysis",
+    "zh": "可比公司分析",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-precedent-transaction-analysis",
+    "en": "Precedent Transaction Analysis",
+    "zh": "先例交易分析",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-enterprise-value-to-ebitda-ev-ebitda",
+    "en": "Enterprise Value to EBITDA (EV/EBITDA)",
+    "zh": "企业价值与 EBITDA 倍数",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-cash-runway",
+    "en": "Cash Runway",
+    "zh": "现金续航时间",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-burn-rate",
+    "en": "Burn Rate",
+    "zh": "现金消耗速度",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-cash-pooling",
+    "en": "Cash Pooling",
+    "zh": "资金归集",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-intercompany-loan",
+    "en": "Intercompany Loan",
+    "zh": "集团内部贷款",
+    "track": "finance",
+    "tags": [
+      "financial-modeling"
+    ]
+  },
+  {
+    "id": "finance-term-final-settlement",
+    "en": "Final Settlement",
+    "zh": "最终结算",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-settlement-interval",
+    "en": "Settlement Interval",
+    "zh": "结算间隔",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-settlement-fail",
+    "en": "Settlement Fail",
+    "zh": "交收失败",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-clearing-fund",
+    "en": "Clearing Fund",
+    "zh": "清算基金",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-delivery-versus-payment",
+    "en": "Delivery versus Payment",
+    "zh": "券款对付",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-payment-versus-payment",
+    "en": "Payment versus Payment",
+    "zh": "同步外汇交收",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-novation",
+    "en": "Novation",
+    "zh": "合约更替",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-settlement-agent",
+    "en": "Settlement Agent",
+    "zh": "结算代理人",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-settlement-finality",
+    "en": "Settlement Finality",
+    "zh": "结算终局性",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-central-securities-depository",
+    "en": "Central Securities Depository",
+    "zh": "中央证券存管机构",
+    "track": "finance",
+    "tags": [
+      "unit-18"
+    ]
+  },
+  {
+    "id": "finance-term-collateral-eligibility",
+    "en": "Collateral Eligibility",
+    "zh": "合格抵押品要求",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-collateral-rehypothecation",
+    "en": "Collateral Rehypothecation",
+    "zh": "抵押品再质押",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-collateral-segregation",
+    "en": "Collateral Segregation",
+    "zh": "抵押品隔离",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-collateral-transformation",
+    "en": "Collateral Transformation",
+    "zh": "抵押品转换",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-initial-margin-model",
+    "en": "Initial Margin Model",
+    "zh": "初始保证金模型",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-margin-period-of-risk",
+    "en": "Margin Period of Risk",
+    "zh": "保证金风险期",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-cross-margining",
+    "en": "Cross-margining",
+    "zh": "跨产品保证金抵销",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-wrong-way-risk",
+    "en": "Wrong-way Risk",
+    "zh": "错向风险",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-default-waterfall",
+    "en": "Default Waterfall",
+    "zh": "违约损失分摊顺序",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-margin-procyclicality",
+    "en": "Margin Procyclicality",
+    "zh": "保证金顺周期性",
+    "track": "finance",
+    "tags": [
+      "unit-19"
+    ]
+  },
+  {
+    "id": "finance-term-intraday-liquidity",
+    "en": "Intraday Liquidity",
+    "zh": "日间流动性",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-liquidity-buffer",
+    "en": "Liquidity Buffer",
+    "zh": "流动性缓冲",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-wholesale-funding",
+    "en": "Wholesale Funding",
+    "zh": "批发融资",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-encumbered-assets",
+    "en": "Encumbered Assets",
+    "zh": "受限资产",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-unencumbered-assets",
+    "en": "Unencumbered Assets",
+    "zh": "未设押资产",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-deposit-stickiness",
+    "en": "Deposit Stickiness",
+    "zh": "存款黏性",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-funding-gap",
+    "en": "Funding Gap",
+    "zh": "融资缺口",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-deposit-beta",
+    "en": "Deposit Beta",
+    "zh": "存款利率传导系数",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-deposit-runoff",
+    "en": "Deposit Runoff",
+    "zh": "存款流失",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-survival-horizon",
+    "en": "Survival Horizon",
+    "zh": "流动性生存期",
+    "track": "finance",
+    "tags": [
+      "unit-20"
+    ]
+  },
+  {
+    "id": "finance-term-cash-concentration",
+    "en": "Cash Concentration",
+    "zh": "现金归集",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-notional-pooling",
+    "en": "Notional Pooling",
+    "zh": "名义资金池",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-zero-balance-account",
+    "en": "Zero Balance Account",
+    "zh": "零余额账户",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-cash-sweep",
+    "en": "Cash Sweep",
+    "zh": "余额自动划转",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-in-house-bank",
+    "en": "In-house Bank",
+    "zh": "集团内部银行",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-bank-account-rationalization",
+    "en": "Bank Account Rationalization",
+    "zh": "银行账户精简",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-payment-factory",
+    "en": "Payment Factory",
+    "zh": "集中支付中心",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-multilateral-netting",
+    "en": "Multilateral Netting",
+    "zh": "多边净额结算",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-cash-visibility",
+    "en": "Cash Visibility",
+    "zh": "现金可视性",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-cash-ladder",
+    "en": "Cash Ladder",
+    "zh": "现金流期限梯度",
+    "track": "finance",
+    "tags": [
+      "unit-21"
+    ]
+  },
+  {
+    "id": "finance-term-invoice-factoring",
+    "en": "Invoice Factoring",
+    "zh": "发票保理",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-reverse-factoring",
+    "en": "Reverse Factoring",
+    "zh": "反向保理",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-non-recourse-factoring",
+    "en": "Non-recourse Factoring",
+    "zh": "无追索权保理",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-receivables-purchase-agreement",
+    "en": "Receivables Purchase Agreement",
+    "zh": "应收账款购买协议",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-borrowing-base",
+    "en": "Borrowing Base",
+    "zh": "借款基数",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-advance-rate",
+    "en": "Advance Rate",
+    "zh": "融资预付比例",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-dilution-reserve",
+    "en": "Dilution Reserve",
+    "zh": "应收账款稀释准备",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-credit-insurance",
+    "en": "Credit Insurance",
+    "zh": "信用保险",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-days-deduction-outstanding",
+    "en": "Days Deduction Outstanding",
+    "zh": "扣款未结天数",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-disputed-invoice",
+    "en": "Disputed Invoice",
+    "zh": "争议发票",
+    "track": "finance",
+    "tags": [
+      "unit-22"
+    ]
+  },
+  {
+    "id": "finance-term-capital-account-statement",
+    "en": "Capital Account Statement",
+    "zh": "资本账户报表",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-unfunded-commitment",
+    "en": "Unfunded Commitment",
+    "zh": "未缴出资承诺",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-recallable-distribution",
+    "en": "Recallable Distribution",
+    "zh": "可再调用的分配款",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-recycling-provision",
+    "en": "Recycling Provision",
+    "zh": "再投资条款",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-subscription-credit-facility",
+    "en": "Subscription Credit Facility",
+    "zh": "认缴出资信贷额度",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-nav-financing",
+    "en": "NAV Financing",
+    "zh": "净资产价值融资",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-equalization-interest",
+    "en": "Equalization Interest",
+    "zh": "均衡利息",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-fund-vintage",
+    "en": "Fund Vintage",
+    "zh": "基金年份",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-gp-led-secondary",
+    "en": "GP-led Secondary",
+    "zh": "普通合伙人主导的二级交易",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  },
+  {
+    "id": "finance-term-continuation-fund",
+    "en": "Continuation Fund",
+    "zh": "接续基金",
+    "track": "finance",
+    "tags": [
+      "unit-23"
+    ]
+  }
+]

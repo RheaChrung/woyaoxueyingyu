@@ -1,0 +1,4262 @@
+[
+  {
+    "id": "ai-lesson-1",
+    "title": "机器学习基础",
+    "termIds": [
+      "ai-term-machine-learning",
+      "ai-term-deep-learning",
+      "ai-term-supervised-learning",
+      "ai-term-unsupervised-learning",
+      "ai-term-reinforcement-learning",
+      "ai-term-classification",
+      "ai-term-regression",
+      "ai-term-clustering",
+      "ai-term-feature",
+      "ai-term-label"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-machine-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-deep-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-supervised-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-unsupervised-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reinforcement-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-classification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-regression"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-clustering"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feature"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-label"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-deep-learning",
+          "ai-term-supervised-learning",
+          "ai-term-unsupervised-learning"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-machine-learning",
+        "context": "根据已有样本训练模型，让它预测新样本。这个领域叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-2",
+    "title": "数据与训练",
+    "termIds": [
+      "ai-term-training-set",
+      "ai-term-validation-set",
+      "ai-term-test-set",
+      "ai-term-data-augmentation",
+      "ai-term-data-leakage",
+      "ai-term-loss-function",
+      "ai-term-gradient-descent",
+      "ai-term-learning-rate",
+      "ai-term-epoch",
+      "ai-term-overfitting"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-training-set"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-validation-set"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-test-set"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-augmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-leakage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-loss-function"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gradient-descent"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-learning-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-epoch"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-overfitting"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-validation-set",
+          "ai-term-test-set",
+          "ai-term-data-augmentation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-training-set",
+        "context": "这一批已标注样本会直接用来更新模型参数。它属于哪个集合？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-3",
+    "title": "模型表现",
+    "termIds": [
+      "ai-term-underfitting",
+      "ai-term-generalization",
+      "ai-term-regularization",
+      "ai-term-confusion-matrix",
+      "ai-term-accuracy",
+      "ai-term-precision",
+      "ai-term-recall",
+      "ai-term-f1-score",
+      "ai-term-benchmark",
+      "ai-term-a-b-test"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-underfitting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-generalization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-regularization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-confusion-matrix"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-accuracy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-precision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-recall"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-f1-score"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-benchmark"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-a-b-test"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-generalization",
+          "ai-term-regularization",
+          "ai-term-confusion-matrix"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-underfitting",
+        "context": "模型太简单，连训练集里的规律都没学到。这叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-4",
+    "title": "大模型原理",
+    "termIds": [
+      "ai-term-neural-network",
+      "ai-term-transformer",
+      "ai-term-attention",
+      "ai-term-embedding",
+      "ai-term-token",
+      "ai-term-tokenizer",
+      "ai-term-context-window",
+      "ai-term-large-language-model",
+      "ai-term-pretraining",
+      "ai-term-fine-tuning"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-neural-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-transformer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-attention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-embedding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tokenizer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-context-window"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-large-language-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pretraining"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-fine-tuning"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-transformer",
+          "ai-term-attention",
+          "ai-term-embedding"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-neural-network",
+        "context": "多层相连的计算单元共同提取特征并做预测。这类模型叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-5",
+    "title": "生成式 AI 应用",
+    "termIds": [
+      "ai-term-prompt",
+      "ai-term-system-prompt",
+      "ai-term-few-shot-prompting",
+      "ai-term-temperature",
+      "ai-term-hallucination",
+      "ai-term-retrieval-augmented-generation",
+      "ai-term-vector-database",
+      "ai-term-tool-calling",
+      "ai-term-ai-agent",
+      "ai-term-multimodal-model"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prompt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-system-prompt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-few-shot-prompting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-temperature"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-hallucination"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-retrieval-augmented-generation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vector-database"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tool-calling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-ai-agent"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-multimodal-model"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-system-prompt",
+          "ai-term-few-shot-prompting",
+          "ai-term-temperature"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-prompt",
+        "context": "用户在对话框中输入一条指令，请模型总结会议纪要。这条指令叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-6",
+    "title": "上线与治理",
+    "termIds": [
+      "ai-term-inference",
+      "ai-term-latency",
+      "ai-term-throughput",
+      "ai-term-quantization",
+      "ai-term-distillation",
+      "ai-term-model-drift",
+      "ai-term-model-card",
+      "ai-term-guardrail",
+      "ai-term-human-in-the-loop",
+      "ai-term-red-teaming"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-latency"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-throughput"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-quantization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-distillation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-drift"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-card"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-guardrail"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-human-in-the-loop"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-red-teaming"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-latency",
+          "ai-term-throughput",
+          "ai-term-quantization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-inference",
+        "context": "模型参数训练完成，系统用它给一张新图片分类。这一步叫什么？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-7",
+    "title": "数据采集",
+    "termIds": [
+      "ai-term-data-ingestion",
+      "ai-term-data-pipeline",
+      "ai-term-data-source",
+      "ai-term-web-scraping",
+      "ai-term-data-annotation",
+      "ai-term-annotation-guideline",
+      "ai-term-inter-annotator-agreement",
+      "ai-term-weak-supervision",
+      "ai-term-active-learning",
+      "ai-term-synthetic-data"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-ingestion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-pipeline"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-source"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-web-scraping"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-annotation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-annotation-guideline"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-inter-annotator-agreement"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-weak-supervision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-active-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-synthetic-data"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-data-source",
+          "ai-term-web-scraping",
+          "ai-term-data-annotation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-data-ingestion",
+        "context": "在「数据采集」的双语术语表里，「数据摄取」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-8",
+    "title": "数据清洗",
+    "termIds": [
+      "ai-term-deduplication",
+      "ai-term-missing-value",
+      "ai-term-imputation",
+      "ai-term-outlier",
+      "ai-term-data-normalization",
+      "ai-term-standardization",
+      "ai-term-one-hot-encoding",
+      "ai-term-data-validation",
+      "ai-term-schema-evolution",
+      "ai-term-data-lineage"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-deduplication"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-missing-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-imputation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-outlier"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-normalization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-standardization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-one-hot-encoding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-validation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-schema-evolution"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-lineage"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-imputation",
+          "ai-term-outlier",
+          "ai-term-data-normalization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-deduplication",
+        "context": "在「数据清洗」的双语术语表里，「去重」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-9",
+    "title": "数据基础设施",
+    "termIds": [
+      "ai-term-data-lake",
+      "ai-term-data-warehouse",
+      "ai-term-lakehouse",
+      "ai-term-extract-transform-load",
+      "ai-term-change-data-capture",
+      "ai-term-data-partitioning",
+      "ai-term-columnar-storage",
+      "ai-term-parquet",
+      "ai-term-feature-store",
+      "ai-term-point-in-time-join"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-lake"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-warehouse"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-lakehouse"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-extract-transform-load"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-change-data-capture"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-partitioning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-columnar-storage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-parquet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feature-store"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-point-in-time-join"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-lakehouse",
+          "ai-term-extract-transform-load",
+          "ai-term-change-data-capture"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-data-lake",
+        "context": "在「数据基础设施」的双语术语表里，「数据湖」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-10",
+    "title": "概率统计",
+    "termIds": [
+      "ai-term-random-variable",
+      "ai-term-probability-distribution",
+      "ai-term-expected-value",
+      "ai-term-variance",
+      "ai-term-standard-deviation",
+      "ai-term-covariance",
+      "ai-term-correlation",
+      "ai-term-conditional-probability",
+      "ai-term-bayes-theorem",
+      "ai-term-maximum-likelihood-estimation"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-random-variable"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-probability-distribution"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-expected-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-variance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-standard-deviation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-covariance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-correlation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-conditional-probability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-bayes-theorem"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-maximum-likelihood-estimation"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-expected-value",
+          "ai-term-variance",
+          "ai-term-standard-deviation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-random-variable",
+        "context": "在「概率统计」的双语术语表里，「随机变量」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-11",
+    "title": "抽样和检验",
+    "termIds": [
+      "ai-term-sampling-bias",
+      "ai-term-stratified-sampling",
+      "ai-term-bootstrap-sampling",
+      "ai-term-confidence-interval",
+      "ai-term-null-hypothesis",
+      "ai-term-p-value",
+      "ai-term-statistical-power",
+      "ai-term-effect-size",
+      "ai-term-multiple-testing",
+      "ai-term-holdout-set"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sampling-bias"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-stratified-sampling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-bootstrap-sampling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-confidence-interval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-null-hypothesis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-p-value"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-statistical-power"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-effect-size"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-multiple-testing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-holdout-set"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-bootstrap-sampling",
+          "ai-term-confidence-interval",
+          "ai-term-null-hypothesis"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-sampling-bias",
+        "context": "在「抽样和检验」的双语术语表里，「抽样偏差」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-12",
+    "title": "因果与指标",
+    "termIds": [
+      "ai-term-randomized-controlled-trial",
+      "ai-term-confounder",
+      "ai-term-treatment-effect",
+      "ai-term-propensity-score",
+      "ai-term-difference-in-differences",
+      "ai-term-instrumental-variable",
+      "ai-term-counterfactual",
+      "ai-term-surrogate-metric",
+      "ai-term-guardrail-metric",
+      "ai-term-sample-ratio-mismatch"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-randomized-controlled-trial"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-confounder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-treatment-effect"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-propensity-score"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-difference-in-differences"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-instrumental-variable"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-counterfactual"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-surrogate-metric"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-guardrail-metric"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sample-ratio-mismatch"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-treatment-effect",
+          "ai-term-propensity-score",
+          "ai-term-difference-in-differences"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-randomized-controlled-trial",
+        "context": "在「因果与指标」的双语术语表里，「随机对照试验」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-13",
+    "title": "常用模型",
+    "termIds": [
+      "ai-term-linear-regression",
+      "ai-term-logistic-regression",
+      "ai-term-decision-tree",
+      "ai-term-random-forest",
+      "ai-term-gradient-boosting",
+      "ai-term-support-vector-machine",
+      "ai-term-k-nearest-neighbors",
+      "ai-term-naive-bayes",
+      "ai-term-k-means",
+      "ai-term-gaussian-mixture-model"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-linear-regression"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-logistic-regression"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-decision-tree"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-random-forest"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gradient-boosting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-support-vector-machine"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-k-nearest-neighbors"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-naive-bayes"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-k-means"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gaussian-mixture-model"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-decision-tree",
+          "ai-term-random-forest",
+          "ai-term-gradient-boosting"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-linear-regression",
+        "context": "在「常用模型」的双语术语表里，「线性回归」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-14",
+    "title": "特征与调参",
+    "termIds": [
+      "ai-term-feature-engineering",
+      "ai-term-feature-selection",
+      "ai-term-feature-importance",
+      "ai-term-principal-component-analysis",
+      "ai-term-dimensionality-reduction",
+      "ai-term-hyperparameter",
+      "ai-term-grid-search",
+      "ai-term-random-search",
+      "ai-term-cross-validation",
+      "ai-term-class-imbalance"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feature-engineering"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feature-selection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feature-importance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-principal-component-analysis"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dimensionality-reduction"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-hyperparameter"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-grid-search"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-random-search"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cross-validation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-class-imbalance"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-feature-importance",
+          "ai-term-principal-component-analysis",
+          "ai-term-dimensionality-reduction"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-feature-engineering",
+        "context": "在「特征与调参」的双语术语表里，「特征工程」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-15",
+    "title": "效果诊断",
+    "termIds": [
+      "ai-term-baseline-model",
+      "ai-term-learning-curve",
+      "ai-term-bias-variance-tradeoff",
+      "ai-term-decision-threshold",
+      "ai-term-roc-curve",
+      "ai-term-auroc",
+      "ai-term-precision-recall-curve",
+      "ai-term-calibration",
+      "ai-term-mean-absolute-error",
+      "ai-term-root-mean-squared-error"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-baseline-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-learning-curve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-bias-variance-tradeoff"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-decision-threshold"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-roc-curve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-auroc"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-precision-recall-curve"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-calibration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-mean-absolute-error"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-root-mean-squared-error"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-bias-variance-tradeoff",
+          "ai-term-decision-threshold",
+          "ai-term-roc-curve"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-baseline-model",
+        "context": "在「效果诊断」的双语术语表里，「基线模型」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-16",
+    "title": "网络组件",
+    "termIds": [
+      "ai-term-neuron",
+      "ai-term-input-layer",
+      "ai-term-hidden-layer",
+      "ai-term-output-layer",
+      "ai-term-activation-function",
+      "ai-term-relu",
+      "ai-term-sigmoid",
+      "ai-term-softmax",
+      "ai-term-residual-connection",
+      "ai-term-layer-normalization"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-neuron"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-input-layer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-hidden-layer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-output-layer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-activation-function"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-relu"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sigmoid"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-softmax"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-residual-connection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-layer-normalization"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-hidden-layer",
+          "ai-term-output-layer",
+          "ai-term-activation-function"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-neuron",
+        "context": "在「网络组件」的双语术语表里，「神经元」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-17",
+    "title": "优化技巧",
+    "termIds": [
+      "ai-term-backpropagation",
+      "ai-term-mini-batch",
+      "ai-term-batch-size",
+      "ai-term-optimizer",
+      "ai-term-adam",
+      "ai-term-momentum",
+      "ai-term-weight-decay",
+      "ai-term-gradient-clipping",
+      "ai-term-learning-rate-scheduler",
+      "ai-term-early-stopping"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-backpropagation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-mini-batch"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-batch-size"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-optimizer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-adam"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-momentum"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-weight-decay"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gradient-clipping"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-learning-rate-scheduler"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-early-stopping"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-batch-size",
+          "ai-term-optimizer",
+          "ai-term-adam"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-backpropagation",
+        "context": "在「优化技巧」的双语术语表里，「反向传播」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-18",
+    "title": "训练效率",
+    "termIds": [
+      "ai-term-dropout",
+      "ai-term-batch-normalization",
+      "ai-term-mixed-precision-training",
+      "ai-term-loss-scaling",
+      "ai-term-gradient-accumulation",
+      "ai-term-activation-checkpointing",
+      "ai-term-data-parallelism",
+      "ai-term-tensor-parallelism",
+      "ai-term-pipeline-parallelism",
+      "ai-term-distributed-training"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dropout"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-batch-normalization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-mixed-precision-training"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-loss-scaling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gradient-accumulation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-activation-checkpointing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-parallelism"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tensor-parallelism"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pipeline-parallelism"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-distributed-training"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-mixed-precision-training",
+          "ai-term-loss-scaling",
+          "ai-term-gradient-accumulation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-dropout",
+        "context": "在「训练效率」的双语术语表里，「随机丢弃」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-19",
+    "title": "序列建模",
+    "termIds": [
+      "ai-term-sequence-modeling",
+      "ai-term-autoregressive-model",
+      "ai-term-causal-mask",
+      "ai-term-self-attention",
+      "ai-term-cross-attention",
+      "ai-term-multi-head-attention",
+      "ai-term-query-vector",
+      "ai-term-key-vector",
+      "ai-term-value-vector",
+      "ai-term-positional-encoding"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sequence-modeling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-autoregressive-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-causal-mask"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-self-attention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cross-attention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-multi-head-attention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-query-vector"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-key-vector"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-value-vector"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-positional-encoding"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-causal-mask",
+          "ai-term-self-attention",
+          "ai-term-cross-attention"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-sequence-modeling",
+        "context": "在「序列建模」的双语术语表里，「序列建模」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-20",
+    "title": "Transformer 进阶",
+    "termIds": [
+      "ai-term-encoder",
+      "ai-term-decoder",
+      "ai-term-encoder-decoder-architecture",
+      "ai-term-decoder-only-model",
+      "ai-term-feedforward-network",
+      "ai-term-rotary-position-embedding",
+      "ai-term-grouped-query-attention",
+      "ai-term-mixture-of-experts",
+      "ai-term-router-network",
+      "ai-term-expert-parallelism"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-encoder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-decoder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-encoder-decoder-architecture"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-decoder-only-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feedforward-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rotary-position-embedding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-grouped-query-attention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-mixture-of-experts"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-router-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-expert-parallelism"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-encoder-decoder-architecture",
+          "ai-term-decoder-only-model",
+          "ai-term-feedforward-network"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-encoder",
+        "context": "在「Transformer 进阶」的双语术语表里，「编码器」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-21",
+    "title": "分词和生成",
+    "termIds": [
+      "ai-term-vocabulary",
+      "ai-term-subword",
+      "ai-term-byte-pair-encoding",
+      "ai-term-special-token",
+      "ai-term-end-of-sequence-token",
+      "ai-term-logit",
+      "ai-term-greedy-decoding",
+      "ai-term-beam-search",
+      "ai-term-top-k-sampling",
+      "ai-term-top-p-sampling"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vocabulary"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-subword"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-byte-pair-encoding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-special-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-end-of-sequence-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-logit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-greedy-decoding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-beam-search"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-top-k-sampling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-top-p-sampling"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-byte-pair-encoding",
+          "ai-term-special-token",
+          "ai-term-end-of-sequence-token"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-vocabulary",
+        "context": "在「分词和生成」的双语术语表里，「词表」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-22",
+    "title": "训练阶段",
+    "termIds": [
+      "ai-term-base-model",
+      "ai-term-foundation-model",
+      "ai-term-continued-pretraining",
+      "ai-term-instruction-tuning",
+      "ai-term-supervised-fine-tuning",
+      "ai-term-preference-dataset",
+      "ai-term-reward-model",
+      "ai-term-reinforcement-learning-from-human-feedback",
+      "ai-term-direct-preference-optimization",
+      "ai-term-rejection-sampling"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-base-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-foundation-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-continued-pretraining"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-instruction-tuning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-supervised-fine-tuning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-preference-dataset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reward-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reinforcement-learning-from-human-feedback"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-direct-preference-optimization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rejection-sampling"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-continued-pretraining",
+          "ai-term-instruction-tuning",
+          "ai-term-supervised-fine-tuning"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-base-model",
+        "context": "在「训练阶段」的双语术语表里，「基座模型」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-23",
+    "title": "高效适配",
+    "termIds": [
+      "ai-term-parameter-efficient-fine-tuning",
+      "ai-term-adapter-layer",
+      "ai-term-low-rank-adaptation",
+      "ai-term-qlora",
+      "ai-term-prefix-tuning",
+      "ai-term-prompt-tuning",
+      "ai-term-frozen-weight",
+      "ai-term-trainable-parameter",
+      "ai-term-model-merging",
+      "ai-term-catastrophic-forgetting"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-parameter-efficient-fine-tuning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-adapter-layer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-low-rank-adaptation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-qlora"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prefix-tuning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prompt-tuning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-frozen-weight"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-trainable-parameter"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-merging"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-catastrophic-forgetting"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-low-rank-adaptation",
+          "ai-term-qlora",
+          "ai-term-prefix-tuning"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-parameter-efficient-fine-tuning",
+        "context": "在「高效适配」的双语术语表里，「参数高效微调」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-24",
+    "title": "生成控制",
+    "termIds": [
+      "ai-term-stop-sequence",
+      "ai-term-maximum-output-length",
+      "ai-term-repetition-penalty",
+      "ai-term-constrained-decoding",
+      "ai-term-structured-output",
+      "ai-term-json-schema",
+      "ai-term-seed",
+      "ai-term-deterministic-inference",
+      "ai-term-output-parser",
+      "ai-term-streaming-response"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-stop-sequence"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-maximum-output-length"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-repetition-penalty"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-constrained-decoding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-structured-output"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-json-schema"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-seed"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-deterministic-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-output-parser"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-streaming-response"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-repetition-penalty",
+          "ai-term-constrained-decoding",
+          "ai-term-structured-output"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-stop-sequence",
+        "context": "在「生成控制」的双语术语表里，「停止序列」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-25",
+    "title": "索引基础",
+    "termIds": [
+      "ai-term-document-chunk",
+      "ai-term-chunk-overlap",
+      "ai-term-text-embedding",
+      "ai-term-embedding-model",
+      "ai-term-vector-index",
+      "ai-term-approximate-nearest-neighbor",
+      "ai-term-cosine-similarity",
+      "ai-term-dot-product",
+      "ai-term-hnsw",
+      "ai-term-metadata-filter"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-document-chunk"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-chunk-overlap"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-text-embedding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-embedding-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vector-index"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-approximate-nearest-neighbor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cosine-similarity"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dot-product"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-hnsw"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-metadata-filter"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-text-embedding",
+          "ai-term-embedding-model",
+          "ai-term-vector-index"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-document-chunk",
+        "context": "在「索引基础」的双语术语表里，「文档分块」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-26",
+    "title": "检索策略",
+    "termIds": [
+      "ai-term-keyword-search",
+      "ai-term-inverted-index",
+      "ai-term-bm25",
+      "ai-term-dense-retrieval",
+      "ai-term-sparse-retrieval",
+      "ai-term-hybrid-search",
+      "ai-term-reciprocal-rank-fusion",
+      "ai-term-reranker",
+      "ai-term-query-rewriting",
+      "ai-term-query-expansion"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-keyword-search"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-inverted-index"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-bm25"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dense-retrieval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sparse-retrieval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-hybrid-search"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reciprocal-rank-fusion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reranker"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-query-rewriting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-query-expansion"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-bm25",
+          "ai-term-dense-retrieval",
+          "ai-term-sparse-retrieval"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-keyword-search",
+        "context": "在「检索策略」的双语术语表里，「关键词搜索」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-27",
+    "title": "知识问答",
+    "termIds": [
+      "ai-term-grounding",
+      "ai-term-citation",
+      "ai-term-source-document",
+      "ai-term-context-assembly",
+      "ai-term-context-compression",
+      "ai-term-document-parsing",
+      "ai-term-optical-character-recognition",
+      "ai-term-knowledge-graph",
+      "ai-term-entity-linking",
+      "ai-term-graph-retrieval"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-grounding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-citation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-source-document"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-context-assembly"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-context-compression"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-document-parsing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-optical-character-recognition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-knowledge-graph"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-entity-linking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-graph-retrieval"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-source-document",
+          "ai-term-context-assembly",
+          "ai-term-context-compression"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-grounding",
+        "context": "在「知识问答」的双语术语表里，「依据外部证据生成」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-28",
+    "title": "智能体组件",
+    "termIds": [
+      "ai-term-planning",
+      "ai-term-task-decomposition",
+      "ai-term-action-space",
+      "ai-term-observation",
+      "ai-term-execution-loop",
+      "ai-term-working-memory",
+      "ai-term-long-term-memory",
+      "ai-term-state-machine",
+      "ai-term-workflow-orchestration",
+      "ai-term-multi-agent-system"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-planning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-task-decomposition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-action-space"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-observation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-execution-loop"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-working-memory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-long-term-memory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-state-machine"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-workflow-orchestration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-multi-agent-system"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-action-space",
+          "ai-term-observation",
+          "ai-term-execution-loop"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-planning",
+        "context": "在「智能体组件」的双语术语表里，「任务规划」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-29",
+    "title": "工具与权限",
+    "termIds": [
+      "ai-term-function-schema",
+      "ai-term-tool-selection",
+      "ai-term-tool-result",
+      "ai-term-tool-registry",
+      "ai-term-model-context-protocol",
+      "ai-term-resource",
+      "ai-term-capability-negotiation",
+      "ai-term-approval-gate",
+      "ai-term-sandbox",
+      "ai-term-least-privilege"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-function-schema"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tool-selection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tool-result"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tool-registry"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-context-protocol"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-resource"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-capability-negotiation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-approval-gate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sandbox"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-least-privilege"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-tool-result",
+          "ai-term-tool-registry",
+          "ai-term-model-context-protocol"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-function-schema",
+        "context": "在「工具与权限」的双语术语表里，「函数模式」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-30",
+    "title": "产品接口",
+    "termIds": [
+      "ai-term-api-endpoint",
+      "ai-term-request-payload",
+      "ai-term-rate-limit",
+      "ai-term-retry-policy",
+      "ai-term-exponential-backoff",
+      "ai-term-idempotency-key",
+      "ai-term-webhook",
+      "ai-term-server-sent-events",
+      "ai-term-timeout",
+      "ai-term-fallback-model"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-api-endpoint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-request-payload"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rate-limit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-retry-policy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-exponential-backoff"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-idempotency-key"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-webhook"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-server-sent-events"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-timeout"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-fallback-model"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-rate-limit",
+          "ai-term-retry-policy",
+          "ai-term-exponential-backoff"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-api-endpoint",
+        "context": "在「产品接口」的双语术语表里，「API 端点」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-31",
+    "title": "图像理解",
+    "termIds": [
+      "ai-term-computer-vision",
+      "ai-term-image-classification",
+      "ai-term-object-detection",
+      "ai-term-bounding-box",
+      "ai-term-intersection-over-union",
+      "ai-term-non-maximum-suppression",
+      "ai-term-image-segmentation",
+      "ai-term-semantic-segmentation",
+      "ai-term-instance-segmentation",
+      "ai-term-keypoint-detection"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-computer-vision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-image-classification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-object-detection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-bounding-box"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-intersection-over-union"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-non-maximum-suppression"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-image-segmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-semantic-segmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-instance-segmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-keypoint-detection"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-object-detection",
+          "ai-term-bounding-box",
+          "ai-term-intersection-over-union"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-computer-vision",
+        "context": "在「图像理解」的双语术语表里，「计算机视觉」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-32",
+    "title": "视觉架构",
+    "termIds": [
+      "ai-term-convolutional-neural-network",
+      "ai-term-convolution-kernel",
+      "ai-term-stride",
+      "ai-term-padding",
+      "ai-term-pooling-layer",
+      "ai-term-receptive-field",
+      "ai-term-feature-map",
+      "ai-term-vision-transformer",
+      "ai-term-image-patch",
+      "ai-term-vision-encoder"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-convolutional-neural-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-convolution-kernel"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-stride"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-padding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pooling-layer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-receptive-field"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-feature-map"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vision-transformer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-image-patch"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vision-encoder"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-stride",
+          "ai-term-padding",
+          "ai-term-pooling-layer"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-convolutional-neural-network",
+        "context": "在「视觉架构」的双语术语表里，「卷积神经网络」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-33",
+    "title": "视频处理",
+    "termIds": [
+      "ai-term-frame-rate",
+      "ai-term-frame-sampling",
+      "ai-term-optical-flow",
+      "ai-term-object-tracking",
+      "ai-term-tracking-id",
+      "ai-term-temporal-segmentation",
+      "ai-term-action-recognition",
+      "ai-term-depth-estimation",
+      "ai-term-stereo-vision",
+      "ai-term-semantic-slam"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-frame-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-frame-sampling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-optical-flow"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-object-tracking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tracking-id"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-temporal-segmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-action-recognition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-depth-estimation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-stereo-vision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-semantic-slam"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-optical-flow",
+          "ai-term-object-tracking",
+          "ai-term-tracking-id"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-frame-rate",
+        "context": "在「视频处理」的双语术语表里，「帧率」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-34",
+    "title": "语音识别",
+    "termIds": [
+      "ai-term-automatic-speech-recognition",
+      "ai-term-voice-activity-detection",
+      "ai-term-speaker-diarization",
+      "ai-term-speaker-identification",
+      "ai-term-word-error-rate",
+      "ai-term-phoneme",
+      "ai-term-spectrogram",
+      "ai-term-mel-frequency-cepstral-coefficients",
+      "ai-term-endpoint-detection",
+      "ai-term-streaming-transcription"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-automatic-speech-recognition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-voice-activity-detection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-speaker-diarization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-speaker-identification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-word-error-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-phoneme"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-spectrogram"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-mel-frequency-cepstral-coefficients"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-endpoint-detection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-streaming-transcription"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-speaker-diarization",
+          "ai-term-speaker-identification",
+          "ai-term-word-error-rate"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-automatic-speech-recognition",
+        "context": "在「语音识别」的双语术语表里，「自动语音识别」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-35",
+    "title": "语音合成",
+    "termIds": [
+      "ai-term-text-to-speech",
+      "ai-term-prosody",
+      "ai-term-vocoder",
+      "ai-term-acoustic-model",
+      "ai-term-voice-cloning",
+      "ai-term-speaker-embedding",
+      "ai-term-audio-codec",
+      "ai-term-sample-rate",
+      "ai-term-noise-suppression",
+      "ai-term-voice-conversion"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-text-to-speech"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prosody"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vocoder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-acoustic-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-voice-cloning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-speaker-embedding"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-audio-codec"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sample-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-noise-suppression"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-voice-conversion"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-vocoder",
+          "ai-term-acoustic-model",
+          "ai-term-voice-cloning"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-text-to-speech",
+        "context": "在「语音合成」的双语术语表里，「文本转语音」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-36",
+    "title": "图像生成",
+    "termIds": [
+      "ai-term-diffusion-model",
+      "ai-term-denoising",
+      "ai-term-noise-schedule",
+      "ai-term-latent-space",
+      "ai-term-variational-autoencoder",
+      "ai-term-classifier-free-guidance",
+      "ai-term-negative-prompt",
+      "ai-term-inpainting",
+      "ai-term-outpainting",
+      "ai-term-image-to-image"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-diffusion-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-denoising"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-noise-schedule"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-latent-space"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-variational-autoencoder"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-classifier-free-guidance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-negative-prompt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-inpainting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-outpainting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-image-to-image"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-noise-schedule",
+          "ai-term-latent-space",
+          "ai-term-variational-autoencoder"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-diffusion-model",
+        "context": "在「图像生成」的双语术语表里，「扩散模型」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-37",
+    "title": "加速器硬件",
+    "termIds": [
+      "ai-term-graphics-processing-unit",
+      "ai-term-tensor-processing-unit",
+      "ai-term-neural-processing-unit",
+      "ai-term-tensor-core",
+      "ai-term-application-specific-integrated-circuit",
+      "ai-term-field-programmable-gate-array",
+      "ai-term-system-on-chip",
+      "ai-term-chiplet",
+      "ai-term-edge-accelerator",
+      "ai-term-floating-point-operations-per-second"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-graphics-processing-unit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tensor-processing-unit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-neural-processing-unit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tensor-core"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-application-specific-integrated-circuit"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-field-programmable-gate-array"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-system-on-chip"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-chiplet"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-edge-accelerator"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-floating-point-operations-per-second"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-neural-processing-unit",
+          "ai-term-tensor-core",
+          "ai-term-application-specific-integrated-circuit"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-graphics-processing-unit",
+        "context": "在「加速器硬件」的双语术语表里，「图形处理器」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-38",
+    "title": "存储与互连",
+    "termIds": [
+      "ai-term-high-bandwidth-memory",
+      "ai-term-video-ram",
+      "ai-term-memory-bandwidth",
+      "ai-term-memory-latency",
+      "ai-term-cache-line",
+      "ai-term-static-ram",
+      "ai-term-direct-memory-access",
+      "ai-term-pci-express",
+      "ai-term-nvlink",
+      "ai-term-remote-direct-memory-access"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-high-bandwidth-memory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-video-ram"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-memory-bandwidth"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-memory-latency"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cache-line"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-static-ram"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-direct-memory-access"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pci-express"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-nvlink"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-remote-direct-memory-access"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-memory-bandwidth",
+          "ai-term-memory-latency",
+          "ai-term-cache-line"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-high-bandwidth-memory",
+        "context": "在「存储与互连」的双语术语表里，「高带宽内存」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-39",
+    "title": "集群硬件",
+    "termIds": [
+      "ai-term-infiniband",
+      "ai-term-ethernet-fabric",
+      "ai-term-network-interface-card",
+      "ai-term-switch-asic",
+      "ai-term-rack-density",
+      "ai-term-thermal-design-power",
+      "ai-term-liquid-cooling",
+      "ai-term-power-usage-effectiveness",
+      "ai-term-accelerator-utilization",
+      "ai-term-compute-node"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-infiniband"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-ethernet-fabric"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-network-interface-card"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-switch-asic"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rack-density"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-thermal-design-power"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-liquid-cooling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-power-usage-effectiveness"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-accelerator-utilization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-compute-node"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-network-interface-card",
+          "ai-term-switch-asic",
+          "ai-term-rack-density"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-infiniband",
+        "context": "在「集群硬件」的双语术语表里，「InfiniBand 高速网络」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-40",
+    "title": "GPU 编程",
+    "termIds": [
+      "ai-term-cuda",
+      "ai-term-gpu-kernel",
+      "ai-term-thread-block",
+      "ai-term-warp",
+      "ai-term-shared-memory",
+      "ai-term-global-memory",
+      "ai-term-memory-coalescing",
+      "ai-term-occupancy",
+      "ai-term-warp-divergence",
+      "ai-term-kernel-launch"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cuda"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gpu-kernel"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-thread-block"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-warp"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-shared-memory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-global-memory"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-memory-coalescing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-occupancy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-warp-divergence"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-kernel-launch"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-thread-block",
+          "ai-term-warp",
+          "ai-term-shared-memory"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-cuda",
+        "context": "在「GPU 编程」的双语术语表里，「CUDA 并行计算平台」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-41",
+    "title": "模型编译",
+    "termIds": [
+      "ai-term-computational-graph",
+      "ai-term-graph-optimization",
+      "ai-term-operator-fusion",
+      "ai-term-intermediate-representation",
+      "ai-term-ahead-of-time-compilation",
+      "ai-term-just-in-time-compilation",
+      "ai-term-onnx",
+      "ai-term-onnx-runtime",
+      "ai-term-tensorrt",
+      "ai-term-static-shape"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-computational-graph"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-graph-optimization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-operator-fusion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-intermediate-representation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-ahead-of-time-compilation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-just-in-time-compilation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-onnx"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-onnx-runtime"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tensorrt"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-static-shape"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-operator-fusion",
+          "ai-term-intermediate-representation",
+          "ai-term-ahead-of-time-compilation"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-computational-graph",
+        "context": "在「模型编译」的双语术语表里，「计算图」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-42",
+    "title": "集群通信",
+    "termIds": [
+      "ai-term-collective-communication",
+      "ai-term-all-reduce",
+      "ai-term-all-gather",
+      "ai-term-reduce-scatter",
+      "ai-term-broadcast",
+      "ai-term-nccl",
+      "ai-term-process-rank",
+      "ai-term-world-size",
+      "ai-term-gradient-synchronization",
+      "ai-term-communication-overlap"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-collective-communication"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-all-reduce"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-all-gather"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reduce-scatter"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-broadcast"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-nccl"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-process-rank"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-world-size"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-gradient-synchronization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-communication-overlap"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-all-gather",
+          "ai-term-reduce-scatter",
+          "ai-term-broadcast"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-collective-communication",
+        "context": "在「集群通信」的双语术语表里，「集合通信」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-43",
+    "title": "推理服务",
+    "termIds": [
+      "ai-term-model-serving",
+      "ai-term-inference-server",
+      "ai-term-online-inference",
+      "ai-term-batch-inference",
+      "ai-term-dynamic-batching",
+      "ai-term-continuous-batching",
+      "ai-term-prefill",
+      "ai-term-decode-phase",
+      "ai-term-kv-cache",
+      "ai-term-speculative-decoding"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-serving"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-inference-server"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-online-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-batch-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dynamic-batching"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-continuous-batching"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prefill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-decode-phase"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-kv-cache"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-speculative-decoding"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-online-inference",
+          "ai-term-batch-inference",
+          "ai-term-dynamic-batching"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-model-serving",
+        "context": "在「推理服务」的双语术语表里，「模型服务化」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-44",
+    "title": "性能与压缩",
+    "termIds": [
+      "ai-term-time-to-first-token",
+      "ai-term-time-per-output-token",
+      "ai-term-tokens-per-second",
+      "ai-term-tail-latency",
+      "ai-term-peak-memory-usage",
+      "ai-term-post-training-quantization",
+      "ai-term-quantization-aware-training",
+      "ai-term-weight-only-quantization",
+      "ai-term-pruning",
+      "ai-term-sparsity"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-time-to-first-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-time-per-output-token"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tokens-per-second"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tail-latency"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-peak-memory-usage"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-post-training-quantization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-quantization-aware-training"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-weight-only-quantization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pruning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sparsity"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-tokens-per-second",
+          "ai-term-tail-latency",
+          "ai-term-peak-memory-usage"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-time-to-first-token",
+        "context": "在「性能与压缩」的双语术语表里，「首词元延迟」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-45",
+    "title": "上线策略",
+    "termIds": [
+      "ai-term-container-image",
+      "ai-term-kubernetes",
+      "ai-term-model-replica",
+      "ai-term-load-balancer",
+      "ai-term-autoscaling",
+      "ai-term-cold-start",
+      "ai-term-canary-deployment",
+      "ai-term-blue-green-deployment",
+      "ai-term-shadow-deployment",
+      "ai-term-rollback"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-container-image"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-kubernetes"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-replica"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-load-balancer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-autoscaling"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cold-start"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-canary-deployment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-blue-green-deployment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-shadow-deployment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rollback"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-model-replica",
+          "ai-term-load-balancer",
+          "ai-term-autoscaling"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-container-image",
+        "context": "在「上线策略」的双语术语表里，「容器镜像」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-46",
+    "title": "版本与实验",
+    "termIds": [
+      "ai-term-mlops",
+      "ai-term-experiment-tracking",
+      "ai-term-model-registry",
+      "ai-term-model-artifact",
+      "ai-term-model-checkpoint",
+      "ai-term-dataset-versioning",
+      "ai-term-reproducibility",
+      "ai-term-configuration-management",
+      "ai-term-model-promotion",
+      "ai-term-training-pipeline"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-mlops"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-experiment-tracking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-registry"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-artifact"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-checkpoint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dataset-versioning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reproducibility"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-configuration-management"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-promotion"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-training-pipeline"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-model-registry",
+          "ai-term-model-artifact",
+          "ai-term-model-checkpoint"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-mlops",
+        "context": "在「版本与实验」的双语术语表里，「机器学习运维」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-47",
+    "title": "自动化",
+    "termIds": [
+      "ai-term-continuous-integration",
+      "ai-term-continuous-delivery",
+      "ai-term-continuous-training",
+      "ai-term-pipeline-trigger",
+      "ai-term-task-scheduler",
+      "ai-term-dependency-graph",
+      "ai-term-reprocessing",
+      "ai-term-backfill",
+      "ai-term-service-level-objective",
+      "ai-term-error-budget"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-continuous-integration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-continuous-delivery"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-continuous-training"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pipeline-trigger"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-task-scheduler"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-dependency-graph"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reprocessing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-backfill"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-service-level-objective"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-error-budget"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-continuous-training",
+          "ai-term-pipeline-trigger",
+          "ai-term-task-scheduler"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-continuous-integration",
+        "context": "在「自动化」的双语术语表里，「持续集成」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-48",
+    "title": "监控诊断",
+    "termIds": [
+      "ai-term-observability",
+      "ai-term-distributed-tracing",
+      "ai-term-trace-span",
+      "ai-term-model-monitoring",
+      "ai-term-data-drift",
+      "ai-term-concept-drift",
+      "ai-term-training-serving-skew",
+      "ai-term-alert-threshold",
+      "ai-term-incident-response",
+      "ai-term-root-cause-analysis"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-observability"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-distributed-tracing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-trace-span"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-monitoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-drift"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-concept-drift"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-training-serving-skew"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-alert-threshold"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-incident-response"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-root-cause-analysis"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-trace-span",
+          "ai-term-model-monitoring",
+          "ai-term-data-drift"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-observability",
+        "context": "在「监控诊断」的双语术语表里，「可观测性」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-49",
+    "title": "生成评估",
+    "termIds": [
+      "ai-term-evaluation-dataset",
+      "ai-term-golden-dataset",
+      "ai-term-human-evaluation",
+      "ai-term-pairwise-evaluation",
+      "ai-term-llm-as-a-judge",
+      "ai-term-rubric",
+      "ai-term-factuality",
+      "ai-term-faithfulness",
+      "ai-term-answer-relevance",
+      "ai-term-retrieval-recall"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-evaluation-dataset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-golden-dataset"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-human-evaluation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pairwise-evaluation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-llm-as-a-judge"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rubric"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-factuality"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-faithfulness"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-answer-relevance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-retrieval-recall"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-human-evaluation",
+          "ai-term-pairwise-evaluation",
+          "ai-term-llm-as-a-judge"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-evaluation-dataset",
+        "context": "在「生成评估」的双语术语表里，「评测数据集」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-50",
+    "title": "应用安全",
+    "termIds": [
+      "ai-term-prompt-injection",
+      "ai-term-indirect-prompt-injection",
+      "ai-term-jailbreak",
+      "ai-term-content-moderation",
+      "ai-term-input-sanitization",
+      "ai-term-output-filtering",
+      "ai-term-tool-permission",
+      "ai-term-data-exfiltration",
+      "ai-term-abuse-monitoring",
+      "ai-term-adversarial-example"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prompt-injection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-indirect-prompt-injection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-jailbreak"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-content-moderation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-input-sanitization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-output-filtering"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tool-permission"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-exfiltration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-abuse-monitoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-adversarial-example"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-jailbreak",
+          "ai-term-content-moderation",
+          "ai-term-input-sanitization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-prompt-injection",
+        "context": "在「应用安全」的双语术语表里，「提示词注入」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-51",
+    "title": "合规和隐私",
+    "termIds": [
+      "ai-term-personally-identifiable-information",
+      "ai-term-data-minimization",
+      "ai-term-data-retention",
+      "ai-term-anonymization",
+      "ai-term-pseudonymization",
+      "ai-term-differential-privacy",
+      "ai-term-federated-learning",
+      "ai-term-model-transparency",
+      "ai-term-audit-trail",
+      "ai-term-algorithmic-fairness"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-personally-identifiable-information"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-minimization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-data-retention"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-anonymization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pseudonymization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-differential-privacy"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-federated-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-transparency"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-audit-trail"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-algorithmic-fairness"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-data-retention",
+          "ai-term-anonymization",
+          "ai-term-pseudonymization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-personally-identifiable-information",
+        "context": "在「合规和隐私」的双语术语表里，「个人可识别信息」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-52",
+    "title": "机器人基础",
+    "termIds": [
+      "ai-term-actuator",
+      "ai-term-degrees-of-freedom",
+      "ai-term-end-effector",
+      "ai-term-forward-kinematics",
+      "ai-term-inverse-kinematics",
+      "ai-term-motion-planning",
+      "ai-term-trajectory-tracking",
+      "ai-term-collision-avoidance",
+      "ai-term-proprioception",
+      "ai-term-sensor-fusion"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-actuator"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-degrees-of-freedom"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-end-effector"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-forward-kinematics"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-inverse-kinematics"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-motion-planning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-trajectory-tracking"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-collision-avoidance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-proprioception"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sensor-fusion"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-end-effector",
+          "ai-term-forward-kinematics",
+          "ai-term-inverse-kinematics"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-actuator",
+        "context": "在「机器人基础」的双语术语表里，「执行器」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-53",
+    "title": "机器人学习",
+    "termIds": [
+      "ai-term-imitation-learning",
+      "ai-term-behavior-cloning",
+      "ai-term-policy-network",
+      "ai-term-reward-shaping",
+      "ai-term-domain-randomization",
+      "ai-term-sim-to-real-transfer",
+      "ai-term-teleoperation",
+      "ai-term-embodied-ai",
+      "ai-term-vision-language-action-model",
+      "ai-term-world-model"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-imitation-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-behavior-cloning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-policy-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reward-shaping"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-domain-randomization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sim-to-real-transfer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-teleoperation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-embodied-ai"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vision-language-action-model"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-world-model"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-policy-network",
+          "ai-term-reward-shaping",
+          "ai-term-domain-randomization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-imitation-learning",
+        "context": "在「机器人学习」的双语术语表里，「模仿学习」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-54",
+    "title": "端侧部署",
+    "termIds": [
+      "ai-term-edge-computing",
+      "ai-term-on-device-inference",
+      "ai-term-tinyml",
+      "ai-term-edge-gateway",
+      "ai-term-offline-inference",
+      "ai-term-power-budget",
+      "ai-term-real-time-constraint",
+      "ai-term-model-footprint",
+      "ai-term-over-the-air-update",
+      "ai-term-sensor-calibration"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-edge-computing"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-on-device-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-tinyml"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-edge-gateway"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-offline-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-power-budget"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-real-time-constraint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-footprint"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-over-the-air-update"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-sensor-calibration"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-tinyml",
+          "ai-term-edge-gateway",
+          "ai-term-offline-inference"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-edge-computing",
+        "context": "在「端侧部署」的双语术语表里，「边缘计算」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-55",
+    "title": "搜索推荐与客服",
+    "termIds": [
+      "ai-term-recommendation-system",
+      "ai-term-collaborative-filtering",
+      "ai-term-candidate-generation",
+      "ai-term-learning-to-rank",
+      "ai-term-click-through-rate",
+      "ai-term-conversion-rate",
+      "ai-term-intent-classification",
+      "ai-term-named-entity-recognition",
+      "ai-term-semantic-search",
+      "ai-term-agent-assist"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-recommendation-system"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-collaborative-filtering"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-candidate-generation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-learning-to-rank"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-click-through-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-conversion-rate"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-intent-classification"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-named-entity-recognition"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-semantic-search"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-agent-assist"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-candidate-generation",
+          "ai-term-learning-to-rank",
+          "ai-term-click-through-rate"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-recommendation-system",
+        "context": "在「搜索推荐与客服」的双语术语表里，「推荐系统」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-56",
+    "title": "工业金融与医疗",
+    "termIds": [
+      "ai-term-predictive-maintenance",
+      "ai-term-visual-inspection",
+      "ai-term-anomaly-detection",
+      "ai-term-demand-forecasting",
+      "ai-term-fraud-detection",
+      "ai-term-credit-scoring",
+      "ai-term-clinical-decision-support",
+      "ai-term-medical-image-segmentation",
+      "ai-term-digital-twin",
+      "ai-term-intelligent-document-processing"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-predictive-maintenance"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-visual-inspection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-anomaly-detection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-demand-forecasting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-fraud-detection"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-credit-scoring"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-clinical-decision-support"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-medical-image-segmentation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-digital-twin"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-intelligent-document-processing"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-anomaly-detection",
+          "ai-term-demand-forecasting",
+          "ai-term-fraud-detection"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-predictive-maintenance",
+        "context": "在「工业金融与医疗」的双语术语表里，「预测性维护」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-57",
+    "title": "AI 商务指标",
+    "termIds": [
+      "ai-term-proof-of-concept",
+      "ai-term-pilot-deployment",
+      "ai-term-acceptance-criteria",
+      "ai-term-buy-versus-build-decision",
+      "ai-term-total-cost-of-ownership",
+      "ai-term-cost-per-inference",
+      "ai-term-token-budget",
+      "ai-term-compute-quota",
+      "ai-term-vendor-lock-in",
+      "ai-term-model-license"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-proof-of-concept"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-pilot-deployment"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-acceptance-criteria"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-buy-versus-build-decision"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-total-cost-of-ownership"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-cost-per-inference"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-token-budget"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-compute-quota"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-vendor-lock-in"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-model-license"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-acceptance-criteria",
+          "ai-term-buy-versus-build-decision",
+          "ai-term-total-cost-of-ownership"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-proof-of-concept",
+        "context": "在「AI 商务指标」的双语术语表里，「概念验证」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-58",
+    "title": "预测基础",
+    "termIds": [
+      "ai-term-time-series",
+      "ai-term-forecast-horizon",
+      "ai-term-seasonality",
+      "ai-term-trend-component",
+      "ai-term-lag-feature",
+      "ai-term-rolling-window",
+      "ai-term-moving-average",
+      "ai-term-backtesting",
+      "ai-term-prediction-interval",
+      "ai-term-hierarchical-forecasting"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-time-series"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-forecast-horizon"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-seasonality"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-trend-component"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-lag-feature"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-rolling-window"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-moving-average"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-backtesting"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-prediction-interval"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-hierarchical-forecasting"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-seasonality",
+          "ai-term-trend-component",
+          "ai-term-lag-feature"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-time-series",
+        "context": "在「预测基础」的双语术语表里，「时间序列」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-59",
+    "title": "强化学习基础",
+    "termIds": [
+      "ai-term-markov-decision-process",
+      "ai-term-state",
+      "ai-term-action",
+      "ai-term-reward",
+      "ai-term-discount-factor",
+      "ai-term-return",
+      "ai-term-value-function",
+      "ai-term-exploration",
+      "ai-term-exploitation",
+      "ai-term-episode"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-markov-decision-process"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-state"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-action"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-reward"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-discount-factor"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-return"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-value-function"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-exploration"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-exploitation"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-episode"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-action",
+          "ai-term-reward",
+          "ai-term-discount-factor"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-markov-decision-process",
+        "context": "在「强化学习基础」的双语术语表里，「马尔可夫决策过程」对应哪一个英文术语？"
+      }
+    ]
+  },
+  {
+    "id": "ai-lesson-60",
+    "title": "强化学习算法",
+    "termIds": [
+      "ai-term-q-learning",
+      "ai-term-deep-q-network",
+      "ai-term-policy-gradient",
+      "ai-term-actor-critic",
+      "ai-term-proximal-policy-optimization",
+      "ai-term-experience-replay",
+      "ai-term-replay-buffer",
+      "ai-term-temporal-difference-learning",
+      "ai-term-offline-reinforcement-learning",
+      "ai-term-contextual-bandit"
+    ],
+    "exercisePlan": [
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-q-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-deep-q-network"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-policy-gradient"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-actor-critic"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-proximal-policy-optimization"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-experience-replay"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-replay-buffer"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-temporal-difference-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-offline-reinforcement-learning"
+      },
+      {
+        "kind": "choose_meaning",
+        "termId": "ai-term-contextual-bandit"
+      },
+      {
+        "kind": "match_pairs",
+        "termIds": [
+          "ai-term-policy-gradient",
+          "ai-term-actor-critic",
+          "ai-term-proximal-policy-optimization"
+        ]
+      },
+      {
+        "kind": "scenario",
+        "termId": "ai-term-q-learning",
+        "context": "在「强化学习算法」的双语术语表里，「Q 学习」对应哪一个英文术语？"
+      }
+    ]
+  }
+]
