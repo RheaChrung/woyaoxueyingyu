@@ -25,12 +25,13 @@ export default function LearnPage() {
     }
     let active = true;
     const { progress: loaded, corrupted: bad } = inspectProgress(trackId);
-    const current = refillHeartsIfNewDay(loaded, new Date());
-    if (!bad && current !== loaded) saveProgress(current);
     setCorrupted(bad);
-    setProgress(current);
-    if (!bad) void syncProgressFromServer(trackId).then(remote => {
-      if (active) setProgress(refillHeartsIfNewDay(remote, new Date()));
+    if (bad) setProgress(refillHeartsIfNewDay(loaded, new Date()));
+    else void syncProgressFromServer(trackId).then(progress => {
+      if (!active) return;
+      const current = refillHeartsIfNewDay(progress, new Date());
+      if (current !== progress) saveProgress(current);
+      setProgress(current);
     });
     return () => { active = false; };
   }, [trackId, track, router]);

@@ -5,8 +5,7 @@ import { useEffect, useState } from "react";
 import { BottomNav, CollageHero } from "@/components/Collage";
 import { ProfileAvatar } from "@/components/ProfileAvatar";
 import { PathSticker } from "@/components/art/PathStickers";
-import { loadProgress } from "@/lib/progress";
-import { syncLearnerXp, socialRequest, type FriendBoard, type Learner } from "@/lib/social";
+import { loadLearnerBoard, socialRequest, type FriendBoard, type Learner } from "@/lib/social";
 
 type Action = "like" | "cheer" | "team";
 
@@ -18,7 +17,7 @@ export function SocialHub({ leaderboard = false }: { leaderboard?: boolean }) {
 
   useEffect(() => {
     let active = true;
-    socialRequest().then(async data => (await syncLearnerXp(loadProgress("crypto"), data)) ?? data)
+    loadLearnerBoard()
       .then(data => { if (active) setBoard(data); })
       .catch(() => { if (active) setStatus("暂时连不上好友"); });
     return () => { active = false; };
@@ -44,7 +43,7 @@ export function SocialHub({ leaderboard = false }: { leaderboard?: boolean }) {
   const learnedToday = (learner: Learner) => learner.activity?.date === day && learner.activity.lessons >= 1;
 
   return <main className="app-shell">
-    <CollageHero />
+    <CollageHero xp={board?.me?.xp} />
     <div className="side-page">
       <h2 className="side-page-title">{leaderboard ? "好友排行榜" : "好友集合啦"}</h2>
       {!board && !status && <p>加载中…</p>}

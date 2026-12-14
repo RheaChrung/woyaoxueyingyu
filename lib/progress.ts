@@ -61,7 +61,7 @@ export interface ProgressInspection {
  * Corrupt entries fall back to empty progress (the bad raw value is left in storage
  * until the user resets, so the UI can offer a reset prompt).
  */
-export function inspectProgress(trackId: TrackId, storage?: Storage): ProgressInspection {
+function inspectTrackProgress(trackId: TrackId, storage?: Storage): ProgressInspection {
   const empty = emptyProgress(trackId);
   const store = getStorage(storage);
   if (!store) return { progress: empty, corrupted: false };
@@ -118,6 +118,38 @@ export function inspectProgress(trackId: TrackId, storage?: Storage): ProgressIn
   };
 }
 
+const sharedHeartsKey = `${STORAGE_KEY}:shared-hearts`;
+const heartTracks: TrackId[] = ["crypto", "finance", "ai"];
+
+function sharedHearts(store: Storage, today: string): Pick<Progress, "hearts" | "heartsDate"> {
+  try {
+    const raw = store.getItem(sharedHeartsKey);
+    if (raw !== null) {
+      const saved = JSON.parse(raw);
+      if (saved?.heartsDate === today && Number.isInteger(saved.hearts) && saved.hearts >= 0 && saved.hearts <= MAX_HEARTS) return saved;
+      return { hearts: MAX_HEARTS, heartsDate: today };
+    }
+    const stamped = heartTracks.map(track => inspectTrackProgress(track, store).progress)
+      .filter(progress => (progress.heartsDate ?? progress.lastActiveDate) === today);
+    return { hearts: Math.min(MAX_HEARTS, ...stamped.map(progress => progress.hearts)), heartsDate: today };
+  } catch {
+    return { hearts: MAX_HEARTS, heartsDate: today };
+  }
+}
+
+export function inspectProgress(trackId: TrackId, storage?: Storage): ProgressInspection {
+  const result = inspectTrackProgress(trackId, storage);
+  const store = storage ? null : getStorage();
+  return store ? { ...result, progress: { ...result.progress, ...sharedHearts(store, toDateString(new Date())) } } : result;
+}
+
+export function saveHeartProgress(progress: Progress): void {
+  try {
+    getStorage()?.setItem(sharedHeartsKey, JSON.stringify({ hearts: progress.hearts, heartsDate: progress.heartsDate }));
+  } catch { /* continue saving the course progress */ }
+  saveProgress(progress);
+}
+
 export function loadProgress(trackId: TrackId, storage?: Storage): Progress {
   return inspectProgress(trackId, storage).progress;
 }
@@ -131,11 +163,11 @@ export async function syncProgressFromServer(trackId: TrackId): Promise<Progress
     const remote = await response.json();
     if (remote && !local.corrupted) {
       const store = getStorage();
-      if (store?.getItem(keyFor(trackId)) === null) { saveProgress(remote); return remote; }
+      if (store?.getItem(keyFor(trackId)) === null) { saveProgress(remote); return loadProgress(trackId); }
     }
     if (!local.corrupted) saveProgress(local.progress);
   } catch { /* local progress remains available offline */ }
-  return local.progress;
+  return loadProgress(trackId);
 }
 export function saveProgress(progress: Progress, storage?: Storage): void {
   const store = getStorage(storage);

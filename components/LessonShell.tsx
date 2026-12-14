@@ -14,6 +14,7 @@ import { SpellWord } from "@/components/exercises/SpellWord";
 
 export function LessonShell({
   hearts,
+  exitHref,
   unitLabel,
   trackLabel,
   spokenTerm,
@@ -28,6 +29,7 @@ export function LessonShell({
   locked,
 }: {
   hearts: number;
+  exitHref?: string;
   unitLabel: string;
   trackLabel: string;
   spokenTerm?: string;
@@ -70,7 +72,7 @@ export function LessonShell({
   const mascotMood = feedback ? (feedback.correct ? "celebrate" : "sad") : "usual";
   const pct = ((index + 1) / total) * 100;
   return (
-    <div className="app-shell lesson-page"><CollageHero hearts={hearts}/><div className="lesson-content"><div className="lesson-banner"><span className="lesson-flag"><PathSticker name="flag"/> {review ? "复习拿星" : unitLabel + " · " + trackLabel}</span><span>第 {index + 1}/{total} 题</span></div><div className="lesson-mascot">{review ? <PuddingGirl mood={mascotMood} /> : <YellowDog mood={mascotMood} />}</div><div className="lesson-paper"><span className="lesson-doodle lesson-doodle-left" aria-hidden="true">✦</span><span className="lesson-doodle lesson-doodle-right" aria-hidden="true">↗</span>
+    <div className="app-shell lesson-page"><CollageHero hearts={hearts} exitHref={exitHref}/><div className="lesson-content"><div className="lesson-banner"><span className="lesson-flag"><PathSticker name="flag"/> {review ? "复习拿星" : unitLabel + " · " + trackLabel}</span><span>第 {index + 1}/{total} 题</span></div><div className="lesson-paper">
       <div className="flex items-center gap-3">
         <div
           className="question-progress flex-1"
@@ -83,6 +85,13 @@ export function LessonShell({
         </div>
         {review ? <span className="stat-pill shrink-0">完成 +1 ★</span> : <span className="stat-pill lesson-heart shrink-0"><PathSticker name="heart"/> {hearts}</span>}
       </div>
+      <div className="question-tools">
+        <div className="question-mascot">{review ? <PuddingGirl mood={mascotMood} /> : <YellowDog mood={mascotMood} />}</div>
+        <div className="question-tools-content">
+          <div className="instant-feedback" role="status">
+            {feedback?.correct && <span><i aria-hidden="true">✓</i> 对了！</span>}
+            {feedback?.correct === false && <strong>错了！</strong>}
+          </div>
       {sound?.supported && <div className="pronunciation-controls">
         <button className="pronounce-toggle" type="button" aria-pressed={sound.automatic} onClick={togglePronunciation}>自动朗读：{sound.automatic ? "开" : "关"}</button>
         {selectedMode() === "normal" && voices.length > 1 && <select className="pronounce-voice" aria-label="朗读嗓音" value={voice} onChange={event => {
@@ -93,6 +102,8 @@ export function LessonShell({
         }}><option value="">默认嗓音</option>{voices.map(item => <option key={item.voiceURI} value={item.voiceURI}>{item.name}</option>)}</select>}
         {spokenTerm && <PronounceButton word={spokenTerm} onPlay={pronounce} />}
       </div>}
+        </div>
+      </div>
       {(exercise.kind === "choose_meaning" || exercise.kind === "scenario") && (
         <ChooseMeaning exercise={exercise} onAnswer={onAnswer} correctChoice={feedback?.correct ? feedback.selected : undefined} wrongChoices={wrongChoices} locked={locked} onPronounce={pronounce} />
       )}
@@ -101,8 +112,11 @@ export function LessonShell({
         {exercise.kind === "fill_blank" && <FillBlank exercise={exercise} onAnswer={onAnswer} />}
         {exercise.kind === "spell" && <SpellWord exercise={exercise} onAnswer={onAnswer} />}
       </fieldset>
-      <div className="instant-feedback" role="status">
-        {feedback?.correct ? <span className={exercise.kind === "choose_meaning" || exercise.kind === "scenario" ? "sr-only" : undefined}>答对 ✓</span> : feedback ? review ? "再试一次" : "再试一次 · 这题不计分" : ""}
-      </div></div></div><div className="lesson-wave" aria-hidden="true" /></div>
+      {feedback?.correct === false && <div className="question-correction">
+        <p>正确答案：{exercise.kind === "match_pairs"
+          ? exercise.pairs.map(pair => `${pair.left} → ${pair.right}`).join(" · ")
+          : exercise.answer}</p>
+        <p>{review ? "再试一次" : "再试一次 · 这题不计分"}</p>
+      </div>}</div></div><div className="lesson-wave" aria-hidden="true" /></div>
   );
 }

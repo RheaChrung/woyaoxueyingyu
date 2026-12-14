@@ -15,9 +15,10 @@ export function unlockedAvatars(progresses: Progress[], equipped?: number, origi
   return unlocked;
 }
 
-export function openDailyChest(progress: Progress, now: Date, unlocked: Set<number>, rng = Math.random): Progress | null {
+export function openDailyChest(progress: Progress, now: Date, unlocked: Set<number>, rng = Math.random, activity?: Pick<NonNullable<Progress["daily"]>, "chestClaimed" | "lessons" | "perfect">): Progress | null {
   const daily = dailyProgress(progress, now);
-  if (daily.chestClaimed || daily.lessons < 2 || daily.perfect < 1) return null;
+  const eligible = activity ?? daily;
+  if (eligible.chestClaimed || eligible.lessons < 2 || eligible.perfect < 1) return null;
 
   const roll = rng() * 100;
   const candidates = AVATARS.flatMap((_, index) => unlocked.has(index) ? [] : [index]);

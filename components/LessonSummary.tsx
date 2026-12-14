@@ -71,7 +71,7 @@ export function LessonSummary({
           ? <Link href={nextHref} onClick={onNext} className="ugly-button ugly-button-green">下一节课</Link>
           : <Link href={`/learn/${trackId}`} className="ugly-button ugly-button-green">回路径</Link>}
         <button type="button" className="ugly-button result-retry" onClick={onRetry}>重做本课</button>
-        <Link href="/tracks" className="ugly-button result-home">回首页</Link>
+        <Link href={`/learn/${trackId}`} className="ugly-button result-home">回首页</Link>
       </nav>
     </main>
   );

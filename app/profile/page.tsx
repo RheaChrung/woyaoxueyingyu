@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { FormEvent } from "react";
 import { useEffect, useState } from "react";
-import { legacyAvatar, rememberOriginalAvatar, STARTER_AVATARS, unlockedAvatars } from "@/lib/chest";
+import { legacyAvatar, STARTER_AVATARS, unlockedAvatars } from "@/lib/chest";
 import { studyProgress } from "@/lib/studyProgress";
 import { previewVoice, selectedAvatar } from "@/lib/pronunciation";
 import { BottomNav, CollageHero } from "@/components/Collage";
@@ -11,7 +11,7 @@ import { FindFriends } from "@/components/FindFriends";
 import { PathSticker } from "@/components/art/PathStickers";
 import { ProfileAvatar } from "@/components/ProfileAvatar";
 import { AVATARS } from "@/lib/avatarCatalog";
-import { learnerProgress, socialRequest, type FriendBoard } from "@/lib/social";
+import { loadLearnerBoard, saveLearnerProfile, type FriendBoard } from "@/lib/social";
 
 export default function ProfilePage() {
   const [board, setBoard] = useState<FriendBoard>({ me: null, friends: [], following: [], followers: [], results: [], interactions: [] });
@@ -24,14 +24,9 @@ export default function ProfilePage() {
   useEffect(() => {
     let active = true;
     setUnlocked(unlockedAvatars(studyProgress(), selectedAvatar(), legacyAvatar()));
-    const { xp, activity } = learnerProgress();
-    socialRequest().then(async result => {
-      if (result.me && (result.me.xp !== xp || !result.me.activity)) return socialRequest("PUT", { ...result.me, xp, activity });
-      return result;
-    }).then(result => {
+    loadLearnerBoard().then(result => {
       if (!active) return;
       setBoard(result);
-      if (result.me) rememberOriginalAvatar(result.me.avatar);
       const collection = unlockedAvatars(studyProgress(), result.me?.avatar ?? selectedAvatar(), legacyAvatar());
       setUnlocked(collection);
       const requested = new URLSearchParams(location.search).get("avatar");
@@ -50,12 +45,8 @@ export default function ProfilePage() {
     setBusy(true);
     setMessage("");
     try {
-      const result = await socialRequest("PUT", { name, avatar, ...learnerProgress() });
+      const result = await saveLearnerProfile(name, avatar);
       setBoard(result);
-      if (result.me) {
-        localStorage.setItem("wyxyy.avatar", String(result.me.avatar));
-        window.dispatchEvent(new Event("learner-avatar"));
-      }
       setMessage("✓ 档案已保存");
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "暂时连不上好友榜");
@@ -65,7 +56,7 @@ export default function ProfilePage() {
   }
 
   return <main className="app-shell">
-    <CollageHero />
+    <CollageHero xp={board.me?.xp} />
     <div className="side-page">
       <h2 className="side-page-title">我的</h2>
       <div className="profile-shortcuts"><a href="#find-friends">找好友 ↓</a><a href="/leaderboard">好友榜 ↓</a><Link href="/settings">声音设置</Link></div>

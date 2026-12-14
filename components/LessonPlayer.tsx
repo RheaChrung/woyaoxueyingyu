@@ -17,6 +17,7 @@ import {
   addWrongTerm,
   loadProgress,
   markNodeComplete,
+  saveHeartProgress,
   saveProgress,
 } from "@/lib/progress";
 import { completeReview } from "@/lib/rewards";
@@ -93,12 +94,15 @@ function LessonAttempt({ review }: { review: boolean }) {
   }
 
   if (phase === "out" && node) {
-    const path = getPath(trackId);
-    const lastCompleted = [...path.nodes].reverse().find(candidate =>
-      progress.completedNodeIds.includes(candidate.id) &&
-      canEnterUnitLesson(candidate, path.units, progress.completedNodeIds),
+    const candidates = [progress, ...studyProgress(progress).filter(track => track.trackId !== trackId)];
+    const source = candidates.find(track => learnedTerms(track).size > 0);
+    const sourcePath = source && getPath(source.trackId);
+    const available = source && sourcePath?.nodes.filter(candidate =>
+      canEnterUnitLesson(candidate, sourcePath.units, source.completedNodeIds),
     );
-    return <HeartsOut trackId={trackId} reviewNodeId={learnedTerms(progress).size ? lastCompleted?.id ?? node.id : undefined} attemptFailed={feedback?.correct === false} />;
+    const reviewNodeId = available?.slice().reverse().find(candidate => source?.completedNodeIds.includes(candidate.id))?.id
+      ?? available?.[0]?.id;
+    return <HeartsOut trackId={trackId} reviewTrackId={source?.trackId} reviewNodeId={reviewNodeId} attemptFailed={feedback?.correct === false} />;
   }
 
   if (review && exercises.length === 0) return <HeartsOut trackId={trackId} />;
@@ -137,7 +141,7 @@ function LessonAttempt({ review }: { review: boolean }) {
 
   const exercise = exercises[idx];
 
-  function celebrateCheckIn(before: Progress, after: Progress, now: Date) {
+  function recordCheckInResult(before: Progress, after: Progress, now: Date) {
     const previous = combinedStreak(studyProgress(before), now);
     const current = combinedStreak(studyProgress(after), now);
     if (celebrationMilestone(previous, current)) setCelebration(current);
@@ -146,10 +150,11 @@ function LessonAttempt({ review }: { review: boolean }) {
   function finish(nextProgress: Progress, correct: number) {
     const now = new Date();
     if (review) {
+      nextProgress = { ...nextProgress, hearts: loadProgress(trackId).hearts };
       const updated = applyCheckIn(completeReview(nextProgress, toDateString(now)), now);
-      celebrateCheckIn(nextProgress, updated, now);
+      recordCheckInResult(nextProgress, updated, now);
       setReviewHeart(updated.hearts > nextProgress.hearts);
-      saveProgress(updated);
+      saveHeartProgress(updated);
       setProgress(updated);
       setPhase("summary");
       return;
@@ -168,7 +173,7 @@ function LessonAttempt({ review }: { review: boolean }) {
     });
     let p = applyXp(nextProgress, gained);
     p = applyCheckIn(p, now);
-    celebrateCheckIn(nextProgress, p, now);
+    recordCheckInResult(nextProgress, p, now);
     const stars = perfect ? 3 : correct / exercises.length >= 0.8 ? 2 : 1;
     if (node) p = markNodeComplete(p, node.id, stars);
     setEarnedStars(stars);
@@ -194,13 +199,15 @@ function LessonAttempt({ review }: { review: boolean }) {
     setFeedback({ correct, selected: value });
     if (!correct) {
       if (typeof value === "string") setWrongChoices(choices => [...choices, value]);
-      let next = review ? progress : loseHeart(attemptProgress);
+      const latest = loadProgress(trackId);
+      let next = review ? progress : loseHeart({ ...attemptProgress, hearts: latest.hearts });
       const termIds = exercise.kind === "match_pairs" ? exercise.pairs.filter(pair => !value || typeof value !== "object" || (value as Record<string, unknown>)[pair.left] !== pair.right).map(pair => pair.termId) : [exercise.termId];
       for (const id of termIds) {
         next = addWrongTerm(next, id);
         setWrongIds(ids => ids.includes(id) ? ids : [...ids, id]);
       }
-      saveProgress(next);
+      if (review) saveProgress(next);
+      else saveHeartProgress(next);
       setProgress(next);
       if (!review && isOutOfHearts(next)) {
         advanceTimer.current = setTimeout(() => {
@@ -223,6 +230,7 @@ function LessonAttempt({ review }: { review: boolean }) {
   }
   return (
     <LessonShell
+      exitHref={`/learn/${trackId}`}
       hearts={progress.hearts}
       review={review}
       skipAutoRead={idx === 0 && attempt === 0 && hasQuietLessonOpening(params.nodeId)}

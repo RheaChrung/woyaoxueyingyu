@@ -6,10 +6,10 @@ import { ChestDrop } from "@/components/ChestDrop";
 import { playChestSound } from "@/lib/answerSound";
 import { CHEST_ODDS, legacyAvatar, openDailyChest, unlockedAvatars } from "@/lib/chest";
 import { selectedAvatar } from "@/lib/pronunciation";
-import { studyProgress } from "@/lib/studyProgress";
+import { sharedDailyProgress, studyProgress } from "@/lib/studyProgress";
 import { PathSticker } from "@/components/art/PathStickers";
-import { dailyProgress, loadProgress, saveProgress } from "@/lib/progress";
-import { HEART_PRICE, redeemHeart, spendableXp } from "@/lib/rewards";
+import { loadProgress, saveHeartProgress, saveProgress } from "@/lib/progress";
+import { HEART_PRICE, redeemSharedHeart, totalSpendableXp } from "@/lib/rewards";
 import { toDateString } from "@/lib/streak";
 import { syncLearnerXp } from "@/lib/social";
 import { MAX_HEARTS, type Progress } from "@/lib/types";
@@ -19,7 +19,7 @@ export function PathActivities({ progress, onProgress }: { progress: Progress; o
   const [active, setActive] = useState<"quest" | "chest">("quest");
   const [opened, setOpened] = useState(false);
   const [status, setStatus] = useState("");
-  const today = dailyProgress(progress, new Date());
+  const today = sharedDailyProgress(studyProgress(progress), new Date());
   const tasks = [
     { text: "热启动", detail: "完成第 1 课", done: today.lessons >= 1 },
     { text: "再塞一块砖", detail: "今天累计完成 2 课", done: today.lessons >= 2 },
@@ -27,7 +27,7 @@ export function PathActivities({ progress, onProgress }: { progress: Progress; o
   ];
   const count = tasks.filter(task => task.done).length;
   const remaining = today.lessons < 2 ? `再完成 ${2 - today.lessons} 课` : "再拿一次三星";
-  const balance = spendableXp(progress);
+  const balance = totalSpendableXp(studyProgress(progress));
 
   function open(panel: "quest" | "chest") {
     setActive(panel);
@@ -38,9 +38,12 @@ export function PathActivities({ progress, onProgress }: { progress: Progress; o
 
   function claim() {
     const latest = loadProgress(progress.trackId);
-    const updated = openDailyChest(latest, new Date(), unlockedAvatars(studyProgress(latest), selectedAvatar(), legacyAvatar()));
+    const now = new Date();
+    const tracks = studyProgress(latest);
+    const updated = openDailyChest(latest, now, unlockedAvatars(tracks, selectedAvatar(), legacyAvatar()), Math.random, sharedDailyProgress(tracks, now));
     if (!updated) return;
-    saveProgress(updated);
+    if (updated.hearts !== latest.hearts) saveHeartProgress(updated);
+    else saveProgress(updated);
     onProgress(updated);
     void syncLearnerXp(updated);
     playChestSound();
@@ -48,11 +51,13 @@ export function PathActivities({ progress, onProgress }: { progress: Progress; o
   }
 
   function exchange() {
-    const updated = redeemHeart(loadProgress(progress.trackId), toDateString(new Date()));
-    if (!updated) return;
-    saveProgress(updated);
-    onProgress(updated);
-    void syncLearnerXp(updated);
+    const latest = loadProgress(progress.trackId);
+    const result = redeemSharedHeart(latest, studyProgress(latest), toDateString(new Date()));
+    if (!result) return;
+    result.debited.forEach(track => saveProgress(track));
+    saveHeartProgress(result.current);
+    onProgress(result.current);
+    void syncLearnerXp(result.current);
     setStatus("换到 1 颗心，扣除 30 XP");
   }
 
@@ -65,6 +70,7 @@ export function PathActivities({ progress, onProgress }: { progress: Progress; o
     <dialog ref={dialog} className="activity-dialog ugly-card" aria-labelledby="activity-title">
       <div className={active === "chest" && opened ? "chest-pop" : undefined}><PathSticker name={active === "chest" && today.chestReward ? "chestOpen" : active}/></div>
       <h2 id="activity-title">{active === "quest" ? "今日整活清单" : "宝箱和补心铺"}</h2>
+      {active === "quest" && <p>三个课程都计入今天的任务。</p>}
       {active === "quest" ? <>
         <ul className="quest-list">{tasks.map(task => <li key={task.text}><b>{task.done ? "✓" : "○"} {task.text}</b><small>{task.detail}</small></li>)}</ul>
         <button className="ugly-button" type="button" onClick={() => setActive("chest")}>去开宝箱</button>

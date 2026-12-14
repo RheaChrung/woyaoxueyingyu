@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { StreakMascot } from "@/components/art/Mascots";
 import { StreakFlame } from "@/components/art/StreakFlame";
 import { streakMilestone } from "@/lib/streakMilestones";
+import { streakShareData } from "@/lib/streakShare";
 
 type Platform = "x" | "wechat" | "redbook" | "instagram";
 
@@ -73,6 +74,8 @@ async function buildCard(days: number, avatar: HTMLElement | null, flame: HTMLEl
   ctx.fillText(`连胜 ${days} 天！`, 450, 810);
   ctx.font = "700 44px sans-serif";
   ctx.fillText(marker?.name ?? "火苗打卡簿", 450, 896);
+  ctx.font = "700 31px sans-serif";
+  ctx.fillText(streakShareData(days).url, 450, 949);
   return new Promise<Blob | null>(resolve => canvas.toBlob(resolve, "image/png"));
 }
 
@@ -95,8 +98,10 @@ export function StreakShare({ days }: { days: number }) {
     return () => { active = false; if (url) URL.revokeObjectURL(url); };
   }, [days]);
 
-  const canShare = !!image && typeof navigator.share === "function" &&
-    navigator.canShare?.({ files: [image.file] }) === true;
+  const data = streakShareData(days);
+  const imageShareData = image && { ...data, files: [image.file] };
+  const canShare = !!imageShareData && typeof navigator.share === "function" &&
+    navigator.canShare?.(imageShareData) === true;
 
   function download() {
     if (!image) return;
@@ -107,9 +112,9 @@ export function StreakShare({ days }: { days: number }) {
   }
 
   async function shareOnDevice() {
-    if (!image || !canShare) return;
+    if (!imageShareData || !canShare) return;
     try {
-      await navigator.share({ files: [image.file] });
+      await navigator.share(imageShareData);
     } catch (error) {
       if ((error as Error).name === "AbortError") return;
       download();
@@ -128,7 +133,7 @@ export function StreakShare({ days }: { days: number }) {
         const icon = <PlatformIcon platform={platform.id} />;
         const style = { background: platform.color };
         if (platform.id === "wechat" && canShare) return <button key={platform.id} className="streak-share-icon" style={style} type="button" aria-label="打开系统分享，选择微信" title={platform.label} onClick={() => void shareOnDevice()}>{icon}</button>;
-        const href = platform.id === "x" ? platform.href + "?text=" + encodeURIComponent(`我在「我要学英语」连胜 ${days} 天啦！`) : platform.href;
+        const href = platform.id === "x" ? platform.href + "?" + new URLSearchParams(data) : platform.href;
         return <a key={platform.id} className="streak-share-icon" style={style} href={href} target="_blank" rel="noopener noreferrer" aria-label={`打开 ${platform.label} 分享`} title={platform.label}
           aria-disabled={!image} onClick={event => {
             if (!image) { event.preventDefault(); return; }
