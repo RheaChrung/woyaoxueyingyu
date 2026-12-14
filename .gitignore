@@ -1,0 +1,15 @@
+.superpowers/
+.worktrees/
+node_modules/
+.next/
+.next-restart-*/
+*.tsbuildinfo
+.local-progress/
+.env*
+!.env.example
+.vercel/
+*.pem
+*.key
+*.log
+.DS_Store
+codex-handoff/
